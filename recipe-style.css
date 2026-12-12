@@ -256,58 +256,92 @@ body #menuBtn.home-menu-button.right-menu-button {
    DRUCKANSICHT
 ========================================= */
 
+
 @media print {
 
-    /* Burgermenü und Overlay ausblenden */
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    /* Menüs und Buttons ausblenden */
     #menuBtn,
     #sideMenu,
     #overlay,
     .home-menu-button,
     .home-side-menu,
-    .home-overlay {
+    .home-overlay,
+    .buttons,
+    .back {
         display: none !important;
     }
 
-    /* Normale Seitenbreite beim Drucken */
     html,
     body {
-        width: 100% !important;
+        width: auto !important;
         margin: 0 !important;
         padding: 0 !important;
         background: white !important;
         color: black !important;
+        font-size: 11pt !important;
     }
 
-    /* Rezeptinhalt nicht verschieben */
-    #content {
+    #content,
+    .container {
         width: 100% !important;
         max-width: none !important;
         margin: 0 !important;
         padding: 0 !important;
     }
 
-    /* Keine Elemente abschneiden */
+    /* Karten dürfen über mehrere Seiten laufen */
     .card {
-        page-break-inside: avoid;
-        break-inside: avoid;
+        break-inside: auto !important;
+        page-break-inside: auto !important;
+        box-shadow: none !important;
+        border: none !important;
+        margin: 12px 0 !important;
+        padding: 0 !important;
     }
 
-    /* Zutaten und Zubereitung sauber drucken */
+    /* Überschriften nicht allein am Seitenende */
+    h1, h2, h3 {
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+    }
+
+    /* Einzelne Zubereitungsschritte möglichst zusammenhalten */
+    .step {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
     .ingredient-list,
-    ol,
-    ul {
-        break-inside: auto;
+    ul,
+    ol {
+        break-inside: auto !important;
+        page-break-inside: auto !important;
     }
 
-    /* Bilder nicht über die Seite hinausragen lassen */
+    li {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
+    /* Bilder passend drucken */
     img {
         max-width: 100% !important;
+        height: auto !important;
     }
 
-}
-.tip-video-file {
-    width: 100%;
-    max-height: 500px;
-    border-radius: 14px;
-    margin-top: 15px;
+    .hero-img {
+        max-height: 65mm !important;
+        width: auto !important;
+        object-fit: contain !important;
+    }
+
+    .related-section {
+        display: none !important;
+    }
+
 }

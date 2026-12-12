@@ -1658,46 +1658,48 @@ window.addEventListener(
 );
 
 
+
 /* =========================================
    POSITION BEIM ZURÜCKKEHREN HERSTELLEN
 ========================================= */
 
-window.addEventListener(
-    "pageshow",
-    function() {
+window.addEventListener("pageshow", function() {
 
-        const savedPosition =
-            sessionStorage.getItem(
-                RECIPE_SCROLL_KEY
+    const savedPosition =
+        sessionStorage.getItem(RECIPE_SCROLL_KEY);
+
+    if (savedPosition === null) {
+        return;
+    }
+
+    const position = Number(savedPosition);
+    let attempts = 0;
+    const maxAttempts = 30;
+
+    function restoreScroll() {
+
+        const maxScroll =
+            document.documentElement.scrollHeight - window.innerHeight;
+
+        if (maxScroll >= position || attempts >= maxAttempts) {
+
+            window.scrollTo(
+                0,
+                Math.min(position, Math.max(0, maxScroll))
             );
 
-        if (
-            savedPosition === null
-        ) {
             return;
         }
 
+        attempts++;
 
-        /*
-           Warten, bis die Rezeptkarten
-           vollständig gerendert wurden.
-        */
-
-        requestAnimationFrame(() => {
-
-            requestAnimationFrame(() => {
-
-                window.scrollTo(
-                    0,
-                    Number(savedPosition)
-                );
-
-            });
-
-        });
-
+        requestAnimationFrame(restoreScroll);
     }
-);
+
+    requestAnimationFrame(restoreScroll);
+
+});
+
 </script>
 
 <script>
@@ -1751,6 +1753,7 @@ document.addEventListener(
 );
 
 </script>
+
 <button
     id="backToTop"
     class="back-to-top"
@@ -1758,6 +1761,7 @@ document.addEventListener(
 >
     ↑
 </button>
+
 <script>
 
 const backToTop =
@@ -1797,6 +1801,7 @@ backToTop.addEventListener(
 );
 
 </script>
+
 <script>
 
 const categoryButtons =
@@ -1820,14 +1825,13 @@ categoryButtons.forEach(
                         "category-" + category
                     );
 
+                if (subcategories) {
 
-                subcategories.classList.toggle(
-                    "open"
-                );
+                    subcategories.classList.toggle("open");
 
-                button.classList.toggle(
-                    "open"
-                );
+                    button.classList.toggle("open");
+
+                }
 
             }
         );
@@ -1836,6 +1840,7 @@ categoryButtons.forEach(
 );
 
 </script>
+
 </body>
 
 </html>

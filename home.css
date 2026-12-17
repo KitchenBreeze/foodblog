@@ -2753,6 +2753,70 @@ input:focus-visible {
     }
 }
 
+/* =================================
+   KITCHENBREEZE – KATEGORIE-KACHELN
+================================= */
+
+.home-category-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    width: 100%;
+}
+
+.home-category-grid > .home-category-card {
+    display: flex !important;
+    align-items: flex-end;
+    min-height: 260px !important;
+    padding: 25px !important;
+    border: 1px solid #c0a078 !important;
+    border-radius: 22px !important;
+    overflow: hidden;
+    background-color: #191819 !important;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.home-category-grid > .home-category-card:hover {
+    transform: translateY(-5px);
+    border-color: #e0bd8c !important;
+}
+
+.home-category-card .category-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+.home-category-card .category-content span {
+    color: #c0a078;
+}
+
+.home-category-card .category-content h3 {
+    color: #ffffff;
+    margin: 10px 0;
+}
+
+.home-category-card .category-content p {
+    color: #d0c8c0;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .home-category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .home-category-grid > .home-category-card {
+        min-height: 210px !important;
+        padding: 16px !important;
+        border-radius: 18px !important;
+    }
+}
+
 
 
 

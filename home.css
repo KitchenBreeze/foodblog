@@ -2711,6 +2711,48 @@ input:focus-visible {
 
 
 
+/* KitchenBreeze – Kategorie-Kacheln */
+.home-category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.home-category-card {
+    position: relative;
+    min-height: 230px;
+    border: 1px solid #c0a078;
+    border-radius: 22px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #242122, #151415);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(192, 160, 120, 0.16);
+}
+
+@media (max-width: 900px) {
+    .home-category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+@media (max-width: 500px) {
+    .home-category-grid {
+        gap: 12px;
+    }
+
+    .home-category-card {
+        min-height: 180px;
+        border-radius: 18px;
+    }
+}
+
 
 
 

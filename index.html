@@ -105,8 +105,8 @@
     </a>
 
     <a href="wochenplan.html">
-    Wochenplan
-</a>
+        Wochenplan
+    </a>
 
 </nav>
 
@@ -126,90 +126,127 @@
      HERO
 ========================================= -->
 
+
+<!-- =========================================
+     KITCHENBREEZE – EDITORIAL HERO
+========================================= -->
+
 <section class="home-hero">
 
     <div class="home-hero-inner">
 
+        <!-- LINKE SEITE: MARKENAUFTRITT -->
 
-        <img
-            class="home-logo"
-            src="images/logo1.png"
-            alt="KitchenBreeze"
-        >
+        <div class="home-hero-copy">
 
-
-        <p class="home-claim">
-            Selbst gemacht schmeckt einfach besser.
-        </p>
-
-
-        <h1>
-            Was möchtest du heute kochen?
-        </h1>
-
-
-        <p class="home-subtitle">
-            Entdecke einfache, leckere Rezepte für jeden Tag.
-        </p>
-
-
-
-        <!-- =====================================
-             SUCHLEISTE
-        ====================================== -->
-
-        <form
-            class="home-search"
-            id="homeSearch"
-        >
-
-            <span
-                class="search-icon"
-                aria-hidden="true"
+            <img
+                class="home-logo"
+                src="images/logo1.png"
+                alt="KitchenBreeze"
             >
-                ⌕
+
+            <p class="home-claim">
+                Selbst gemacht schmeckt einfach besser.
+            </p>
+
+            <span class="home-hero-eyebrow">
+                WILLKOMMEN BEI KITCHENBREEZE
             </span>
 
+            <h1>
+                Gute Küche.
+                <span>Gute Zutaten.</span>
+                Gute Momente.
+            </h1>
 
-            <input
-                id="searchInput"
-                type="search"
-                placeholder="Rezept, Zutat oder Gericht suchen ..."
-                autocomplete="off"
-                aria-label="Rezepte durchsuchen"
+            <p class="home-subtitle">
+                Entdecke besondere Rezeptideen,
+                einfache Alltagsgerichte und
+                neue Inspiration für deine Küche.
+            </p>
+
+            <form
+                class="home-search"
+                id="homeSearch"
             >
 
+                <span
+                    class="search-icon"
+                    aria-hidden="true"
+                >
+                    ⌕
+                </span>
 
-            <button
-                type="button"
-                class="home-search-clear"
-                id="searchClear"
-                aria-label="Suche löschen"
-                title="Suche löschen"
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Was möchtest du kochen?"
+                    autocomplete="off"
+                    aria-label="Rezepte durchsuchen"
+                >
+
+                <button
+                    type="button"
+                    class="home-search-clear"
+                    id="searchClear"
+                    aria-label="Suche löschen"
+                    title="Suche löschen"
+                >
+                    ×
+                </button>
+
+            </form>
+
+            <a
+                class="ingredient-button"
+                id="ingredientButton"
+                href="zutatenfinder.html"
             >
-                ×
-            </button>
+                Zutaten entdecken
+                <span aria-hidden="true">→</span>
+            </a>
 
-        </form>
+        </div>
 
 
-
-        <!-- =====================================
-             ZUTATENFINDER
-        ====================================== -->
+        <!-- RECHTE SEITE: REZEPT-HIGHLIGHT -->
 
         <a
-            class="ingredient-button"
-            id="ingredientButton"
-            href="zutatenfinder.html"
+            class="home-hero-feature"
+            id="homeHeroFeature"
+            href="rezepte.html"
+            aria-label="Rezept entdecken"
+            hidden
         >
-            Zutatenfinder
-        </a>
 
+            <img
+                id="homeHeroImage"
+                src=""
+                alt=""
+            >
+
+            <div class="home-hero-feature-overlay">
+
+                <span>
+                    INSPIRATION FÜR HEUTE
+                </span>
+
+                <h2 id="homeHeroTitle">
+                    Entdecke dein nächstes Lieblingsrezept
+                </h2>
+
+                <span class="home-hero-feature-link">
+                    Rezept entdecken →
+                </span>
+
+            </div>
+
+        </a>
 
     </div>
 
 </section>
+
 
 
 
@@ -574,7 +611,6 @@
 
 </footer>
 
-
 <script>
 
 
@@ -803,6 +839,40 @@ if (
             .slice(0, 5);
 
 
+/* =====================================
+   HERO-REZEPT AUTOMATISCH LADEN
+===================================== */
+
+const heroFeature =
+    document.getElementById("homeHeroFeature");
+
+const heroImage =
+    document.getElementById("homeHeroImage");
+
+const heroTitle =
+    document.getElementById("homeHeroTitle");
+
+if (
+    latestRecipes.length > 0 &&
+    heroFeature &&
+    heroImage &&
+    heroTitle
+) {
+
+    const heroRecipe = latestRecipes[0];
+
+    heroImage.src = heroRecipe.image;
+    heroImage.alt = heroRecipe.title;
+
+    heroTitle.textContent = heroRecipe.title;
+
+    heroFeature.href =
+        `recipes/${createSlug(heroRecipe.title)}.html`;
+
+    heroFeature.hidden = false;
+
+}
+
 
     /* =====================================
        REZEPTKARTEN ERSTELLEN
@@ -831,24 +901,24 @@ if (
 
                     <div class="home-recipe-content">
 
-    <h3>
-        ${recipe.title}
-    </h3>
+                        <h3>
+                            ${recipe.title}
+                        </h3>
 
-    <p class="home-recipe-time">
+                        <p class="home-recipe-time">
 
-        <span
-            class="home-time-icon"
-            aria-hidden="true"
-        ></span>
+                            <span
+                                class="home-time-icon"
+                                aria-hidden="true"
+                            ></span>
 
-        <span>
-            ${recipe.time?.total || ""}
-        </span>
+                            <span>
+                                ${recipe.time?.total || ""}
+                            </span>
 
-    </p>
+                        </p>
 
-</div>
+                    </div>
 
                 </a>
 
@@ -1163,8 +1233,6 @@ function createRecipeCard(recipe) {
     `;
 }
 
-
-
 /* =========================================
    SUCHERGEBNISSE ANZEIGEN
 ========================================= */
@@ -1436,7 +1504,7 @@ searchInput.addEventListener(
 
 <!-- =========================================
      MOBILE SLIDER DESIGN
-     
+
      Wird bewusst hier eingebunden, damit
      der Slider unabhängig von alten Regeln
      in home.css korrekt dargestellt wird.
@@ -1599,22 +1667,29 @@ searchInput.addEventListener(
 
 }
 
+
 #searchResultsGrid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
 }
 
+
 @media (max-width: 800px) {
+
     #searchResultsGrid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
 }
 
+
 @media (max-width: 500px) {
+
     #searchResultsGrid {
         grid-template-columns: 1fr;
     }
+
 }
 
 </style>

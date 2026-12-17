@@ -47,155 +47,117 @@
 <body>
 
 
+
 <!-- =========================================
-     MENÜ
+     KITCHENBREEZE NAVIGATION
 ========================================= -->
 
-<button
-    class="home-menu-button"
-    id="menuBtn"
-    aria-label="Menü öffnen"
-    aria-controls="sideMenu"
-    aria-expanded="false"
->
+<header class="kb-header">
 
-    <span></span>
-    <span></span>
-    <span></span>
+    <a href="index.html" class="kb-brand">
+        <img src="images/logo1.png" alt="KitchenBreeze">
+    </a>
 
-</button>
+    <nav class="kb-nav" aria-label="Hauptnavigation">
+        <a href="index.html" class="active">Startseite</a>
+        <a href="rezepte.html">Rezepte</a>
+        <a href="zutatenfinder.html">Zutatenfinder</a>
+        <a href="favoriten.html">Favoriten</a>
+        <a href="wochenplan.html">Wochenplan</a>
+    </nav>
 
+    <button
+        class="home-menu-button"
+        id="menuBtn"
+        aria-label="Menü öffnen"
+        aria-controls="sideMenu"
+        aria-expanded="false"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-<nav
-    class="home-side-menu"
-    id="sideMenu"
-    aria-label="Hauptnavigation"
->
+</header>
+
+<nav class="home-side-menu" id="sideMenu" aria-label="Mobile Navigation">
 
     <div class="home-menu-logo">
-
-        <img
-            src="images/logo1.png"
-            alt="KitchenBreeze"
-        >
-
+        <img src="images/logo1.png" alt="KitchenBreeze">
     </div>
 
-
-    <a
-        href="index.html"
-        class="active"
-    >
-        Startseite
-    </a>
-
-
-    <a href="rezepte.html">
-        Rezepte
-    </a>
-
-
-    <a href="zutatenfinder.html">
-        Zutatenfinder
-    </a>
-
-
-    <a href="favoriten.html">
-        Favoriten
-    </a>
-
-    <a href="wochenplan.html">
-        Wochenplan
-    </a>
+    <a href="index.html" class="active">Startseite</a>
+    <a href="rezepte.html">Rezepte</a>
+    <a href="zutatenfinder.html">Zutatenfinder</a>
+    <a href="favoriten.html">Favoriten</a>
+    <a href="wochenplan.html">Wochenplan</a>
 
 </nav>
 
-
-<div
-    class="home-overlay"
-    id="overlay"
->
-</div>
-
-
+<div class="home-overlay" id="overlay"></div>
 
 <main>
 
-
 <!-- =========================================
      HERO
-========================================= -->
-
-
-<!-- =========================================
-     KITCHENBREEZE – EDITORIAL HERO
 ========================================= -->
 
 <section class="home-hero">
 
     <div class="home-hero-inner">
 
-        <img
-            class="home-logo"
-            src="images/logo1.png"
-            alt="KitchenBreeze"
-        >
+        <div class="home-hero-copy">
 
-        <p class="home-claim">
-            Selbst gemacht schmeckt einfach besser.
-        </p>
+            <p class="home-welcome">Willkommen bei</p>
 
-        <h1>
-            Was möchtest du heute kochen?
-        </h1>
+            <h1>
+                KitchenBreeze <span>♡</span>
+            </h1>
 
-        <p class="home-subtitle">
-            Entdecke einfache, leckere Rezepte für jeden Tag.
-        </p>
+            <p class="home-claim">
+                Selbst gemacht schmeckt einfach besser.
+            </p>
 
-        <form
-            class="home-search"
-            id="homeSearch"
-        >
+            <p class="home-subtitle">
+                Entdecke köstliche Rezepte, die Freude
+                auf den nächsten Bissen machen.
+            </p>
 
-            <span
-                class="search-icon"
-                aria-hidden="true"
+            <form class="home-search" id="homeSearch">
+
+                <span class="search-icon" aria-hidden="true">⌕</span>
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Rezepte suchen ..."
+                    autocomplete="off"
+                    aria-label="Rezepte durchsuchen"
+                >
+
+                <button
+                    type="button"
+                    class="home-search-clear"
+                    id="searchClear"
+                    aria-label="Suche löschen"
+                >×</button>
+
+            </form>
+
+            <a
+                class="ingredient-button"
+                id="ingredientButton"
+                href="zutatenfinder.html"
             >
-                ⌕
-            </span>
+                Lass dich inspirieren. ♡
+            </a>
 
-            <input
-                id="searchInput"
-                type="search"
-                placeholder="Rezept, Zutat oder Gericht suchen ..."
-                autocomplete="off"
-                aria-label="Rezepte durchsuchen"
-            >
-
-            <button
-                type="button"
-                class="home-search-clear"
-                id="searchClear"
-                aria-label="Suche löschen"
-                title="Suche löschen"
-            >
-                ×
-            </button>
-
-        </form>
-
-        <a
-            class="ingredient-button"
-            id="ingredientButton"
-            href="zutatenfinder.html"
-        >
-            Zutatenfinder
-        </a>
+        </div>
 
     </div>
 
 </section>
+
 
 
 

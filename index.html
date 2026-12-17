@@ -47,56 +47,80 @@
 <body>
 
 
-
 <!-- =========================================
-     KITCHENBREEZE NAVIGATION
+     MENÜ
 ========================================= -->
 
-<header class="kb-header">
+<button
+    class="home-menu-button"
+    id="menuBtn"
+    aria-label="Menü öffnen"
+    aria-controls="sideMenu"
+    aria-expanded="false"
+>
 
-    <a href="index.html" class="kb-brand">
-        <img src="images/logo1.png" alt="KitchenBreeze">
-    </a>
+    <span></span>
+    <span></span>
+    <span></span>
 
-    <nav class="kb-nav" aria-label="Hauptnavigation">
-        <a href="index.html" class="active">Startseite</a>
-        <a href="rezepte.html">Rezepte</a>
-        <a href="zutatenfinder.html">Zutatenfinder</a>
-        <a href="favoriten.html">Favoriten</a>
-        <a href="wochenplan.html">Wochenplan</a>
-    </nav>
+</button>
 
-    <button
-        class="home-menu-button"
-        id="menuBtn"
-        aria-label="Menü öffnen"
-        aria-controls="sideMenu"
-        aria-expanded="false"
-    >
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
 
-</header>
-
-<nav class="home-side-menu" id="sideMenu" aria-label="Mobile Navigation">
+<nav
+    class="home-side-menu"
+    id="sideMenu"
+    aria-label="Hauptnavigation"
+>
 
     <div class="home-menu-logo">
-        <img src="images/logo1.png" alt="KitchenBreeze">
+
+        <img
+            src="images/logo1.png"
+            alt="KitchenBreeze"
+        >
+
     </div>
 
-    <a href="index.html" class="active">Startseite</a>
-    <a href="rezepte.html">Rezepte</a>
-    <a href="zutatenfinder.html">Zutatenfinder</a>
-    <a href="favoriten.html">Favoriten</a>
-    <a href="wochenplan.html">Wochenplan</a>
+
+    <a
+        href="index.html"
+        class="active"
+    >
+        Startseite
+    </a>
+
+
+    <a href="rezepte.html">
+        Rezepte
+    </a>
+
+
+    <a href="zutatenfinder.html">
+        Zutatenfinder
+    </a>
+
+
+    <a href="favoriten.html">
+        Favoriten
+    </a>
+
+    <a href="wochenplan.html">
+    Wochenplan
+</a>
 
 </nav>
 
-<div class="home-overlay" id="overlay"></div>
+
+<div
+    class="home-overlay"
+    id="overlay"
+>
+</div>
+
+
 
 <main>
+
 
 <!-- =========================================
      HERO
@@ -106,59 +130,86 @@
 
     <div class="home-hero-inner">
 
-        <div class="home-hero-copy">
 
-            <p class="home-welcome">Willkommen bei</p>
+        <img
+            class="home-logo"
+            src="images/logo1.png"
+            alt="KitchenBreeze"
+        >
 
-            <h1>
-                KitchenBreeze <span>♡</span>
-            </h1>
 
-            <p class="home-claim">
-                Selbst gemacht schmeckt einfach besser.
-            </p>
+        <p class="home-claim">
+            Selbst gemacht schmeckt einfach besser.
+        </p>
 
-            <p class="home-subtitle">
-                Entdecke köstliche Rezepte, die Freude
-                auf den nächsten Bissen machen.
-            </p>
 
-            <form class="home-search" id="homeSearch">
+        <h1>
+            Was möchtest du heute kochen?
+        </h1>
 
-                <span class="search-icon" aria-hidden="true">⌕</span>
 
-                <input
-                    id="searchInput"
-                    type="search"
-                    placeholder="Rezepte suchen ..."
-                    autocomplete="off"
-                    aria-label="Rezepte durchsuchen"
-                >
+        <p class="home-subtitle">
+            Entdecke einfache, leckere Rezepte für jeden Tag.
+        </p>
 
-                <button
-                    type="button"
-                    class="home-search-clear"
-                    id="searchClear"
-                    aria-label="Suche löschen"
-                >×</button>
 
-            </form>
 
-            <a
-                class="ingredient-button"
-                id="ingredientButton"
-                href="zutatenfinder.html"
+        <!-- =====================================
+             SUCHLEISTE
+        ====================================== -->
+
+        <form
+            class="home-search"
+            id="homeSearch"
+        >
+
+            <span
+                class="search-icon"
+                aria-hidden="true"
             >
-                Lass dich inspirieren. ♡
-            </a>
+                ⌕
+            </span>
 
-        </div>
+
+            <input
+                id="searchInput"
+                type="search"
+                placeholder="Rezept, Zutat oder Gericht suchen ..."
+                autocomplete="off"
+                aria-label="Rezepte durchsuchen"
+            >
+
+
+            <button
+                type="button"
+                class="home-search-clear"
+                id="searchClear"
+                aria-label="Suche löschen"
+                title="Suche löschen"
+            >
+                ×
+            </button>
+
+        </form>
+
+
+
+        <!-- =====================================
+             ZUTATENFINDER
+        ====================================== -->
+
+        <a
+            class="ingredient-button"
+            id="ingredientButton"
+            href="zutatenfinder.html"
+        >
+            Zutatenfinder
+        </a>
+
 
     </div>
 
 </section>
-
-
 
 
 
@@ -523,6 +574,7 @@
 
 </footer>
 
+
 <script>
 
 
@@ -751,40 +803,6 @@ if (
             .slice(0, 5);
 
 
-/* =====================================
-   HERO-REZEPT AUTOMATISCH LADEN
-===================================== */
-
-const heroFeature =
-    document.getElementById("homeHeroFeature");
-
-const heroImage =
-    document.getElementById("homeHeroImage");
-
-const heroTitle =
-    document.getElementById("homeHeroTitle");
-
-if (
-    latestRecipes.length > 0 &&
-    heroFeature &&
-    heroImage &&
-    heroTitle
-) {
-
-    const heroRecipe = latestRecipes[0];
-
-    heroImage.src = heroRecipe.image;
-    heroImage.alt = heroRecipe.title;
-
-    heroTitle.textContent = heroRecipe.title;
-
-    heroFeature.href =
-        `recipes/${createSlug(heroRecipe.title)}.html`;
-
-    heroFeature.hidden = false;
-
-}
-
 
     /* =====================================
        REZEPTKARTEN ERSTELLEN
@@ -813,24 +831,24 @@ if (
 
                     <div class="home-recipe-content">
 
-                        <h3>
-                            ${recipe.title}
-                        </h3>
+    <h3>
+        ${recipe.title}
+    </h3>
 
-                        <p class="home-recipe-time">
+    <p class="home-recipe-time">
 
-                            <span
-                                class="home-time-icon"
-                                aria-hidden="true"
-                            ></span>
+        <span
+            class="home-time-icon"
+            aria-hidden="true"
+        ></span>
 
-                            <span>
-                                ${recipe.time?.total || ""}
-                            </span>
+        <span>
+            ${recipe.time?.total || ""}
+        </span>
 
-                        </p>
+    </p>
 
-                    </div>
+</div>
 
                 </a>
 
@@ -1145,6 +1163,8 @@ function createRecipeCard(recipe) {
     `;
 }
 
+
+
 /* =========================================
    SUCHERGEBNISSE ANZEIGEN
 ========================================= */
@@ -1416,7 +1436,7 @@ searchInput.addEventListener(
 
 <!-- =========================================
      MOBILE SLIDER DESIGN
-
+     
      Wird bewusst hier eingebunden, damit
      der Slider unabhängig von alten Regeln
      in home.css korrekt dargestellt wird.
@@ -1579,29 +1599,22 @@ searchInput.addEventListener(
 
 }
 
-
 #searchResultsGrid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
 }
 
-
 @media (max-width: 800px) {
-
     #searchResultsGrid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
 }
 
-
 @media (max-width: 500px) {
-
     #searchResultsGrid {
         grid-template-columns: 1fr;
     }
-
 }
 
 </style>
@@ -1609,4 +1622,4 @@ searchInput.addEventListener(
 
 </body>
 
-</html>
+</html> 

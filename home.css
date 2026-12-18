@@ -2818,6 +2818,32 @@ input:focus-visible {
 }
 
 
+/* Warme, natürliche Kategoriefarben */
+
+.category-all {
+    background: linear-gradient(135deg, #a98a69, #c2a582);
+}
+
+.category-vegetarian {
+    background: linear-gradient(135deg, #829071, #a5b092);
+}
+
+.category-vegan {
+    background: linear-gradient(135deg, #6e876f, #9caf91);
+}
+
+.category-quick {
+    background: linear-gradient(135deg, #ad8068, #c49a7e);
+}
+
+
+
+
+
+
+
+
+
 
 
 

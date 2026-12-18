@@ -2818,6 +2818,304 @@ input:focus-visible {
 }
 
 
+/* =========================================
+   KITCHENBREEZE – NEUES WARMES FARBSCHEMA
+   Schritt 1: Helles Premium-Design
+========================================= */
+
+:root {
+    --kb-bg: #f7f3ec;
+    --kb-card: #fffdf9;
+    --kb-card-hover: #f1e9dd;
+
+    --kb-text: #44372d;
+    --kb-muted: #817467;
+
+    --kb-accent: #aa855c;
+    --kb-accent-dark: #896746;
+
+    --kb-border: rgba(130, 102, 73, 0.18);
+
+    --kb-shadow: 0 12px 32px rgba(83, 64, 43, 0.09);
+
+    --kb-radius: 22px;
+}
+
+/* Seitenhintergrund und Grundschrift */
+
+body {
+    background: #f7f3ec;
+    color: #44372d;
+}
+
+/* Menübutton */
+
+.home-menu-button {
+    background: rgba(255, 253, 249, 0.96);
+    border-color: #e4d8c8;
+    box-shadow: 0 5px 18px rgba(83, 64, 43, 0.10);
+}
+
+.home-menu-button span {
+    background: #594637;
+}
+
+.home-menu-button:hover {
+    background: #eee5d9;
+}
+
+/* Seitenmenü */
+
+.home-side-menu {
+    background: #fffdf9;
+    border-right: 1px solid #e8ded1;
+    box-shadow: 12px 0 35px rgba(83, 64, 43, 0.12);
+}
+
+.home-side-menu a {
+    color: #514235;
+}
+
+.home-side-menu a:hover,
+.home-side-menu a.active {
+    background: #f0e7da;
+    color: #99734d;
+}
+
+/* Menü-Overlay */
+
+.home-overlay {
+    background: rgba(57, 43, 31, 0.35);
+}
+
+/* Oberer Bereich – weiterhin ohne Hintergrundbild */
+
+.home-hero {
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #fffdf8 0%,
+            #f7f3ec 65%,
+            #f3ece1 100%
+        );
+}
+
+.home-hero h1 {
+    color: #493a2e;
+    text-shadow: none;
+}
+
+.home-claim {
+    color: #9a7958;
+}
+
+.home-subtitle {
+    color: #817467;
+}
+
+.home-hero::after {
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(170, 133, 92, 0.35),
+        transparent
+    );
+}
+
+/* Suchfeld */
+
+.home-search input {
+    background: #fffdf9;
+    color: #44372d;
+    border-color: #e4d8c8;
+    box-shadow: 0 8px 25px rgba(83, 64, 43, 0.07);
+}
+
+.home-search input::placeholder {
+    color: #a39789;
+}
+
+.home-search input:focus {
+    border-color: #b8946b;
+    box-shadow: 0 0 0 4px rgba(170, 133, 92, 0.12);
+}
+
+.search-icon {
+    color: #a27b50;
+}
+
+.home-search-clear {
+    color: #817467;
+}
+
+/* Zutatenfinder */
+
+.ingredient-button {
+    background: linear-gradient(135deg, #b9956c, #96734f);
+    border: 1px solid #a9855d;
+    color: #fffdf9;
+    box-shadow: 0 7px 20px rgba(83, 64, 43, 0.12);
+}
+
+.ingredient-button:hover {
+    background: #896746;
+}
+
+/* Überschriften */
+
+.home-section-heading h2,
+.home-search-results-heading h2 {
+    color: #493a2e;
+}
+
+.home-section-heading > span,
+.home-search-results-heading span {
+    color: #a17b52;
+}
+
+.home-section-heading p {
+    color: #817467;
+}
+
+/* Kategorien – vorhandene Kartenform bleibt erhalten */
+
+.home-category-card {
+    border-color: #d7c3a9;
+    box-shadow: 0 9px 24px rgba(83, 64, 43, 0.10);
+}
+
+/* Warme, natürliche Kategoriefarben */
+
+.category-all {
+    background: linear-gradient(135deg, #a98a69, #c2a582);
+}
+
+.category-vegetarian {
+    background: linear-gradient(135deg, #829071, #a5b092);
+}
+
+.category-vegan {
+    background: linear-gradient(135deg, #6e876f, #9caf91);
+}
+
+.category-quick {
+    background: linear-gradient(135deg, #ad8068, #c49a7e);
+}
+
+/* Rezept-Slider */
+
+.home-slider .home-recipe-card {
+    background: #fffdf9;
+    border-color: #e7dccf;
+    box-shadow: 0 12px 30px rgba(83, 64, 43, 0.09);
+}
+
+.home-slider .home-recipe-content h3,
+.home-slider-track .home-recipe-content h3 {
+    color: #493a2e;
+}
+
+.home-slider .home-recipe-content p,
+.home-slider-track .home-recipe-time {
+    color: #817467;
+}
+
+.home-slider-track .home-recipe-image {
+    background: #f0e9df;
+}
+
+.home-time-icon {
+    border-color: #aa855c;
+}
+
+/* Slider-Pfeile */
+
+.home-slider-arrow {
+    background: #fffdf9;
+    border-color: #e2d4c3;
+    color: #806344;
+    box-shadow: 0 5px 18px rgba(83, 64, 43, 0.12);
+}
+
+.home-slider-arrow:hover {
+    background: #eee5d9;
+}
+
+.home-slider-dot {
+    background: #d5c8b8;
+}
+
+.home-slider-dot.active {
+    background: #aa855c;
+}
+
+/* Mehr-Rezepte-Link */
+
+.home-more a {
+    border-color: #b18b63;
+    color: #8e6d4c;
+}
+
+.home-more a:hover {
+    background: #aa855c;
+    color: #fffdf9;
+}
+
+/* Suchergebnisse */
+
+.home-search-result-card {
+    background: #fffdf9;
+    border-color: #e7dccf;
+    box-shadow: 0 8px 24px rgba(83, 64, 43, 0.08);
+}
+
+.home-search-result-content h3 {
+    color: #493a2e;
+}
+
+.home-search-result-content p {
+    color: #817467;
+}
+
+.home-no-results {
+    background: #fffdf9;
+    border-color: #e7dccf;
+    color: #817467;
+}
+
+.home-no-results h3 {
+    color: #493a2e;
+}
+
+/* Footer */
+
+.home-footer {
+    background: #eee6da;
+    border-top-color: #e1d4c3;
+    color: #493a2e;
+}
+
+.footer-main p,
+.footer-copyright {
+    color: #817467;
+}
+
+.footer-links a {
+    color: #594637;
+}
+
+.footer-links a:hover {
+    color: #a17b52;
+}
+
+/* Tastatur-Fokus */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline-color: #aa855c;
+}
+
 
 
 

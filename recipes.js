@@ -15484,9 +15484,9 @@ tips:[
 
         "Währenddessen die Rinderbrühe mit der Worcestersauce vermischen und mit in den Topf geben.",
 
-        "Den Reis ungewaschen hinzufügen (damit die Stärke des Reises die Sauce cremig macht). Alles aufkochen lassen und anschließend bei niedriger Hitze mit geschlossenem Deckel und gelegentlichem Rühren etwa 20 Minuten köcheln lassen, bis der Reis gar ist.",
+        "Den Reis ungewaschen hinzufügen <i>(damit die Stärke des Reises die Sauce cremig macht)</i>. Alles aufkochen lassen und anschließend bei niedriger Hitze mit geschlossenem Deckel und gelegentlichem Rühren etwa 20 Minuten köcheln lassen, bis der Reis gar ist.",
 
-        "Etwa 5 Minuten vor Ende der Kochzeit die Kidneybohnen abgießen, abspülen und zum Reis geben.",
+        "Ca. 5 Minuten vor Ende der Kochzeit die Kidneybohnen abgießen, abspülen und zum Reis geben.",
 
         "Sobald der Reis gar ist, den Topf vom Herd nehmen und den geriebenen Gouda unterrühren, bis er geschmolzen ist. Anschließend servieren."
     ]

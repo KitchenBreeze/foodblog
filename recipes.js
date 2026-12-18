@@ -2392,7 +2392,7 @@ const RECIPES = [
         "Baguette mit Weizenmehl Type 550",
         "einfache Brotrezepte"
     ],
-    category: [ "Übernachtgare", "Backen", "Brot & Brötchen", "ohne Ei", "Vegan", "Vegetarisch"],
+    category: [ "Übernachtgare", "Backen", "Brot & Brötchen", "Hefe","ohne Ei", "Vegan", "Vegetarisch"],
     image: "images/Baguette.jpeg",
     time:{
         preparation:"20 min",
@@ -2648,7 +2648,7 @@ const RECIPES = [
     tips: [
         "Du wirst die Brezeln auf zwei Bleche aufteilen müssen. Deshalb kannst du die eine Hälfte der fertigen Teiglinge nach bestandenem Fingertest in den Tiefkühler und die andere Hälfte in den Kühlschrank stellen. Sobald du die eine Hälfte zum Belaugen holst, kannst du die andere in den Tiefkühler stellen."
     ],
-    category: ["Brot & Brötchen", "ohne Ei","Backen"], 
+    category: ["Brot & Brötchen", "ohne Ei","Hefe","Backen"], 
     image: "images/Brezeln.jpeg",
     time:{
         preparation:"38 min",
@@ -2773,7 +2773,7 @@ const RECIPES = [
     tips: [
         "Du wirst die Laugenstangen auf zwei Bleche aufteilen müssen. Deshalb kannst du die eine Hälfte der fertigen Teiglinge nach bestandenem Fingertest in den Tiefkühler und die andere Hälfte in den Kühlschrank stellen. Sobald du die eine Hälfte zum Belaugen holst, kannst du die andere in den Tiefkühler stellen."
     ],
-    category: ["ohne Ei","Brot & Brötchen", "Backen"], 
+    category: ["ohne Ei","Brot & Brötchen", "Hefe","Backen"], 
     image: "images/Laugenstangen.jpeg",
     time:{
         preparation:"38 min",
@@ -3605,7 +3605,7 @@ steps: [
         "einfache Backrezepte",
         "Hefeschnecken mit Trockenhefe"
     ],
-    category: ["Teilchen","ohne Ei", "Vegetarisch", "Backen"],
+    category: ["Teilchen","ohne Ei", "Vegetarisch","Hefe", "Backen"],
     image: "images/Kirschhefeschnecken.jpeg",
     time:{
         preparation: "45 min",
@@ -4052,7 +4052,7 @@ steps: [
         "Brot zum Grillen",
         "Fladenbrot als Beilage"
     ],
-    category: ["Brot & Brötchen","ohne Ei", "Vegetarisch", "Vegan", "Backen"], 
+    category: ["Brot & Brötchen","ohne Ei", "Vegetarisch","Hefe", "Vegan", "Backen"], 
     image: "images/Mini-Lagana.jpeg",
     time:{
         preparation: "25 min",
@@ -5148,7 +5148,7 @@ steps: [
        tips: [
         "Für die Streusel sollte die Butter möglichst kalt sein und auch beim Verarbeiten kalt bleiben. Falls du sehr warme Hände hast, kannst du sie vor dem Kneten der Streusel mit kaltem Wasser abspülen.",
     ],
-    category: ["Vegetarisch", "Kuchen & Torten", "Backen"],
+    category: ["Vegetarisch", "Kuchen & Torten","Hefe", "Backen"],
     image: "images/zwetschgenkuchen.jpeg",
 
     time: {
@@ -5462,7 +5462,7 @@ steps: [
         "Brot mit Olivenöl",
         "Brot mit Trockenhefe"
     ],
-    category: ["Brot & Brötchen", "ohne Ei", "Vegetarisch", "Vegan", "Übernachtgare", "Backen"],
+    category: ["Brot & Brötchen", "ohne Ei", "Vegetarisch", "Vegan", "Übernachtgare","Hefe", "Backen"],
     image: "images/ciabatta.jpeg",
 
     time: {
@@ -5848,7 +5848,7 @@ steps: [
         "selbstgemachte Frühstücksbrötchen",
         "herzhafte Brötchen"
     ],
-    category: ["Brot & Brötchen", "ohne Ei", "Vegetarisch", "Vegan", "Backen"],
+    category: ["Brot & Brötchen", "ohne Ei", "Vegetarisch", "Hefe","Vegan", "Backen"],
     image: "images/kürbiskern-karotten-brötchen.jpeg",
 
     time: {
@@ -6182,7 +6182,7 @@ steps: [
         "[[caprese-salat|Caprese-Salat]] passt wunderbar zu dem Focaccia.", 
         "Für eine knusprige Kruste das Focaccia nach dem Backen mit Olivenöl bestreichen und nochmals ca. 2-3 min in den abgeschalteten Backofen stellen." 
     ], 
-    category: ["Brot & Brötchen","ohne Ei", "Vegan", "Vegetarisch", "Übernachtgare", "Backen"],  
+    category: ["Brot & Brötchen","ohne Ei", "Vegan", "Vegetarisch", "Hefe","Übernachtgare", "Backen"],  
     image: "images/fluffiges-foccacia.jpeg",  
   
     time: {  
@@ -6380,7 +6380,7 @@ steps: [
         "Gebäck mit Zuckerguss",
         "süßes Gebäck zum Kaffee"
     ],
-    category: ["ohne Ei", "Backen", "Vegetarisch", "Teilchen"],  
+    category: ["ohne Ei", "Backen", "Vegetarisch", "Hefe","Teilchen"],  
     image: "images/apfel-zimt-schnecken.jpeg",  
   
     time: {  
@@ -7057,7 +7057,7 @@ steps: [
     tips: [
         "Dass der Teig elastisch ist, sieht man gut daran, dass der Teig beim Herausziehen des Knethakens ohne zu reißen mitgezogen wird."
     ],
-    category: ["Brot & Brötchen", "Übernachtgare", "Vegetarisch", "Backen"],
+    category: ["Brot & Brötchen", "Übernachtgare", "Vegetarisch", "Hefe","Backen"],
     image: "images/brioche-mit-übernachtgare.jpeg",
     time: {
         preparation: "25 min",
@@ -7341,7 +7341,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "vegetarische Brötchen",
         "Brötchen mit Trockenhefe ohne Ei"
     ],
-    category: ["Brot & Brötchen", "ohne Ei", "Vegetarisch", "Backen"],
+    category: ["Brot & Brötchen", "ohne Ei", "Vegetarisch", "Hefe","Backen"],
     image: "images/super-schnelle-Frühstücksbrötchen.jpeg",
     time: {
         preparation: "5 min",
@@ -8352,7 +8352,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "einfache Pizza Rezepte",
         "vegetarische Pizza ohne Ei"
     ],
-    category: ["Belegte Backwaren", "Backen", "ohne Ei", "Kochen", "Ofengerichte", "Hauptgerichte", "Feste", "Halloween"],
+    category: ["Belegte Backwaren", "Backen", "ohne Ei", "Kochen", "Hefe","Ofengerichte", "Hauptgerichte", "Feste", "Halloween"],
     image: "images/wednesdaypizza.jpeg",
     time: {
         preparation: "34 min",
@@ -8476,7 +8476,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "einfaches glutenfreies Rezept",
         "glutenfreie Snacks für Kinder"
     ],
-    category: ["Belegte Backwaren", "Backen", "ohne Ei", "Vegetarisch", "Glutenfrei"],
+    category: ["Belegte Backwaren", "Backen", "ohne Ei","Hefe", "Vegetarisch", "Glutenfrei"],
     image: "images/glutenfreie-pizzaschnecken.jpeg",
     time: {
         preparation: "30 min",
@@ -9062,7 +9062,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "einfaches Krapfen Rezept",
         "Faschingsgebäck ohne Ei"
     ],
-    category: ["Teilchen", "Backen", "ohne Ei", "Vegetarisch"],
+    category: ["Teilchen", "Backen", "ohne Ei", "Hefe","Vegetarisch"],
     image: "images/krapfen-mit-pflaumenmus.jpeg",
     time: {
         preparation: "35 min",
@@ -9372,7 +9372,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Pflaumenmus Rezepte",
         "Vanillesauce zu Germknödeln"
     ],
-    category: ["Süße Hauptgerichte", "Backen", "Kochen", "ohne Ei", "Vegetarisch", "Hauptgerichte"],
+    category: ["Süße Hauptgerichte", "Backen", "Kochen", "Hefe","ohne Ei", "Vegetarisch", "Hauptgerichte"],
     image: "images/germknoedl.jpeg",
     time: {
         preparation: "35 min",
@@ -9578,7 +9578,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
     tips: [
         "Du wirst die Laugenknoten auf zwei Bleche aufteilen müssen. Deshalb kannst du die eine Hälfte der fertigen Teiglinge nach bestandenem Fingertest in den Tiefkühler und die andere Hälfte in den Kühlschrank stellen. Sobald du die eine Hälfte zum Belaugen herausholst, kannst du die andere in den Tiefkühler stellen."
     ],
-    category: ["Brot & Brötchen", "ohne Ei", "Backen"],
+    category: ["Brot & Brötchen", "ohne Ei","Hefe", "Backen"],
     image: "images/laugenknoten.jpeg",
     time: {
         preparation: "38 min",
@@ -10207,7 +10207,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "vegetarisches Brot",
         "Brot mit Trockenhefe"
     ],
-    category: ["Vegetarisch", "Backen", "Ohne Ei", "Brot & Brötchen"],
+    category: ["Vegetarisch", "Backen", "Ohne Ei", "Hefe","Brot & Brötchen"],
     image: "images/soft-white-farmhouseloaf.jpeg",
     time: {
         preparation: "45 min",
@@ -10826,7 +10826,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "einfaches Halloween Rezept",
         "vegetarisches Halloween Fingerfood"
     ],
-    category: ["Backen", "Belegte Backwaren", "Vegetarisch", "Feste", "ohne Ei", "Teilchen", "Snacks"],
+    category: ["Backen", "Belegte Backwaren", "Vegetarisch","Hefe", "Feste", "ohne Ei", "Teilchen", "Snacks"],
     image: "images/halloween-pizzaschnecken.jpeg",
     time: {
         preparation: "25 min",
@@ -10947,7 +10947,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "einfaches Zimtschnecken Rezept",
         "süßes Hefegebäck"
     ],
-    category: ["Backen", "Teilchen", "ohne Ei", "Vegetarisch"],
+    category: ["Backen", "Teilchen", "ohne Ei", "Hefe","Vegetarisch"],
     image: "images/cinamonrolls.jpeg",
     time: {
         preparation: "25 min",
@@ -11073,7 +11073,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Würstchen Snacks",
         "Halloween Party Essen"
     ],
-    category: ["Backen", "Snacks", "Halloween", "Feste", "ohne Ei", "Teilchen"],
+    category: ["Backen", "Snacks", "Halloween", "Hefe","Feste", "ohne Ei", "Teilchen"],
     image: "images/würstchenmumien-mit-selbstgemachtem-teig.jpeg",
     time: {
         preparation: "13 min",
@@ -11168,7 +11168,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
     tips: [
 "Der Sauerteig-Discard dient hier nur als zusätzlicher Geschmacksträger und nicht als Triebmittel. Wenn du also keinen zu Hause hast, kannst du stattdessen einfach 15 g mehr Roggenvollkornmehl und 15 g mehr Wasser und optional noch 1/2 TL Apfelessig für den leicht säuerlichen Geschmack verwenden."
     ],
-    category: ["Backen", "Brot & Brötchen",  "ohne Ei", "Vegan", "Vegetarisch"],
+    category: ["Backen", "Brot & Brötchen","Hefe",  "ohne Ei", "Vegan", "Vegetarisch"],
     image: "images/saftkornbrötchen.jpeg",
     time: {
         preparation: "18 min",
@@ -11357,7 +11357,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "einfache Rezepte",
         "einfache Gerichte"
     ],
-    category: ["Backen", "Brot & Brötchen", "Vegan", "ohne Ei", "Vegetarisch"],
+    category: ["Backen", "Brot & Brötchen", "Vegan","Hefe", "ohne Ei", "Vegetarisch"],
     image: "images/ny-style-bagel.jpeg",
     time: {
         preparation: "30 min",
@@ -11912,7 +11912,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Gebäck zum Reformationstag",
         "einfache Backrezepte ohne Ei"
     ],
-    category: ["Backen", "Teilchen", "ohne Ei", "Vegetarisch"],
+    category: ["Backen", "Teilchen","Hefe","ohne Ei", "Vegetarisch"],
     image: "images/reformationsbrötchen.jpeg",
     time: {
         preparation: "10 min",
@@ -12042,7 +12042,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Rezepte mit Banane",
         "Hefegebäck mit Schokofüllung"
     ],
-    category: ["Backen", "ohne Ei", "Vegetarisch", "Teilchen"],
+    category: ["Backen", "ohne Ei", "Vegetarisch", "Hefe","Teilchen"],
     image: "images/schoko-bananen-hefeknoten.jpg",
     time: {
         preparation: "25 min",
@@ -12170,7 +12170,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Zimtstern Krapfen",
         "Krapfen aus dem Ofen"
     ],
-    category: ["Backen", "Teilchen", "ohne Ei", "Vegetarisch", "Feste", "Weihnachten"],
+    category: ["Backen", "Teilchen", "ohne Ei","Hefe", "Vegetarisch", "Feste", "Weihnachten"],
     image: "images/fluffige-hefe-zimtsterne-ohne-ei.jpeg",
     time: {
         preparation: "57 min",
@@ -12663,7 +12663,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
     tips: [
         "Je länger das Konfekt in der Dose durchzieht, desto besser schmeckt es."
     ],
-    category: ["Backen", "Teilchen", "Snacks", "ohne Ei", "Vegetarisch", "Feste", "Weihnachten"],
+    category: ["Backen", "Teilchen", "Snacks", "ohne Ei","Hefe","Vegetarisch", "Feste", "Weihnachten"],
     image: "images/stollenkonfekt.jpeg",
     time: {
         preparation: "30 min",
@@ -13095,7 +13095,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Tangzhong Rezept"
     ],
 
-    category: ["Backen", "Teilchen", "Vegetarisch", "ohne Ei", "Feste", "Weihnachten"],
+    category: ["Backen", "Teilchen", "Vegetarisch","Hefe", "ohne Ei", "Feste", "Weihnachten"],
     image: "images/fluffige-weckmaenner-ohne-ei.jpeg",
     time: {
         preparation: "10 min",
@@ -13228,7 +13228,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "herzhaftes Weihnachtsmarkt Essen"
     ],
 
-    category: ["Backen", "Belegte Backwaren", "ohne Ei", "Feste", "Weihnachten", "Brot und Brötchen"],
+    category: ["Backen", "Belegte Backwaren", "ohne Ei", "Feste", "Hefe","Weihnachten", "Brot und Brötchen"],
     image: "images/rahmfladen-mit-kartoffeln-und-speck.jpeg",
     time: {
         preparation: "33 min",
@@ -13433,7 +13433,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Gebäck für besondere Anlässe"
     ],
 
-    category: ["Backen", "Belegte Backwaren", "ohne Ei"],
+    category: ["Backen", "Belegte Backwaren","Hefe", "ohne Ei"],
     image: "images/mohnstriezel.jpeg",
     time: {
         preparation: "35 min",
@@ -14369,7 +14369,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
     tips: [
         "Wenn du es etwas würziger magst, kannst du einen Teil des Goudas auch durch einen kräftigen Bergkäse oder Emmentaler ersetzen."
     ],
-    category: ["Backen", "Kochen", "Hauptgerichte", "Feste", "Weihnachten", "Fleisch", "Belegte Backwaren"],
+    category: ["Backen", "Kochen", "Hauptgerichte", "Feste","Hefe", "Weihnachten", "Fleisch", "Belegte Backwaren"],
     image: "images/handbrot-wie-vom-weihnachtsmarkt.jpeg",
     time: {
         preparation: "1 Std",
@@ -14611,7 +14611,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "vegetarische Blechpizza"
     ],
 
-    category: ["Backen", "Kochen" , "Ofengerichte", "Belegte Backwaren","Hauptgerichte", "Vegetarisch"],
+    category: ["Backen", "Kochen" , "Ofengerichte","Hefe", "Belegte Backwaren","Hauptgerichte", "Vegetarisch"],
     image: "images/blechpizza.jpeg",
     time: {
         preparation: "45 min",
@@ -14786,7 +14786,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
 
         "Den Topf von der Herdplatte nehmen, Limettensaft, Salz und Pfeffer unterrühren und das Dhal ca. 5 Minuten bei geschlossenem Deckel ruhen lassen. <i>(Dabei dickt es noch etwas an.)</i>",
 
-        "Anschließend servieren und pur, mit Reis oder mit Brot genießen."
+        "Anschließend servieren und pur, mit Reis oder mit [[einfaches-topfbrot|Brot] genießen."
     ]
 },
 
@@ -14954,6 +14954,455 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Eine Pfanne mit etwas Öl erhitzen. Pro Pancake jeweils eine Portion Teig mit einem Eisportionierer in die Pfanne geben und leicht verteilen.",
 
         "Die Pancakes bei hoher Hitze etwa 2 Minuten auf einer Seite backen. Anschließend wenden und weitere 1–2 Minuten fertig backen."
+    ]
+},
+
+{
+    id: "164",
+    title: "einfache Vanillekipferl",
+    seoTitle: "Vanillekipferl – einfaches Rezept für zarte Weihnachtsplätzchen",
+    metaDescription: "Diese einfachen Vanillekipferl mit gemahlenen Mandeln und Butter sind wunderbar mürbe und zart. Ein klassisches Weihnachtsgebäck zum Selbermachen.",
+    keywords: [
+        "Vanillekipferl Rezept",
+        "einfache Vanillekipferl",
+        "Vanillekipferl selber machen",
+        "klassische Vanillekipferl",
+        "Vanillekipferl mit Mandeln",
+        "Vanillekipferl mit Butter",
+        "mürbe Vanillekipferl",
+        "zarte Vanillekipferl",
+        "Vanillekipferl backen",
+        "Vanillekipferl ohne Ei",
+        "Vanillekipferl ohne Ei Rezept",
+        "Weihnachtsplätzchen",
+        "Weihnachtsgebäck selber machen",
+        "Plätzchen mit Mandeln",
+        "Mandelkipferl",
+        "Vanillegebäck",
+        "plätzchen rezepte",
+        "weihnachten backen",
+        "weihnachtliches gebäck",
+        "kekse backen",
+        "deutsche kekse backen",
+        "eifache Kekse",
+        "Kipferl Rezept",
+        "einfaches Weihnachtsgebäck",
+        "Plätzchen mit Puderzucker",
+        "Vanillekipferl mit Puderzucker"
+    ],
+    category: ["Feste", "Backen", "Vegetarisch", "Snacks", "Weihnachten", "Kekse", "ohne Ei"],
+    image: "images/vanillekipferl.jpeg",
+    time: {
+        preparation: "18 min",
+        baking: "12 min",
+        resting: "30 min",
+        cooling: "30 min",
+        total: "1 Std 30min"
+    },
+
+    related: ["33", "83", "13"],
+    portions: "28 Stück",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Diese einfachen Vanillekipferl sind ein Klassiker in der Weihnachtsbäckerei.- Zarte, aromatische Plätzchen, die auf der Zunge zergehen.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Teig": [
+            "120 g Mehl <i>(Type 405)</i>",
+            "80 g kalte Butter",
+            "40 g gemahlene Mandeln",
+            "1/2 Pck. Vanillezucker",
+            "40 g Puderzucker",
+            "1 Prise Salz"
+        ],
+        "Zum Wälzen": [
+            "3 gehäufte EL Puderzucker",
+            "1/2 Pck. Vanillezucker"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        {
+            text: "Das Mehl mit den gemahlenen Mandeln, dem Puderzucker, dem Vanillezucker und dem Salz in einer Schüssel vermengen. Die kalte Butter in kleinen Stücken dazugeben und alles möglichst kurz zu einem Teig verkneten. (Der Teig darf noch einige Risse haben – das ist völlig in Ordnung!)",
+            images: ["images/vanillekipferl-teig.jpeg"]
+        },
+        {
+            text: "Den Teig in Frischhaltefolie wickeln und für 30 Minuten in den Kühlschrank legen."
+        },
+        {
+            text: "Nach der Ruhezeit den Teig mit den Händen noch einmal kurz durchkneten, damit er etwas geschmeidiger wird."
+        },
+        {
+            text: "Den Teig in etwa 10 g schwere Stücke teilen und diese zu ungefähr 10 cm langen Strängen mit spitz zulaufenden Enden formen."
+        },
+        {
+            text: "Die Teigstränge vorsichtig zu Halbmondformen biegen und auf ein mit Backpapier belegtes Backblech legen."
+        },
+        {
+            text: "Sobald alle Kipferl geformt sind, im vorgeheizten Backofen etwa 12 Minuten backen, bis die Spitzen leicht gebräunt sind."
+        },
+        {
+            text: "Die Vanillekipferl aus dem Ofen nehmen und etwa 5 Minuten abkühlen lassen."
+        },
+        {
+            text: "Den Puderzucker mit dem Vanillezucker in einer kleinen Schale vermengen. Die noch warmen Kipferl vorsichtig darin wenden und anschließend vollständig auskühlen lassen."
+        }
+    ]
+},
+
+{
+    id: "165",
+    title: "einfaches Topfbrot",
+    seoTitle: "Einfaches Topfbrot – knuspriges Brot mit wenig Hefe",
+    metaDescription: "Dieses einfache Topfbrot gelingt mit nur vier Zutaten: Mehl, Wasser, Salz und wenig Hefe. Durch die lange Gehzeit wird es innen luftig und außen knusprig.",
+    keywords: [
+        "Topfbrot Rezept",
+        "einfaches Topfbrot",
+        "Brot im Topf backen",
+        "Topfbrot selber machen",
+        "Brot ohne Kneten",
+        "No Knead Bread",
+        "einfaches Brot Rezept",
+        "Brot mit wenig Hefe",
+        "Brot mit Trockenhefe",
+        "Brot mit langer Gehzeit",
+        "Brot über Nacht",
+        "Brot mit Übernachtgare",
+        "knuspriges Topfbrot",
+        "Brot mit knuspriger Kruste",
+        "Brot mit lockerer Krume",
+        "Weizenbrot im Topf",
+        "Bauernbrot im Topf",
+        "selbst gebackenes Brot",
+        "Brot selber backen",
+        "einfaches Hefebrot",
+        "Brot aus vier Zutaten",
+        "Brot ohne Ei",
+        "veganes Brot",
+        "einfaches veganes Brot"
+    ],
+    category: ["Backen", "Vegetarisch", "Vegan", "Brot & Brötchen", "Übernachtgare", "Hefe", "ohne Ei"],
+    image: "images/topfbrot.jpeg",
+    time: {
+        preparation: "15 min",
+        baking: "45 min",
+        rising: "16 Std 30 min",
+        cooling: "30 min",
+        total: "18 Std"
+    },
+
+    related: ["33", "83", "13"],
+    portions: "1 Brot",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Dieses einfache Topfbrot kommt mit nur vier Zutaten aus und ist besonders unkompliziert in der Zubereitung. - Ideal für alle, die ohne großen Aufwand frisches, fluffiges Brot mit krachender Kruste selbst backen möchten.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Teig": [
+            "400 g Mehl <i>(Type 405)</i>",
+            "380 ml lauwarmes Wasser <i>(ca, 35°C)</i>",
+            "10 g Salz",
+            "2 g Trockenhefe"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Das Mehl mit dem Salz und der Trockenhefe in einer Schüssel vermischen. Das Wasser dazugießen und alles mit einem Löffel verrühren, bis sich die Zutaten gut verbunden haben.",
+
+        "Die Schüssel mit Frischhaltefolie abdecken und den Teig zunächst 2 Stunden bei Raumtemperatur und anschließend etwa 14–18 Stunden im Kühlschrank ruhen lassen.",
+
+        "Am nächsten Tag ein Stück Backpapier in eine Schüssel legen. Den Teig auf eine gut bemehlte Arbeitsfläche geben und rundherum mit Mehl bestäuben. Mit einer gut bemehlten Teigkarte die Teigränder rundherum zur Mitte schaufeln, bis ein einigermaßen rundes Laib entsteht.",
+
+        "Den Laib umdrehen, sodass die Naht unten liegt, und ihn mit der Teigkarte zu einer möglichst gleichmäßigen Kugel formen. <i>(Der Teig wird seine Form nicht zu 100 Prozent halten, sollte aber einigermaßen als Kugel erkennbar sein.)</i>",
+
+        "Die Teigkugel mit der Naht nach unten in die vorbereitete Schüssel auf das Backpapier legen und abdecken. Den Backofen mitsamt einem ofenfesten Topf mit Deckel (ca. 20 cm Durchmesser) auf 260 °C Ober-/Unterhitze vorheizen. Währenddessen den Teig weitere 30 Minuten ruhen lassen.",
+
+        "Anschließend den heißen Topf vorsichtig mit Ofenhandschuhen aus dem Ofen nehmen. Den Teig mitsamt dem Backpapier hineinheben und nach Belieben mit einem scharfen Messer kreuzförmig einschneiden. Den Deckel aufsetzen und das Brot 30 Minuten backen.",
+
+        "Danach die Temperatur auf 215 °C reduzieren, den Deckel abnehmen und das Brot weitere ca. 15 Minuten goldbraun backen. Es ist fertig, wenn es beim Klopfen auf die Unterseite hohl klingt.",
+
+        "Das Brot aus dem Ofen nehmen und auf einem Gitterrost am besten vollständig abkühlen lassen."
+    ]
+},
+
+{
+    id: "165",
+    title: "fluffige Kartoffelbrötchen",
+    seoTitle: "Kartoffelbrötchen – fluffige Brötchen mit Kartoffelflocken",
+    metaDescription: "Diese fluffigen Kartoffelbrötchen mit Dinkel- und Roggenmehl bleiben innen wunderbar weich und bekommen eine knusprige Kruste. Mit Übernachtgare einfach selbst backen.",
+    keywords: [
+        "Kartoffelbrötchen Rezept",
+        "fluffige Kartoffelbrötchen",
+        "Kartoffelbrötchen selber backen",
+        "Brötchen mit Kartoffelflocken",
+        "Kartoffelbrötchen mit Kartoffelpüreeflocken",
+        "Brötchen mit Kartoffelpüree",
+        "Dinkel Roggen Brötchen",
+        "Dinkelbrötchen mit Kartoffeln",
+        "Roggenbrötchen mit Kartoffeln",
+        "Brötchen mit Dinkelmehl",
+        "Brötchen mit Roggenmehl",
+        "Brötchen mit Übernachtgare",
+        "Brötchen über Nacht",
+        "Brötchen mit Trockenhefe",
+        "einfache Brötchen selber backen",
+        "knusprige Brötchen mit weicher Krume",
+        "Brötchen mit knuspriger Kruste",
+        "Kartoffelbrötchen ohne frische Hefe",
+        "Brötchen mit wenig Hefe",
+        "Brötchen Rezept einfach",
+        "selbst gebackene Brötchen",
+        "vegane Brötchen",
+        "Brötchen ohne Ei",
+        "kartoffelbrötchen rezept",
+        "backen mit kartoffeln",
+        "Dinkel Roggen Brötchen Rezept"
+    ],
+    category: ["Backen", "Vegetarisch", "Vegan", "Brot & Brötchen", "Übernachtgare", "Hefe", "ohne Ei"],
+    image: "images/fluffige-kartoffelbroetchen.jpeg",
+    time: {
+        preparation: "20 min",
+        baking: "15 min",
+        rising: "11 Std 30 min",
+        resting: "30 min",
+        cooling: "5 min",
+        total: "12 Std 40min"
+    },
+
+    related: ["30", "23", "63"],
+    portions: "6 Stück",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Das Quellstück sorgt für eine saftige, weiche Krume, während die Brötchen durch das Backen mit Dampf eine herrlich knusprige Kruste bekommen.– perfekt für frisch gebackene Brötchen zum Frühstück, Mittag- oder Abendessen.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Quellstück": [
+            "25 g Kartoffelpüreeflocken",
+            "120 ml kochendes Wasser"
+        ],
+        "Teig": [
+            "150 g Dinkelmehl <i>(Type 630)</i>",
+            "100 g Roggenmehl <i>(Type 997)</i>",
+            "150 ml lauwarmes Wasser <i>(ca. 30 °C)</i>",
+            "7 g Salz",
+            "7 g neutrales Öl",
+            "3 g Trockenhefe"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Für das Quellstück die Kartoffelpüreeflocken mit dem kochenden Wasser vermengen und etwa 30 Minuten ohne Abdeckung quellen lassen.",
+
+        "Anschließend das Dinkelmehl mit dem Roggenmehl, der Trockenhefe und dem Salz vermengen. In der Mitte eine Mulde formen, das Wasser, das Öl und das Quellstück hineingeben und alles mit einem Löffel kräftig verrühren, bis sich die Zutaten gut miteinander verbunden haben.",
+
+        "Den Teig in eine geölte Box mit Deckel geben (alternativ in eine Schüssel, die anschließend mit Frischhaltefolie abgedeckt wird). Den Teig abdecken und 30 Minuten bei Raumtemperatur ruhen lassen.",
+
+        "Anschließend mit feuchten Händen vorsichtig einen Durchgang Stretch and Fold durchführen. Dazu ein Stück des Teigrands nehmen, vorsichtig nach oben ziehen, bis ein leichter Widerstand spürbar ist (der Teig soll nicht reißen), und zur Mitte falten. Diesen Vorgang rundherum wiederholen, bis der gesamte Teig einmal gefaltet wurde.",
+
+        "Den Teig erneut abdecken und weitere 30 Minuten bei Raumtemperatur ruhen lassen. Anschließend für etwa 10–18 Stunden in den Kühlschrank stellen.",
+
+        "Am nächsten Tag den Teig vorsichtig auf eine mit Dinkelmehl bemehlte Arbeitsfläche geben, mit etwas Dinkelmehl bestäuben und mit einer bemehlten Teigkarte in 6 ungefähr gleich große Stücke teilen.",
+
+        "Die Teigstücke mit bemehlten Handkanten zu möglichst gleichmäßigen Kugeln rundwirken. Mit der glatten Seite nach unten auf ein mit Backpapier belegtes Backblech legen und abgedeckt etwa 30 Minuten bei Raumtemperatur ruhen lassen.",
+
+        "Mindestens 15 Minuten vor Ende der Ruhezeit den Backofen auf 230 °C Ober-/Unterhitze vorheizen. Dabei eine große, flache, feuerfeste Schale auf den Ofenboden stellen.",
+
+        "Das Blech in den Ofen schieben, Wasser in die vorgeheizte Schale gießen und die Ofentür sofort schließen. Die Brötchen 10 Minuten backen.",
+
+        "Anschließend die Schale mit dem Wasser vorsichtig aus dem Ofen nehmen und die Brötchen weitere etwa 5 Minuten backen, bis sie beim Klopfen auf die Unterseite hohl klingen.",
+
+        "Die Brötchen aus dem Ofen nehmen, auf ein Gitterrost legen und mindestens 5 Minuten abkühlen lassen."
+    ]
+},
+
+{
+    id: "166",
+    title: "schneller Radischensalat",
+    seoTitle: "Radieschensalat – einfach mit Gurke, Tomaten und Avocado",
+    metaDescription: "Dieser frische Radieschensalat mit Gurke, Tomaten, Avocado und Kidneybohnen ist in 30 Minuten zubereitet. Mit würzigem Senf-Kräuter-Dressing.",
+    keywords: [
+        "Radieschensalat Rezept",
+        "Radieschensalat mit Gurke",
+        "Radieschensalat mit Tomaten",
+        "Radieschensalat mit Avocado",
+        "Radieschensalat mit Kidneybohnen",
+        "Radieschensalat mit Dressing",
+        "Radieschensalat einfach",
+        "schneller Radieschensalat",
+        "frischer Radieschensalat",
+        "Radieschensalat mit Senfdressing",
+        "Radieschensalat mit Kräuterdressing",
+        "Salat mit Radieschen und Gurke",
+        "Gurkensalat mit Radieschen",
+        "Salat mit Radieschen und Avocado",
+        "Tomaten Gurken Salat mit Radieschen",
+        "gemischter Gemüsesalat",
+        "bunter Sommersalat",
+        "vegetarischer Salat mit Bohnen",
+        "veganer Salat mit Kidneybohnen",
+        "einfacher veganer Salat",
+        "Salat mit Kidneybohnen und Gemüse",
+        "Salat mit Senf Dressing",
+        "schneller Sommersalat",
+        "Salat in 30 Minuten"
+    ],
+    category: ["Kochen", "Vegetarisch", "Vegan", "Salate"],
+    image: "images/radieschensalat.jpeg",
+    time: {
+        preparation: "30 min",
+        total: "30min"
+    },
+
+    related: ["98", "53", "123"],
+    portions: "6 Portionen",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Herrlich frisch, knackig und in nur 30 Minuten zubereitet.-  Ob als leichte Hauptmahlzeit, Beilage zum Grillen oder frischer Salat fürs Buffet – Ein Salat, der zu vielen Gelegenheiten passt.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Salat": [
+            "2 Bund Radieschen",
+            "2 Salatgurken",
+            "500 g kleine Tomaten",
+            "2 Avocados",
+            "1 Dose Kidneybohnen <i>(à 400 g)</i>",
+            "1/2 Topf Kresse"
+        ],
+        "Dressing": [
+            "4 EL Olivenöl",
+            "4 EL Wasser",
+            "1 EL Senf",
+            "1 TL gefriergetrocknete Salatkräuter",
+            "2 TL saure Gurkenwasser",
+            "Salz",
+            "Pfeffer"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Die Blätter und Wurzelenden der Radieschen entfernen. Die Radieschen halbieren und anschließend in Scheiben schneiden.",
+
+        "Die Gurken nach Belieben schälen, längs vierteln und in Scheiben schneiden.",
+
+        "Die Tomaten in Scheiben schneiden.",
+
+        "Die Kidneybohnen abgießen und gründlich abspülen.",
+
+        "Die Avocados schälen, den Kern entfernen und das Fruchtfleisch in Würfel schneiden.",
+
+        "Für das Dressing alle Zutaten cremig verrühren. Das geschnittene Gemüse, die Kidneybohnen und die Kresse in eine große Schüssel geben, das Dressing hinzufügen und alles gut miteinander vermengen."
+    ]
+},
+
+{
+    id: "167",
+    title: "saftig-aromatischer Karottenkuchen",
+    seoTitle: "Saftiger Karottenkuchen mit Nüssen und Zitronenglasur",
+    metaDescription: "Dieser saftige Karottenkuchen mit Haselnüssen, Mandeln und feiner Orangennote ist wunderbar aromatisch. Mit süßer Zitronenglasur einfach selbst gebacken.",
+    keywords: [
+        "Karottenkuchen Rezept",
+        "saftiger Karottenkuchen",
+        "Karottenkuchen mit Nüssen",
+        "Karottenkuchen mit Haselnüssen",
+        "Karottenkuchen mit Mandeln",
+        "Karottenkuchen mit Zitronenglasur",
+        "Karottenkuchen mit Glasur",
+        "Karottenkuchen mit Orangenschale",
+        "einfacher Karottenkuchen",
+        "Karottenkuchen selber backen",
+        "Rüblikuchen Rezept",
+        "Rüblikuchen mit Nüssen",
+        "Möhrenkuchen Rezept",
+        "saftiger Möhrenkuchen",
+        "Möhrenkuchen mit Mandeln",
+        "Kuchen mit geraspelten Karotten",
+        "Karottenkuchen mit Öl",
+        "Karottenkuchen mit braunem Zucker",
+        "Karottenkuchen mit Honig",
+        "einfacher Nusskuchen",
+        "Osterkuchen mit Karotten",
+        "Kuchen mit Haselnüssen und Mandeln",
+        "Karottenkuchen aus der Springform"
+    ],
+    category: ["Backen", "Vegetarisch", "Kuchen & Torten"],
+    image: "images/saftig-aromatischer-karottenkuchen.jpeg",
+    time: {
+        preparation: "15 min",
+        cooling: "1 Std",
+        baking: "45 min",
+        total: "2 Std"
+    },
+
+    related: ["98", "53", "123"],
+    portions: "1 Kuchen",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Dieser saftige Karottenkuchen überzeugt mit einer wunderbar lockeren und aromatischen Krume. Fein geraspelte Karotten, gemahlene Haselnüsse und Mandeln sorgen für eine angenehme Saftigkeit, während Zimt, Muskat und Orangenschale dem Kuchen eine feine Würze verleihen. Abgerundet wird er mit einer süßen Zitronenglasur und optionalen Mandelplättchen. Ein unkomplizierter Kuchen für den Kaffeetisch, den Frühling oder die Osterzeit.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Teig": [
+            "200 g Mehl <i>(Type 405)</i>",
+            "380 g Karotten",
+            "80 g gemahlene Haselnüsse",
+            "70 g gemahlene Mandeln",
+            "30 g flüssiger Honig",
+            "50 g brauner Zucker",
+            "70 g weißer Zucker",
+            "1 Pck. Backpulver",
+            "4 Eier",
+            "200 ml neutrales Öl",
+            "1/2 TL Zimt",
+            "1 TL Orangenschale",
+            "1 Prise Salz",
+            "1 Prise Muskat"
+        ],
+        "Glasur": [
+            "100 g Puderzucker",
+            "1 TL Zitronensaft",
+            "2 EL Wasser <i>(nach Bedarf noch etwas mehr)</i>"
+        ],
+        "": [
+            "<i>Optional: Mandelplättchen</i>"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Den Backofen auf 180 °C Ober-/Unterhitze vorheizen und eine Springform (26 cm) einfetten.",
+
+        "Die Eier zusammen mit dem weißen Zucker, dem braunen Zucker und dem Honig in eine Schüssel geben.",
+
+        "Die Eiermischung etwa 3 Minuten zu einer homogenen, schaumigen Masse aufschlagen.",
+
+        "Das Öl langsam dazugießen und anschließend die Küchenmaschine ausschalten.",
+
+        "Mehl, Backpulver, Salz, Zimt, Muskat, gemahlene Haselnüsse und gemahlene Mandeln in einer separaten Schüssel vermischen.",
+
+        "In der Mitte eine Mulde formen, die Eiermischung hineingeben und alles kurz verrühren, bis sich die Zutaten gerade so miteinander verbunden haben.",
+
+        "Die Enden der Karotten entfernen, die Karotten schälen und fein raspeln.",
+
+        "Die geraspelten Karotten und die Orangenschale unter den Teig heben. Den Teig in die vorbereitete Form geben und glatt streichen. Im vorgeheizten Backofen etwa 45 Minuten backen, bis nur noch wenige leicht feuchte Krümel am Stäbchen haften.",
+
+        "Den Kuchen aus dem Ofen nehmen und etwa 1 Stunde abkühlen lassen. Anschließend vorsichtig aus der Form lösen.",
+
+        "Für die Glasur den Puderzucker mit dem Zitronensaft und dem Wasser verrühren. Bei Bedarf tröpfchenweise weiteres Wasser hinzufügen, bis eine dickflüssige, homogene Glasur entsteht.",
+
+        "Die Glasur auf dem Kuchen verteilen und nach Belieben mit einigen Mandelplättchen garnieren."
     ]
 },
 ]

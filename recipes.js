@@ -14726,7 +14726,9 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "rote linsen",
         "dahl"
     ],
-
+tips:[
+    "Das Dahl schmeckt wunderbar pur, mit Reis oder mit [[einfaches-topfbrot|leckerem Topfbrot]]."
+],
 
     category: ["Hauptgerichte", "Kochen" , "Vegan", "Vegetarisch"],
     image: "images/linsendahl.jpeg",
@@ -14781,7 +14783,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
 
         "Die passierten Tomaten unterrühren, erneut aufkochen und bei mittlerer Hitze weitere ca. 5 Minuten köcheln lassen. Dann die Kokosmilch hinzufügen und alles ca. 10 Minuten fertig köcheln lassen, bis das Dhal schön cremig und die Linsen gar sind. Dabei etwa alle paar Minuten einmal kräftig umrühren. <b>(Achtung: Beim Öffnen des Deckels kann es etwas spritzen!)</b>",
 
-        "Den Topf von der Herdplatte nehmen, Limettensaft, Salz und Pfeffer unterrühren und das Dhal ca. 5 Minuten bei geschlossenem Deckel ruhen lassen. <i>(Dabei dickt es noch etwas an.)</i> und pur, mit Reis oder mit [[einfaches-topfbrot|leckerem Topfbrot]] servieren"
+        "Den Topf von der Herdplatte nehmen, Limettensaft, Salz und Pfeffer unterrühren und das Dhal ca. 5 Minuten bei geschlossenem Deckel ruhen lassen. <i>(Dabei dickt es noch etwas an.)</i>"
     ]
 },
 

@@ -705,6 +705,82 @@ body {
     background: #0f0f10 !important;
     background-image: none !important;
 }
+
+/* Burgermenü – Position und Darstellung */
+.home-menu-button {
+    position: fixed;
+    top: 24px;
+    left: 24px;
+    z-index: 1002;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(192, 160, 120, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.home-menu-button span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #d4b58a;
+}
+
+.home-side-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1001;
+    width: 280px;
+    max-width: 85vw;
+    height: 100vh;
+    padding: 90px 25px 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.home-side-menu.open {
+    transform: translateX(0);
+}
+
+.home-side-menu a {
+    display: block;
+    padding: 14px 16px;
+    color: #f2eee9;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.home-menu-logo img {
+    display: block;
+    max-width: 150px;
+    height: auto;
+    margin: 0 auto 25px;
+}
+
+.home-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.65);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.home-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
 </style>
 
 </head>

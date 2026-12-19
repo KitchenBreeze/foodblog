@@ -694,12 +694,54 @@ h1 {
     margin: 40px auto 0;
     text-align: left;
 }
+.back {
+    display: block;
+    width: fit-content;
+    text-align: left;
+    margin: 0 0 25px 0;
+}
+
+body {
+    background: #0f0f10 !important;
+    background-image: none !important;
+}
 </style>
 
 </head>
 
 
 <body>
+
+<!-- MENÜ -->
+<button
+    class="home-menu-button"
+    id="menuBtn"
+    aria-label="Menü öffnen"
+    aria-controls="sideMenu"
+    aria-expanded="false"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<nav
+    class="home-side-menu"
+    id="sideMenu"
+    aria-label="Hauptnavigation"
+>
+    <div class="home-menu-logo">
+        <img src="images/logo1.png" alt="KitchenBreeze">
+    </div>
+
+    <a href="index.html">Startseite</a>
+    <a href="rezepte.html">Rezepte</a>
+    <a href="zutatenfinder.html" class="active">Zutatenfinder</a>
+    <a href="favoriten.html">Favoriten</a>
+    <a href="wochenplan.html">Wochenplan</a>
+</nav>
+
+<div class="home-overlay" id="overlay"></div>
 
 
 <div class="container">

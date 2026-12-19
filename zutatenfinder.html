@@ -701,10 +701,6 @@ h1 {
     margin: 0 0 25px 0;
 }
 
-body {
-    background: #0f0f10 !important;
-    background-image: none !important;
-}
 
 /* Burgermenü – Position und Darstellung */
 .home-menu-button {
@@ -780,6 +776,54 @@ body {
 .home-overlay.show {
     opacity: 1;
     visibility: visible;
+}
+
+html {
+    min-height: 100%;
+    background: #0f0f10;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(192, 160, 120, 0.16),
+            transparent 55%
+        ),
+        linear-gradient(
+            180deg,
+            #171514 0%,
+            #111112 45%,
+            #0f0f10 100%
+        ) !important;
+    background-attachment: fixed !important;
+    color: #f2eee9;
+}
+.home-menu-button {
+    left: auto !important;
+    right: 24px !important;
+    background: #171615 !important;
+    border: 1px solid rgba(192, 160, 120, 0.5) !important;
+}
+
+.home-menu-button span {
+    background: #d4b58a !important;
+}
+
+.home-side-menu {
+    background: #171615 !important;
+    color: #f2eee9 !important;
+}
+
+.home-side-menu a {
+    color: #f2eee9 !important;
+}
+
+.home-side-menu a.active,
+.home-side-menu a:hover {
+    background: rgba(192, 160, 120, 0.12) !important;
+    color: #d7b78d !important;
 }
 </style>
 

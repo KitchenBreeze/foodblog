@@ -1745,7 +1745,25 @@ restoreFinderScrollPosition();
 
 </script>
 
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const sideMenu = document.getElementById("sideMenu");
+const overlay = document.getElementById("overlay");
 
+function closeMenu() {
+    sideMenu.classList.remove("open");
+    overlay.classList.remove("show");
+    menuBtn.setAttribute("aria-expanded", "false");
+}
+
+menuBtn.addEventListener("click", () => {
+    const isOpen = sideMenu.classList.toggle("open");
+    overlay.classList.toggle("show", isOpen);
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+});
+
+overlay.addEventListener("click", closeMenu);
+</script>
 </body>
 
 </html>

@@ -21,11 +21,24 @@
     <style>
 
         body {
-            margin: 0;
-            font-family: Georgia, serif;
-            background: #0f0f10;
-            color: #f2eee9;
-        }
+    margin: 0;
+    font-family: Georgia, serif;
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(192, 160, 120, 0.16),
+            transparent 55%
+        ),
+        linear-gradient(
+            180deg,
+            #171514 0%,
+            #111112 45%,
+            #0f0f10 100%
+        );
+    background-attachment: fixed;
+    color: #f2eee9;
+    min-height: 100vh;
+}
 
         .container {
             max-width: 900px;
@@ -38,10 +51,22 @@
             text-decoration: none;
         }
 
-        h1 {
-            font-weight: 300;
-            margin-bottom: 10px;
-        }
+       h1 {
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 400;
+    color: #e4c69e;
+    margin: 35px 0 15px;
+    letter-spacing: 0.5px;
+}
+
+.description {
+    color: #c9c0b5;
+    line-height: 1.8;
+    font-size: 1.08rem;
+    max-width: 760px;
+    margin: 0 auto 30px;
+}
 
         .description {
             color: #b8b2aa;
@@ -58,8 +83,13 @@
         }
 
         .tip-section {
-            margin-top: 35px;
-        }
+    margin-top: 35px;
+    padding: 25px;
+    background: rgba(23, 23, 24, 0.85);
+    border: 1px solid rgba(212, 181, 138, 0.18);
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
 
         .tip-section h2 {
             font-weight: 400;
@@ -71,25 +101,33 @@
             line-height: 1.8;
         }
 
-        .tip-section img {
-            width: 100%;
-            max-height: 500px;
-            object-fit: cover;
-            border-radius: 14px;
-            margin-top: 15px;
-        }
+    .tip-section img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-top: 18px;
+    border: 1px solid rgba(212, 181, 138, 0.22);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
 
-        .tip-video {
-            margin-top: 20px;
-            aspect-ratio: 16 / 9;
-        }
+       .tip-video {
+    width: 100%;
+    max-width: 850px;
+    margin: 25px auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #171718;
+    border: 1px solid rgba(212, 181, 138, 0.25);
+}
 
-        .tip-video iframe {
-            width: 100%;
-            height: 100%;
-            border: 0;
-            border-radius: 14px;
-        }
+.tip-video video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
 
         @media (max-width: 600px) {
 
@@ -102,13 +140,123 @@
             }
 
         }
+/* BURGERMENÜ */
 
+.home-menu-button {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    left: auto;
+    z-index: 1002;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    background: #171615;
+    border: 1px solid rgba(212, 181, 138, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.home-menu-button span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #fff;
+}
+
+.home-side-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1001;
+    width: 280px;
+    max-width: 85vw;
+    height: 100vh;
+    padding: 90px 25px 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #171615;
+    border-left: 1px solid rgba(212, 181, 138, 0.25);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+}
+
+.home-side-menu.open {
+    transform: translateX(0);
+}
+
+.home-side-menu a {
+    display: block;
+    padding: 14px 16px;
+    color: #f2eee9;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.home-side-menu a:hover,
+.home-side-menu a.active {
+    background: rgba(192, 160, 120, 0.12);
+    color: #d7b78d;
+}
+
+.home-menu-logo img {
+    display: block;
+    max-width: 150px;
+    height: auto;
+    margin: 0 auto 25px;
+}
+
+.home-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.65);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.home-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
     </style>
 
 </head>
 
 
 <body>
+
+    <!-- MENÜ -->
+<button class="home-menu-button" id="menuBtn"
+    aria-label="Menü öffnen"
+    aria-controls="sideMenu"
+    aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<nav class="home-side-menu" id="sideMenu" aria-label="Hauptnavigation">
+    <div class="home-menu-logo">
+        <img src="../images/logo1.png" alt="KitchenBreeze">
+    </div>
+
+    <a href="../index.html">Startseite</a>
+    <a href="../rezepte.html">Rezepte</a>
+    <a href="../zutatenfinder.html">Zutatenfinder</a>
+    <a href="../favoriten.html">Favoriten</a>
+    <a href="../wochenplan.html">Wochenplan</a>
+    <a href="../tipps-tricks.html" class="active">Tipps & Tricks</a>
+</nav>
+
+<div class="home-overlay" id="overlay"></div>
 
 <div class="container">
 
@@ -271,42 +419,25 @@ if (
 }
 
 
-            if (section.video) {
+           if (section.video) {
 
-                const videoWrapper =
-                    document.createElement(
-                        "div"
-                    );
+    const videoWrapper =
+        document.createElement("div");
 
-                videoWrapper.className =
-                    "tip-video";
+    videoWrapper.className = "tip-video";
 
+    const video =
+        document.createElement("video");
 
-                const iframe =
-                    document.createElement(
-                        "iframe"
-                    );
+    video.src = "../" + section.video;
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = "metadata";
 
-                iframe.src =
-                    section.video;
+    videoWrapper.appendChild(video);
+    sectionElement.appendChild(videoWrapper);
 
-                iframe.title =
-                    section.title ||
-                    TIP_DATA.title;
-
-                iframe.allowFullscreen =
-                    true;
-
-                videoWrapper.appendChild(
-                    iframe
-                );
-
-                sectionElement.appendChild(
-                    videoWrapper
-                );
-
-            }
-
+}
 
             content.appendChild(
                 sectionElement
@@ -318,7 +449,25 @@ if (
 }
 
 </script>
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const sideMenu = document.getElementById("sideMenu");
+const overlay = document.getElementById("overlay");
 
+function closeMenu() {
+    sideMenu.classList.remove("open");
+    overlay.classList.remove("show");
+    menuBtn.setAttribute("aria-expanded", "false");
+}
+
+menuBtn.addEventListener("click", () => {
+    const isOpen = sideMenu.classList.toggle("open");
+    overlay.classList.toggle("show", isOpen);
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+});
+
+overlay.addEventListener("click", closeMenu);
+</script>
 </body>
 
 </html>

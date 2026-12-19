@@ -14730,9 +14730,8 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "rote linsen",
         "dahl"
     ],
-tips:[
-    "Das Dahl schmeckt wunderbar pur, mit Reis oder mit [[einfaches-topfbrot|leckerem Topfbrot]."
-],
+
+
     category: ["Hauptgerichte", "Kochen" , "Vegan", "Vegetarisch"],
     image: "images/linsendahl.jpeg",
     time: {
@@ -14786,9 +14785,7 @@ tips:[
 
         "Die passierten Tomaten unterrühren, erneut aufkochen und bei mittlerer Hitze weitere ca. 5 Minuten köcheln lassen. Dann die Kokosmilch hinzufügen und alles ca. 10 Minuten fertig köcheln lassen, bis das Dhal schön cremig und die Linsen gar sind. Dabei etwa alle paar Minuten einmal kräftig umrühren. <b>(Achtung: Beim Öffnen des Deckels kann es etwas spritzen!)</b>",
 
-        "Den Topf von der Herdplatte nehmen, Limettensaft, Salz und Pfeffer unterrühren und das Dhal ca. 5 Minuten bei geschlossenem Deckel ruhen lassen. <i>(Dabei dickt es noch etwas an.)</i>",
-
-        
+        "Den Topf von der Herdplatte nehmen, Limettensaft, Salz und Pfeffer unterrühren und das Dhal ca. 5 Minuten bei geschlossenem Deckel ruhen lassen. <i>(Dabei dickt es noch etwas an.)</i> und pur, mit Reis oder mit [[einfaches-topfbrot|leckerem Topfbrot]] servieren"
     ]
 },
 
@@ -15458,7 +15455,7 @@ tips:[
 
     /* 🍽️ ZUTATEN */
     ingredients: {
-        "Reispfanne": [
+        "": [
             "300 g Basmatireis",
             "500 g Thüringer Rostbratwürste",
             "2 weiße Zwiebeln",
@@ -15489,6 +15486,81 @@ tips:[
         "Ca. 5 Minuten vor Ende der Kochzeit die Kidneybohnen abgießen, abspülen und zum Reis geben.",
 
         "Sobald der Reis gar ist, den Topf vom Herd nehmen und den geriebenen Gouda unterrühren, bis er geschmolzen ist. Anschließend servieren."
+    ]
+},
+
+{
+    id: "170",
+    title: "cremige Karottensuppe",
+    seoTitle: "Cremige Karottensuppe mit Kartoffeln und Ingwer",
+    metaDescription: "Diese cremige Karottensuppe mit Kartoffeln, Ingwer und Sahne ist einfach zubereitet und in 40 Minuten fertig. Ein leckeres, wärmendes Suppenrezept.",
+    keywords: [
+        "Karottensuppe Rezept",
+        "cremige Karottensuppe",
+        "Karottensuppe mit Kartoffeln",
+        "Karottensuppe mit Ingwer",
+        "Karottensuppe mit Sahne",
+        "Karottensuppe einfach",
+        "Karottensuppe selber machen",
+        "Möhrensuppe Rezept",
+        "cremige Möhrensuppe",
+        "Möhrensuppe mit Kartoffeln",
+        "Möhrensuppe mit Ingwer",
+        "Karotten Kartoffel Suppe",
+        "Karottencremesuppe",
+        "Gemüsesuppe mit Karotten",
+        "einfache Gemüsesuppe",
+        "Suppe mit Kochsahne",
+        "vegetarische Karottensuppe",
+        "vegetarische Suppe einfach",
+        "schnelle Karottensuppe",
+        "einfaches Suppenrezept",
+        "Suppe mit Ingwerpulver",
+        "Karottensuppe mit Gemüsebrühe"
+    ],
+    category: ["Kochen", "Suppen & Eintöpfe", "Hauptgerichte", "Vegetarisch"],
+    image: "images/cremige-karottensuppe.jpeg",
+    time: {
+        preparation: "10 min",
+        cooking: "30 min",
+        total: "40 min"
+    },
+
+    related: ["167", "55", "93"],
+    portions: "5 Portionen",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Ein unkompliziertes, leckeres und wärmendes Mittag- oder Abendessen, das in nur 40 Minuten fertig ist.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "": [
+            "1 kg Karotten",
+            "500 g Kartoffeln",
+            "1 l Gemüsebrühe",
+            "1 große weiße Zwiebel",
+            "30 g Butter",
+            "1 gehäufter TL Ingwerpulver",
+            "250 ml Kochsahne",
+            "Salz",
+            "Pfeffer"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Die Enden der Karotten entfernen, die Karotten vierteln und in grobe Würfel schneiden.",
+
+        "Die Zwiebel schälen und grob hacken.",
+
+        "Die Kartoffeln schälen und in kleine Würfel schneiden.",
+
+        "Die Butter in einem Topf schmelzen und die Karotten sowie die Zwiebel darin ca. 15 Minuten unter gelegentlichem Rühren auf höchster Stufe braten, bis die Karotten ein paar schöne braune Röststellen bekommen.",
+
+        "Dann das Ingwerpulver unterrühren, die Kartoffeln untermengen, alles mit der Brühe ablöschen, aufkochen und ca. 20 Minuten bei mittlerer Hitze und geschlossenem Deckel köcheln lassen, bis die Kartoffeln weich sind.",
+
+        "Die Suppe vom Herd nehmen, salzen, pfeffern, die Sahne hinzufügen, alles cremig pürieren und mit Brot servieren."
     ]
 },
 ]

@@ -6785,70 +6785,66 @@ steps: [
 {
     id: "79",
     title: "Röstzwiebeln aus dem Airfryer",
-    seoTitle: "Röstzwiebeln aus dem Airfryer – knusprig und einfach selbst gemacht",
-    metaDescription: "Knusprige Röstzwiebeln aus dem Airfryer mit nur 5 Zutaten. Einfach zubereitet, herrlich würzig und perfekt als Topping oder Beilage.",
+    seoTitle: "Röstzwiebeln im Airfryer – knusprig und einfach selbst gemacht",
+    metaDescription: "Knusprige Röstzwiebeln aus dem Airfryer mit nur 5 Zutaten. Einfach selbst gemacht und perfekt als würziges Topping oder leckere Beilage.",
     keywords: [
-        "Röstzwiebeln aus dem Airfryer",
-        "Röstzwiebeln Airfryer",
-        "Röstzwiebeln Rezept",
-        "Röstzwiebeln selber machen",
-        "Röstzwiebeln im Airfryer",
-        "Röstzwiebeln Heißluftfritteuse",
-        "Röstzwiebeln aus der Heißluftfritteuse",
-        "knusprige Röstzwiebeln",
-        "Zwiebeln im Airfryer",
-        "Zwiebelringe Airfryer",
-        "Röstzwiebeln ohne Frittieren",
-        "vegane Röstzwiebeln",
-        "Röstzwiebeln ohne Ei",
-        "Röstzwiebeln vegetarisch",
-        "einfache Airfryer Rezepte",
-        "Airfryer Beilagen",
-        "Airfryer Toppings",
-        "Zwiebel Topping selber machen",
-        "knusprige Zwiebeln selber machen",
-        "Röstzwiebeln mit Paprika",
-        "einfache Beilagen",
-        "schnelle Beilagen",
-        "40 Minuten Rezepte"
+        "röstzwiebeln airfryer",
+        "röstzwiebeln aus dem airfryer",
+        "röstzwiebeln heißluftfritteuse",
+        "röstzwiebeln aus der heißluftfritteuse",
+        "röstzwiebeln rezept",
+        "röstzwiebeln selber machen",
+        "knusprige röstzwiebeln",
+        "zwiebeln im airfryer",
+        "zwiebelringe airfryer",
+        "röstzwiebeln ohne frittieren",
+        "vegane röstzwiebeln",
+        "röstzwiebeln ohne ei",
+        "röstzwiebeln vegetarisch",
+        "airfryer beilage",
+        "airfryer toppings",
+        "zwiebel topping selber machen",
+        "knusprige zwiebeln selber machen",
+        "röstzwiebeln mit paprika",
+        "zwiebeln knusprig zubereiten"
     ],
-    category: ["Beilagen", "Vegetarisch","ohne Ei", "Vegan", "Airfryer", "Kochen"],
+    category: ["Beilagen", "Vegetarisch", "Backen", "ohne Ei", "Vegan", "Airfryer", "Kochen"],
     image: "images/roestzwiebeln.jpeg",
     time: {
         preparation: "5 min",
-        baking: "35 min",
-        total: "40 min"
+        baking: "20 min",
+        total: "25 min"
     },
 
     related: ["80", "100", "76"],
-    portions: "6 kleine Portionen",
+    portions: "4 kleine Portionen",
     difficulty: "Einfach",
     rating: 4.6,
 
-    description: "Knusprige Röstzwiebeln mit nur wenigen Zutaten im Airfryer ganz einfach zu Hause gemacht.",
+    description: "Knusprige Röstzwiebeln mit nur wenigen Zutaten im Airfryer ganz einfach zu Hause gemacht. - Perfekt als würziges Topping oder als Beilage zu verschiedenen Gerichten.",
 
     /* 🍽️ ZUTATEN */
     ingredients: {
-
         "": [
-            "2 große weiße Zwiebeln",
-            "2 EL Mehl",
-            "1 TL Paprikapulver",
-            "1 TL Salz",
-            "1 EL Öl"
+            "1 große weiße Zwiebel",
+            "1 EL Mehl",
+            "1/2 TL Paprikapulver",
+            "1/2 TL Salz",
+            "1 TL Öl"
         ]
-
     },
 
     /* 👨‍🍳 ZUBEREITUNG */
     steps: [
+        "Die Zwiebeln schälen, halbieren und in dünne <i>(ca. 2 mm)</i> halbe Ringe schneiden. Die Ringe zwischen zwei Stück Küchenpapier möglichst trocken tupfen.",
 
-        "Die Zwiebeln schälen, halbieren und in dünne halbe Ringe schneiden. In eine Box mit Deckel geben, mit allen trockenen Zutaten gut schütteln, bis alles gleichmäßig bedeckt ist. Das Öl dazugeben und erneut gut durchschütteln.",
+        "Dann die Ringe in eine Box mit Deckel geben, alle trockenen Zutaten dazugeben und kräftig schütteln, bis alles gleichmäßig bedeckt ist. Das Öl dazugeben und erneut gut durchschütteln.",
 
-        "In den Airfryerkorb geben, gleichmäßig auf dem Boden verteilen und ca. 35–40 min bei 160 Grad rösten, bis sie braun und knusprig sind. Dabei alle 5 min einmal gut durchschütteln.",
+        "In den Airfryerkorb geben, gleichmäßig auf dem Boden verteilen, sodass sich die Ringe möglichst nicht überlappen, und zunächst 5 min bei 180 °C rösten.",
+
+        "Dann so gut es geht einmal durchschütteln, wieder so verteilen, dass sie sich möglichst nicht überlappen, und weitere 5 min rösten. Wieder einmal durchschütteln, erneut verteilen und weitere ca. 10 min rösten, bis sie gleichmäßig gebräunt sind <b>(dabei alle 2 min noch einmal schwenken)</b>. <b>Nicht wundern: Wenn du sie herausnimmst, sind sie noch leicht biegsam. Sie werden erst beim Abkühlen knusprig!</b>",
 
         "In eine Schale geben, etwas abkühlen lassen und in kleinere Stücke brechen."
-
     ]
 },
 

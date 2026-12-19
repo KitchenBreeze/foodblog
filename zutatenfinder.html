@@ -458,6 +458,197 @@ a {
     border-color: #777;
 }
 
+
+/* =========================================
+   KITCHENBREEZE – PREMIUM ZUTATENFINDER
+========================================= */
+
+body {
+    background:
+        radial-gradient(ellipse at top, #25211d 0%, #0f0f10 65%);
+    color: #f2eee9;
+}
+
+.container {
+    max-width: 1000px;
+    padding: 35px 25px 60px;
+}
+
+.back {
+    color: #c0a078;
+    transition: color 0.2s ease;
+}
+
+.back:hover {
+    color: #e2c69e;
+}
+
+h1 {
+    color: #d4b68b;
+    font-size: clamp(32px, 5vw, 46px);
+    margin: 35px 0 15px;
+    letter-spacing: 0.5px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #c9c0b5;
+    line-height: 1.8;
+}
+
+.finder-steps {
+    max-width: 700px;
+    padding: 22px 28px;
+    border: 1px solid rgba(192, 160, 120, 0.25);
+    border-radius: 20px;
+    background: rgba(255,255,255,0.025);
+    color: #c9c0b5;
+}
+
+.finder-steps p {
+    margin: 8px 0;
+    line-height: 1.7;
+}
+
+.search-box {
+    max-width: 760px;
+    margin: 35px auto 45px;
+    padding: 28px;
+    border: 1px solid rgba(192, 160, 120, 0.3);
+    border-radius: 24px;
+    background: linear-gradient(145deg, #201e1c, #171718);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.ingredient-search {
+    max-width: 100%;
+}
+
+.ingredient-search #ingredientInput {
+    min-height: 58px;
+    padding: 16px 20px;
+    border: 1px solid #554638;
+    border-right: none;
+    border-radius: 15px 0 0 15px;
+    background: #111112;
+    color: #fff;
+    font-size: 16px;
+}
+
+#ingredientInput:focus {
+    border-color: #c0a078;
+    box-shadow: 0 0 0 3px rgba(192,160,120,0.12);
+}
+
+#ingredientInput::placeholder {
+    color: #898078;
+}
+
+.ingredient-search #searchButton {
+    min-width: 60px;
+    border: 1px solid #c0a078;
+    border-radius: 0 15px 15px 0;
+    background: linear-gradient(135deg, #c0a078, #98774f);
+    color: #171412;
+    font-size: 24px;
+    transition: 0.2s ease;
+}
+
+.ingredient-search #searchButton:hover {
+    background: #dfc39c;
+}
+
+.options {
+    margin: 25px 0 5px;
+}
+
+.mode-option {
+    justify-content: flex-start;
+    width: fit-content;
+    margin: 14px auto;
+    color: #ded5ca;
+}
+
+.mode-option span {
+    border-color: #a88a67;
+    border-radius: 6px;
+}
+
+.mode-option input:checked + span {
+    background: #c0a078;
+    border-color: #c0a078;
+}
+
+.mode-option input:checked + span::after {
+    color: #171412;
+}
+
+#results {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.recipe-card {
+    align-items: center;
+    padding: 18px;
+    border: 1px solid rgba(192,160,120,0.2);
+    border-radius: 20px;
+    background: linear-gradient(145deg, #211f1d, #171718);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-3px);
+    border-color: #a88a67;
+}
+
+.recipe-card img {
+    width: 145px;
+    height: 125px;
+    border-radius: 14px;
+}
+
+.recipe-card h2 {
+    color: #d4b68b;
+    font-size: 23px;
+}
+
+.recipe-card p {
+    color: #c0b8ae;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 16px 40px;
+    }
+
+    .search-box {
+        padding: 20px 15px;
+        border-radius: 19px;
+    }
+
+    .finder-steps {
+        padding: 17px;
+    }
+
+    .recipe-card {
+        align-items: flex-start;
+        gap: 13px;
+        padding: 12px;
+    }
+
+    .recipe-card img {
+        width: 100px;
+        height: 105px;
+    }
+
+    .recipe-card h2 {
+        font-size: 18px;
+    }
+}
+
 </style>
 
 </head>

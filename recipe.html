@@ -687,42 +687,55 @@ alt="${recipe.title} Zubereitung Schritt">
 }
 
 
-// FAVORITEN
+
+ // FAVORITEN
 
 const favoriteBtn = document.getElementById("favoriteBtn");
 
-let favorites = JSON.parse(
-    localStorage.getItem("favorites")
-) || [];
+let favorites = [];
+
+try {
+    favorites = JSON.parse(
+        localStorage.getItem("kitchenBreezeFavorites") || "[]"
+    );
+
+    if (!Array.isArray(favorites)) {
+        favorites = [];
+    }
+
+    favorites = favorites.map(String);
+
+} catch (error) {
+    favorites = [];
+}
 
 if (favoriteBtn && recipe) {
 
+    // Rezepttitel als Favoriten-Schlüssel
+    const recipeId = String(recipe.title);
+
+    favoriteBtn.dataset.favoriteId = recipeId;
+
     function updateFavoriteButton() {
 
-        if (favorites.includes(recipe.id)) {
-            favoriteBtn.innerHTML = "❤️ Gespeichert";
-        } else {
-            favoriteBtn.innerHTML = "♡ Favorit";
-        }
+        const isFavorite = favorites.includes(recipeId);
+
+        favoriteBtn.classList.toggle("is-favorite", isFavorite);
+        favoriteBtn.textContent = isFavorite ? "♥ Gespeichert" : "♡ Favorit";
+        favoriteBtn.setAttribute("aria-pressed", String(isFavorite));
 
     }
 
     favoriteBtn.onclick = function() {
 
-        if (favorites.includes(recipe.id)) {
-
-            favorites = favorites.filter(
-                id => id !== recipe.id
-            );
-
+        if (favorites.includes(recipeId)) {
+            favorites = favorites.filter(id => id !== recipeId);
         } else {
-
-            favorites.push(recipe.id);
-
+            favorites.push(recipeId);
         }
 
         localStorage.setItem(
-            "favorites",
+            "kitchenBreezeFavorites",
             JSON.stringify(favorites)
         );
 
@@ -731,7 +744,6 @@ if (favoriteBtn && recipe) {
     };
 
     updateFavoriteButton();
-
 }
 
 

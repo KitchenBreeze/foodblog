@@ -242,31 +242,19 @@ for tip in tips:
     template = template_original
 
 
-    # --------------------------------------------------------
-    # TIP_DATA EINSETZEN
-    # --------------------------------------------------------
+# TIP_DATA EINSETZEN
 
-    tip_data = json.dumps(
-        tip,
-        ensure_ascii=False,
-        indent=4
-    )
+tip_data = json.dumps(
+    tip,
+    ensure_ascii=False,
+    indent=4
+)
 
-
-    replacement = f"""
-<script>
-
-const TIP_DATA = {tip_data};
-
-</script>
-"""
-
-
-    template = template.replace(
-        "<!-- TIP_DATA -->",
-        replacement,
-        1
-    )
+template = template.replace(
+    "/* TIP_DATA_PLACEHOLDER */ null",
+    tip_data,
+    1
+)
 
 
     # --------------------------------------------------------

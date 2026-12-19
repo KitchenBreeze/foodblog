@@ -14989,6 +14989,10 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Plätzchen mit Puderzucker",
         "Vanillekipferl mit Puderzucker"
     ],
+        
+    tips: [
+        "Die Kekse halten sich in einer Keksdose mehrere Wochen."
+    ],
     category: ["Feste", "Backen", "Vegetarisch", "Snacks", "Weihnachten", "Kekse", "ohne Ei"],
     image: "images/vanillekipferl.jpeg",
     time: {
@@ -15561,6 +15565,189 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "Dann das Ingwerpulver unterrühren, die Kartoffeln untermengen, alles mit der Brühe ablöschen, aufkochen und ca. 20 Minuten bei mittlerer Hitze und geschlossenem Deckel köcheln lassen, bis die Kartoffeln weich sind.",
 
         "Die Suppe vom Herd nehmen, salzen, pfeffern, die Sahne hinzufügen, alles cremig pürieren und mit Brot servieren."
+    ]
+},
+
+{
+    id: "171",
+    title: "einfache Spitzbuben",
+    seoTitle: "Einfache Spitzbuben mit Marmelade – klassisches Rezept",
+    metaDescription: "Einfache Spitzbuben mit fruchtiger Marmelade: zarte, buttrige Kekse mit Mandeln und Puderzucker. Ein klassisches Plätzchenrezept für Weihnachten.",
+    keywords: [
+        "spitzbuben rezept",
+        "einfache spitzbuben",
+        "spitzbuben mit marmelade",
+        "spitzbuben selber machen",
+        "spitzbuben plätzchen",
+        "klassische spitzbuben",
+        "spitzbuben mit mandeln",
+        "mürbeteig spitzbuben",
+        "spitzbuben mit johannisbeermarmelade",
+         "spitzbuben mit himbeerbeermarmelade",
+        "spitzbuben mit puderzucker",
+        "weihnachtsplätzchen mit marmelade",
+        "plätzchen mit marmelade",
+        "gefüllte mürbeteigplätzchen",
+        "ausstechplätzchen mit marmelade",
+        "weihnachtsgebäck einfach",
+        "weihnachten backen",
+        "deutsche plätzchen",
+        "deutsches weihnachtsgebäck",
+        "weihnachten",
+        "plätzchen mit mandeln",
+        "spitzbuben backen"
+    ],
+    tips: [
+        "Die Kekse halten sich in einer Keksdose mehrere Wochen."
+    ],
+    category: ["Backen", "Kekse", "Feste", "Weihnachten", "Vegetarisch"],
+    image: "images/einfache-spitzbuben.jpeg",
+    time: {
+        preparation: "20 min",
+        resting: "30 min",
+        cooling: "1 Std",
+        baking: "10 min",
+        total: "2 Std"
+    },
+
+    related: ["166", "45", "92"],
+    portions: "14 Stück",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Zarte, buttrige Kekse kombiniert mit fruchtiger Marmelade.- Perfekt für jeden Weihnachtsteller.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Teig": [
+            "120g Mehl <i>(Type 405)</i>",
+            "30g gemahlene Mandeln",
+            "75g kalte Butter",
+            "40g Puderzucker",
+            "1 Prise Salz",
+            "1 Eigelb"
+        ],
+        "Verzieren": [
+            "70g Himbeermarmelade oder Johannisbeermarmelade",
+            "<i>optional: Puderzucker</i>"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        {text: "Das Mehl mit den Mandeln, dem Zucker und dem Salz in einer Schüssel vermengen, die Butter in kleinen Stücken unterheben und alles zu krümeligem Sand kneten."},
+
+        {text: "Dann das Eigelb unterrühren und alles so kurz wie möglich zu einem glatten Teig kneten."},
+
+        {text: "Den Teig in Frischhaltefolie wickeln und für 30 min in den Kühlschrank stellen."},
+
+        {text: "Dann den Ofen auf 180 Grad Ober-/Unterhitze vorheizen und ein Backblech mit Backpapier belegen."},
+
+        {text: "Den Teig auf einer bemehlten Arbeitsfläche ca. 3 mm dick ausrollen und jeweils Paare mit einem Teil ohne Loch und demselben Teil mit Loch in der Mitte ausstechen."},
+
+        {text: "Den restlichen Teig wieder zusammenkneten und erneut ausrollen, solange, bis er aufgebraucht ist."},
+
+        {text: "Jeweils so viele ausgestochene Kekse mit etwas Abstand auf das Backblech legen, bis es voll ist, und im vorgeheizten Backofen ca. 10 min backen, bis die Ränder goldbraun sind."},
+
+        {text: "Dann aus dem Ofen nehmen <i>(nicht wundern, sie sind noch recht weich)</i> und vollständig auskühlen lassen <i>(dabei werden sie fester)</i>."},
+
+        {text: "Dann die Marmelade in einem kleinen Topf etwas erhitzen, bis sie etwas flüssiger wird."},
+
+        {text: "Auf jeden Keks ohne Loch ca. 1/2 TL Marmelade mittig verteilen und den passenden Keks mit Loch daraufsetzen.",
+            images:["images/einfache-spitzbuben-fertigstellen.jpeg"]
+        },
+
+        {text: "Die Kekse nach Belieben noch mit Puderzucker bestäuben und fertig auskühlen lassen."}
+    ]
+},
+
+{
+    id: "172",
+    title: "einfache Ausstechplätzchen",
+    seoTitle: "Einfache Spitzbuben mit Marmelade – klassisches Rezept",
+    metaDescription: "Einfache Spitzbuben mit fruchtiger Marmelade: zarte, buttrige Kekse mit Mandeln und Puderzucker. Ein klassisches Plätzchenrezept für Weihnachten.",
+    keywords: [
+        "spitzbuben rezept",
+        "einfache spitzbuben",
+        "spitzbuben mit marmelade",
+        "spitzbuben selber machen",
+        "spitzbuben plätzchen",
+        "klassische spitzbuben",
+        "spitzbuben mit mandeln",
+        "mürbeteig spitzbuben",
+        "spitzbuben mit johannisbeermarmelade",
+         "spitzbuben mit himbeerbeermarmelade",
+        "spitzbuben mit puderzucker",
+        "weihnachtsplätzchen mit marmelade",
+        "plätzchen mit marmelade",
+        "gefüllte mürbeteigplätzchen",
+        "ausstechplätzchen mit marmelade",
+        "weihnachtsgebäck einfach",
+        "weihnachten backen",
+        "deutsche plätzchen",
+        "deutsches weihnachtsgebäck",
+        "weihnachten",
+        "plätzchen mit mandeln",
+        "spitzbuben backen"
+    ],
+    tips: [
+        "Die Kekse halten sich in einer Keksdose mehrere Wochen."
+    ],
+    category: ["Backen", "Kekse", "Feste", "Weihnachten", "Vegetarisch"],
+    image: "images/einfache-ausstechplätzchen.jpeg",
+    time: {
+        preparation: "20 min",
+        resting: "30 min",
+        cooling: "1 Std",
+        baking: "10 min",
+        total: "2 Std"
+    },
+
+    related: ["170", "49", "62"],
+    portions: "2-3 Bleche",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Zarte, buttrige Kekse kombiniert mit fruchtiger Marmelade.- Perfekt für jeden Weihnachtsteller.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Teig": [
+            "250g Mehl <i>(Type 405)</i>",
+            "125g kalte Butter",
+            "85g Zucker",
+            "1 Prise Salz",
+            "1 Ei (M) <i>verquirrlt</i>"
+        ],
+        "Verzieren <i>nach Belieben</i>": [
+            "Kuvertüre",
+            "Zuckerguss",
+            "Streusel",
+            "Marmelade"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+{text:"Das Mehl mit dem Zucker und dem Salz in einer Schüssel vermengen, die Butter in kleinen Stücken unterheben und alles zu krümeligem Sand kneten.",},
+
+{text:"Dann das Ei unterrühren und alles zu so kurz wie möglich einem einigermaßen glatten Teig kneten. <i>(Es wird nicht hundertprozentig glatt werden. Das passt so!)", 
+    images:["images/einfache-ausstechplätzchen-teig.jpeg"]
+},
+
+{text:"Den Teig in Frischhaltefolie wickeln und für 30min in den Kühlschrank stellen.",},
+
+{text:"Dann den Ofen auf 180 Grad Ober/Untehutze vorgeheizten und ein Backblech mit Backpapier belegen.",},
+
+{text:"Den Teig auf einer bemehlten Arbeitsfläche ca. 3mm dick ausrollen und beliebig Motive ausstechen.",},
+
+{text:"Den restlichen Teig wieder zusammen kneten und erneut ausrollen, solange bis er aufgebraucht ist.",},
+
+{text:"Je so viele  ausgestochenen Kekse mit etwas Abstand auf das Backblech legen bis es voll ist und im vorgeheizten Backofen ca. 10-12min backen, bis die Ränder goldbraun sind.",},
+
+{text:"Dann aus dem Ofen nehmen <b>(nicht wundern sie sind noch etwas weich)</b> und vollständig auskühlen lassen <i>(dabei werden sie fester)</i>",},
+
+{text:"Daraufhin sofort genießen oder mit Schokolade, Zuckerguss, Marmelade oder Streuseln verzieren.",},
     ]
 },
 ]

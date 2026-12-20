@@ -15721,7 +15721,7 @@ tips:[
             "1 Prise Salz",
             "1 Ei (M) <i>verquirrlt</i>"
         ],
-        "Verzieren <i>nach Belieben</i>": [
+        "Verzieren <i>(nach Belieben)</i>": [
             "Kuvertüre",
             "Zuckerguss",
             "Streusel",

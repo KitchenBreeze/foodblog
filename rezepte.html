@@ -86,9 +86,6 @@
         Wochenplan
     </a>
 
-    <a href="tipps-tricks.html">
-        Tipps & Tricks
-    </a>
 
 </nav>
 
@@ -436,6 +433,12 @@
 <section class="recipes-section">
 
     <div
+        id="activeFilters"
+        class="active-filters"
+        aria-live="polite"
+    ></div>
+
+    <div
         class="recipe-grid"
         id="recipeGrid"
     ></div>
@@ -539,7 +542,7 @@ const urlParams = new URLSearchParams(
 
 const urlCategories = urlParams.get("categories");
 
-const urlQuick = urlParams.get("quick") === "true";
+let urlQuick = urlParams.get("quick") === "true";
 
 const urlSearch = urlParams.get("search") || "";
 
@@ -632,7 +635,112 @@ function updateFilterButtons() {
     }
 
 }
+/* =========================================
+   AKTIVE FILTER-CHIPS ANZEIGEN
+========================================= */
 
+function renderActiveFilters() {
+
+    const activeFilters = document.getElementById("activeFilters");
+
+    if (!activeFilters) return;
+
+    activeFilters.innerHTML = "";
+
+    const categories = selectedCategories.filter(
+        category => category !== "all"
+    );
+
+    categories.forEach(category => {
+
+        const item = [...filterItems].find(
+            filter => filter.dataset.cat === category
+        );
+
+        const label = item
+            ? item.textContent.trim()
+            : category.replace("|", " – ");
+
+        activeFilters.innerHTML += `
+            <span class="active-filter-chip">
+                ${label}
+                <button
+                    type="button"
+                    data-remove-category="${category}"
+                    aria-label="${label} entfernen"
+                >×</button>
+            </span>
+        `;
+    });
+
+    if (urlQuick) {
+
+        activeFilters.innerHTML += `
+            <span class="active-filter-chip">
+                Max. 45 Minuten
+                <button
+                    type="button"
+                    data-remove-quick="true"
+                    aria-label="Schnellfilter entfernen"
+                >×</button>
+            </span>
+        `;
+
+    }
+
+    if (categories.length > 0 || urlQuick) {
+
+        activeFilters.innerHTML += `
+            <button
+                type="button"
+                class="clear-all-filters"
+                data-clear-filters="true"
+            >
+                Alle Filter zurücksetzen
+            </button>
+        `;
+
+    }
+
+}
+/* =========================================
+   FILTER-CHIPS BEDIENEN
+========================================= */
+
+document.getElementById("activeFilters").addEventListener("click", event => {
+
+    const removeCategory = event.target.closest("[data-remove-category]");
+    const removeQuick = event.target.closest("[data-remove-quick]");
+    const clearFilters = event.target.closest("[data-clear-filters]");
+
+    if (removeCategory) {
+
+        const category = removeCategory.dataset.removeCategory;
+
+        selectedCategories = selectedCategories.filter(
+            item => item !== category
+        );
+
+        if (selectedCategories.length === 0) {
+            selectedCategories = ["all"];
+        }
+
+    }
+
+    if (removeQuick) {
+        urlQuick = false;
+    }
+
+    if (clearFilters) {
+        selectedCategories = ["all"];
+        urlQuick = false;
+    }
+
+    updateFilterButtons();
+    updateUrl();
+    render();
+
+});
 
 /* =========================================
    URL AKTUALISIEREN
@@ -1477,9 +1585,9 @@ grid.innerHTML += `
             </div>
 
         `;
-
+    
     }
-
+    renderActiveFilters();
 }
 /* =========================================
    FAVORITEN SPEICHERN UND UMSCHALTEN

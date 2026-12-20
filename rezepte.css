@@ -1236,3 +1236,43 @@ body {
         text-align: center !important;
     }
 }
+
+/* Aktive Filter-Chips */
+.active-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto 20px;
+}
+
+.active-filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid #c9a45c;
+    border-radius: 20px;
+    color: #c9a45c;
+    background: transparent;
+    font-size: 13px;
+}
+
+.active-filter-chip button {
+    border: 0;
+    background: none;
+    color: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.clear-all-filters {
+    border: 0;
+    background: none;
+    color: #c9a45c;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 13px;
+}

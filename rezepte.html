@@ -1771,9 +1771,73 @@ window.addEventListener(
 
 
 
+
+/* =========================================
+   SCROLLPOSITION DER REZEPTSEITE MERKEN
+========================================= */
+
+const RECIPE_SCROLL_KEY =
+    "kitchenbreeze_recipe_scroll";
+
+
+/* =========================================
+   BROWSER-SCROLL-WIEDERHERSTELLUNG DEAKTIVIEREN
+========================================= */
+
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+
+/* =========================================
+   SCROLLPOSITION SPEICHERN
+========================================= */
+
+function saveRecipeScrollPosition() {
+
+    sessionStorage.setItem(
+        RECIPE_SCROLL_KEY,
+        String(window.scrollY)
+    );
+
+}
+
+
+/* =========================================
+   BEIM ÖFFNEN EINES REZEPTS SPEICHERN
+========================================= */
+
+document.addEventListener(
+    "click",
+    function(event) {
+
+        const recipeCard =
+            event.target.closest(".recipe-card");
+
+        if (!recipeCard) {
+            return;
+        }
+
+        saveRecipeScrollPosition();
+
+    }
+);
+
+
+/* =========================================
+   AUCH BEIM VERLASSEN SPEICHERN
+========================================= */
+
+window.addEventListener(
+    "pagehide",
+    saveRecipeScrollPosition
+);
+
+
 /* =========================================
    POSITION BEIM ZURÜCKKEHREN HERSTELLEN
 ========================================= */
+
 
 window.addEventListener("pageshow", function() {
 
@@ -1785,36 +1849,36 @@ window.addEventListener("pageshow", function() {
     }
 
     const position = Number(savedPosition);
-    let attempts = 0;
-    const maxAttempts = 30;
 
     function restoreScroll() {
 
         const maxScroll =
-            document.documentElement.scrollHeight - window.innerHeight;
+            document.documentElement.scrollHeight -
+            window.innerHeight;
 
-        if (maxScroll >= position || attempts >= maxAttempts) {
+        if (maxScroll >= position) {
 
-            window.scrollTo(
-                0,
-                Math.min(position, Math.max(0, maxScroll))
-            );
-
+            window.scrollTo(0, position);
             return;
+
         }
 
-        attempts++;
+        setTimeout(restoreScroll, 100);
 
-        requestAnimationFrame(restoreScroll);
     }
 
-    requestAnimationFrame(restoreScroll);
+    restoreScroll();
 
 });
+
 
 </script>
 
 <script>
+
+/* =========================================
+   MENÜ
+========================================= */
 
 const menuBtn =
     document.getElementById("menuBtn");
@@ -1866,6 +1930,7 @@ document.addEventListener(
 
 </script>
 
+
 <button
     id="backToTop"
     class="back-to-top"
@@ -1875,6 +1940,10 @@ document.addEventListener(
 </button>
 
 <script>
+
+/* =========================================
+   ZURÜCK NACH OBEN
+========================================= */
 
 const backToTop =
     document.getElementById("backToTop");
@@ -1886,13 +1955,11 @@ window.addEventListener(
 
         if (window.scrollY > 400) {
 
-            backToTop.style.display =
-                "flex";
+            backToTop.style.display = "flex";
 
         } else {
 
-            backToTop.style.display =
-                "none";
+            backToTop.style.display = "none";
 
         }
 
@@ -1914,7 +1981,12 @@ backToTop.addEventListener(
 
 </script>
 
+
 <script>
+
+/* =========================================
+   KATEGORIE-MENÜ
+========================================= */
 
 const categoryButtons =
     document.querySelectorAll(
@@ -1952,6 +2024,7 @@ categoryButtons.forEach(
 );
 
 </script>
+
 
 </body>
 

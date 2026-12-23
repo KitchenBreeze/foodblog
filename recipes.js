@@ -16589,66 +16589,6 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
     ]
 },
 
-{
-    id: "181",
-    title: "schneller Pistazien-Tomaten Aufstrich",
-    seoTitle: "Pistazien-Tomaten-Aufstrich – Einfach und schnell selbst gemacht",
-    metaDescription: "Schneller Pistazien-Tomaten-Aufstrich mit Frischkäse, Kirschtomaten, Tomatenmark und gerösteten Pistazien. In nur 5 Minuten zubereitet und perfekt als Brotaufstrich oder Dip.",
-    keywords: [
-        "Pistazien-Tomaten-Aufstrich",
-        "Pistazien Aufstrich",
-        "Tomatenaufstrich mit Pistazien",
-        "Aufstrich mit Frischkäse",
-        "Frischkäse Aufstrich selber machen",
-        "Tomaten-Frischkäse-Aufstrich",
-        "Pistazien Dip",
-        "brotaufstriche ideen",
-        "brotaufstriche gesund",
-        "brotaufstriche mit frischkäse",
-        "dips mit frischkäse",
-        "Tomaten Dip selber machen",
-        "schneller Aufstrich",
-        "Aufstrich in 5 Minuten",
-        "einfacher Brotaufstrich",
-        "vegetarischer Aufstrich",
-        "herzhafter Aufstrich",
-        "Aufstrich mit Kirschtomaten",
-        "Dip mit Pistazien"
-    ],
-    category: ["Kochen", "Aufstriche & Dips", "Vegetarisch"],
-    image: "images/schneller-pistazien-tomaten-aufstrich.jpeg",
-    time: {
-        preparation: "5 min",
-        total: "5 min"
-    },
-
-    related: ["22", "77", "111"],
-    portions: "5 Portionen",
-    difficulty: "Einfach",
-    rating: 4.6,
-
-    description: "Cremiger Pistazien-Tomaten-Aufstrich mit Frischkäse, frischen Kirschtomaten und gerösteten Pistazien. In nur 5 Minuten zubereitet – ein leckerer Aufstrich für Brot oder als Dip.",
-
-    /* 🍽️ ZUTATEN */
-    ingredients: {
-        "": [
-            "150 g Frischkäse",
-            "75 g Kirschtomaten",
-            "1 EL Tomatenmark",
-            "1/2 TL Paprikapulver, edelsüß",
-            "50 g Pistazien <i>(geröstet, gesalzen und ungeschält)</i>",
-            "1 kleine Knoblauchzehe",
-            "1 Prise Pfeffer"
-        ]
-    },
-
-    /* 👨‍🍳 ZUBEREITUNG */
-    steps: [
-        "Die Tomaten halbieren und den Knoblauch sowie die Pistazien schälen.",
-
-        "Alles mit den restlichen Zutaten in einen Mixer oder Foodprocessor geben und cremig pürieren."
-    ]
-},
 
 {
     id: "181",

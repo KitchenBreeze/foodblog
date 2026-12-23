@@ -1745,10 +1745,7 @@ document.addEventListener(
     "click",
     function(event) {
 
-        const recipeCard =
-            event.target.closest(
-                ".recipe-card"
-            );
+    const recipeCard = event.target.closest(".recipe-card a");
 
         if (!recipeCard) {
             return;
@@ -1768,75 +1765,11 @@ window.addEventListener(
     "pagehide",
     saveRecipeScrollPosition
 );
-
-
-
-
-/* =========================================
-   SCROLLPOSITION DER REZEPTSEITE MERKEN
-========================================= */
-
-const RECIPE_SCROLL_KEY =
-    "kitchenbreeze_recipe_scroll";
-
-
-/* =========================================
-   BROWSER-SCROLL-WIEDERHERSTELLUNG DEAKTIVIEREN
-========================================= */
-
-if ("scrollRestoration" in history) {
-    history.scrollRestoration = "manual";
-}
-
-
-/* =========================================
-   SCROLLPOSITION SPEICHERN
-========================================= */
-
-function saveRecipeScrollPosition() {
-
-    sessionStorage.setItem(
-        RECIPE_SCROLL_KEY,
-        String(window.scrollY)
-    );
-
-}
-
-
-/* =========================================
-   BEIM ÖFFNEN EINES REZEPTS SPEICHERN
-========================================= */
-
-document.addEventListener(
-    "click",
-    function(event) {
-
-        const recipeCard =
-            event.target.closest(".recipe-card");
-
-        if (!recipeCard) {
-            return;
-        }
-
-        saveRecipeScrollPosition();
-
-    }
-);
-
-
-/* =========================================
-   AUCH BEIM VERLASSEN SPEICHERN
-========================================= */
-
-window.addEventListener(
-    "pagehide",
-    saveRecipeScrollPosition
-);
-
 
 /* =========================================
    POSITION BEIM ZURÜCKKEHREN HERSTELLEN
 ========================================= */
+
 
 
 window.addEventListener("pageshow", function() {
@@ -1850,6 +1783,9 @@ window.addEventListener("pageshow", function() {
 
     const position = Number(savedPosition);
 
+    let lastHeight = 0;
+    let unchangedChecks = 0;
+
     function restoreScroll() {
 
         const maxScroll =
@@ -1857,10 +1793,23 @@ window.addEventListener("pageshow", function() {
             window.innerHeight;
 
         if (maxScroll >= position) {
-
             window.scrollTo(0, position);
             return;
+        }
 
+        const currentHeight =
+            document.documentElement.scrollHeight;
+
+        if (currentHeight === lastHeight) {
+            unchangedChecks++;
+        } else {
+            unchangedChecks = 0;
+            lastHeight = currentHeight;
+        }
+
+        if (unchangedChecks >= 20) {
+            window.scrollTo(0, maxScroll);
+            return;
         }
 
         setTimeout(restoreScroll, 100);
@@ -1870,6 +1819,7 @@ window.addEventListener("pageshow", function() {
     restoreScroll();
 
 });
+
 
 
 </script>

@@ -16959,5 +16959,127 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         "Aus dem Ofen nehmen, noch mindestens 5 Minuten abkühlen lassen, dann aus dem Blech lösen und servieren."
     ]
 },
+
+{
+    id: "185",
+    title: "Vanillepudding ohne Tüte",
+    seoTitle: "Vanillepudding ohne Tüte – Einfach selbst gemacht",
+    metaDescription: "Vanillepudding ohne Tüte einfach selber machen: Mit Milch, Eigelb, Speisestärke und Vanilleextrakt gelingt der cremige Dessertklassiker in wenigen Minuten.",
+    keywords: [
+        "Vanillepudding ohne Tüte",
+        "Vanillepudding selber machen",
+        "Vanillepudding Rezept",
+        "Pudding ohne Päckchen",
+        "selbstgemachter Vanillepudding",
+        "Vanillepudding mit Eigelb",
+        "Pudding mit Speisestärke",
+        "einfacher Vanillepudding",
+        "Vanillepudding ohne Fertigpulver",
+        "cremiger Vanillepudding",
+        "Dessert mit Milch",
+        "einfaches Dessert",
+        "schneller Vanillepudding"
+    ],
+    category: ["Kochen", "Desserts", "Vegetarisch", "Snacks"],
+    image: "images/vanillepudding-ohne-tüte.jpeg",
+    time: {
+        preparation: "5 min",
+        cooling: "2 Std",
+        cooking: "5 min",
+        total: "2 Std 10 min"
+    },
+
+    related: ["54", "76", "32"],
+    portions: "2 Portionen",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Vanillepudding ganz einfach selbst gemacht – ohne Tüte und mit nur wenigen Zutaten. Ein leckerer Klassiker zum Nachtisch oder als süßer Snack zwischendurch.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "": [
+            "400 ml Milch",
+            "2 Eigelb",
+            "25 g Speisestärke",
+            "1 EL Vanilleextrakt",
+            "1 Prise Salz",
+            "45 g Zucker"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Die Eigelbe verquirlen und mit dem Zucker, der Stärke, dem Salz, dem Vanilleextrakt und 2 EL der Milch verrühren.",
+
+        "Die restliche Milch unter ständigem Rühren aufkochen.",
+
+        "Vom Herd nehmen und die Eimasse mit einem Schneebesen unter ständigem Rühren einrühren. Zurück auf den Herd stellen und bei mittlerer Hitze unter ständigem Rühren ca. 30–60 Sekunden köcheln lassen, bis der Pudding deutlich angedickt ist.",
+
+        "In eine Schale füllen, mit Frischhaltefolie abdecken und vollständig abkühlen lassen."
+    ]
+},
+
+{
+    id: "186",
+    title: "Maultaschenpfanne mit Ei",
+    seoTitle: "Maultaschenpfanne mit Ei – Einfach und schnell",
+    metaDescription: "Maultaschenpfanne mit Ei einfach selbst machen: Knusprig angebratene Maultaschen mit Ei und Frühlingszwiebeln. Ein schnelles und herzhaftes Gericht in nur 20 Minuten.",
+    keywords: [
+        "Maultaschenpfanne mit Ei",
+        "Maultaschen mit Ei",
+        "Maultaschen Rezept Pfanne",
+        "gebratene Maultaschen",
+        "Maultaschen mit Rührei",
+        "Maultaschen einfach zubereiten",
+        "schnelle Maultaschenpfanne",
+        "Maultaschen mit Frühlingszwiebeln",
+        "Maultaschen knusprig braten",
+        "einfaches Maultaschengericht",
+        "schnelles Hauptgericht",
+        "vegetarische Maultaschenpfanne"
+    ],
+    category: ["Kochen", "Hauptgerichte", "Pasta"],
+    image: "images/maultaschen-pfanne-mit-ei.jpeg",
+    time: {
+        preparation: "7 min",
+        cooking: "12 min",
+        total: "20 min"
+    },
+
+    related: ["87", "57", "35"],
+    portions: "6 Portionen",
+    difficulty: "Einfach",
+    rating: 4.6,
+
+    description: "Knusprig angebratene Maultaschen mit Ei und Frühlingszwiebeln. Ein einfaches und herzhaftes Gericht, das sich schnell zubereiten lässt und sich ideal als unkompliziertes Mittag- oder Abendessen eignet.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "": [
+            "3 Pck. Maultaschen <i>(à 360 g)</i>",
+            "9 Eier",
+            "Grün von 1 Bund Frühlingszwiebeln",
+            "Salz",
+            "Pfeffer",
+            "Öl"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Die Maultaschen in je 6–7 Scheiben schneiden.",
+
+        "Dann etwas Öl in einem beschichteten Topf erhitzen und in der Zwischenzeit die Eier in eine Schüssel schlagen.",
+
+        "Die Maultaschen in den Topf geben und unter gelegentlichem Rühren ca. 10 Minuten auf höchster Stufe rundherum knusprig braun anbraten.",
+
+        "Währenddessen die Eier mit Salz und Pfeffer verquirlen und die Frühlingszwiebeln in dünne Ringe schneiden.",
+
+        "Wenn die Maultaschen fertig gebraten sind, die Eimasse unterrühren und unter ständigem Rühren ca. 2 Minuten fertig braten, bis die Eimasse gestockt ist.",
+
+        "Vom Herd nehmen und mit den Frühlingszwiebeln servieren."
+    ]
+},
 ]
 module.exports = { RECIPES }; 

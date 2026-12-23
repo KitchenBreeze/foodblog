@@ -16977,6 +16977,8 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         "Maultaschen knusprig braten",
         "einfaches Maultaschengericht",
         "schnelles Hauptgericht",
+        "schnelle Maultaschenrezepte",
+        "rezepte maultaschen",
         "vegetarische Maultaschenpfanne"
     ],
     category: ["Kochen", "Hauptgerichte", "Pasta"],

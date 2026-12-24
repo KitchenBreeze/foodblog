@@ -17292,12 +17292,9 @@ let currentPortions = portionInfo.count;
 
 function renderPortionControl() {
 
-    if (!portionInfo.count) {
-
-        return `Portionen: ${recipe.portions || ""}`;
-
-    }
-
+   if (!portionInfo.count) {
+    return "";
+}
     return `
         <div class="portion-control">
 
@@ -17853,187 +17850,19 @@ else {
             </div>
 
 
-            <!-- =================================
-                 INFO
-            ================================== -->
+           
+<!-- =================================
+     INFO
+================================== -->
 
-            <div class="info-row">
+<div class="info-row">
 
-             <div>
-    ${renderPortionControl()}
-</div>
-
-
-                <div>
-
-                    Schwierigkeit:
-                    ${recipe.difficulty || ""}
-
-                </div>
-
-
-                <div class="recipe-categories">
-
-    <strong>Kategorien:</strong>
-
-    <div class="recipe-category-tags">
-
-        
-  ${renderIngredients()}
-
+    <div>
+        Schwierigkeit:
+        ${recipe.difficulty || ""}
     </div>
 
 </div>
-
-            </div>
-
-
-            <!-- =================================
-                 BUTTONS
-            ================================== -->
-
-            <div class="buttons">
-
-                <button
-                    onclick="window.print()"
-                >
-                    🖨️ Drucken
-                </button>
-
-
-                <button
-                    id="favoriteBtn"
-                >
-                    ♡ Favorit
-                </button>
-
-            </div>
-
-
-            <!-- =================================
-                 BESCHREIBUNG
-            ================================== -->
-
-            <p
-                style="
-                    text-align:center;
-                    color:#b8b2aa;
-                "
-            >
-                ${recipe.description || ""}
-            </p>
-
-
-            <!-- =================================
-                 ZUTATEN
-            ================================== -->
-
-            <div class="card">
-
-                <h2>
-                    Zutaten
-                </h2>
-
-
-                ${
-                    Array.isArray(
-                        recipe.ingredients
-                    )
-                        ? `
-
-                            <ul class="ingredient-list">
-
-                                ${
-                                    recipe.ingredients
-                                        .map(
-                                            ingredient => `
-
-                                                <li>
-
-                                                    <label>
-
-                                                        <input
-                                                            type="checkbox"
-                                                        >
-
-                                                        <span>
-
-                                                            ${replaceRecipeLinks(
-                                                                ingredient
-                                                            )}
-
-                                                        </span>
-
-                                                    </label>
-
-                                                </li>
-
-                                            `
-                                        )
-                                        .join("")
-                                }
-
-                            </ul>
-
-                          `
-                        : Object.entries(
-                            recipe.ingredients || {}
-                          )
-                            .map(
-                                ([section, items]) => `
-
-                                    <h3
-                                        style="
-                                            margin-top:15px;
-                                        "
-                                    >
-                                        ${section}
-                                    </h3>
-
-
-                                    <ul
-                                        class="ingredient-list"
-                                    >
-
-                                        ${
-                                            items
-                                                .map(
-                                                    ingredient => `
-
-                                                        <li>
-
-                                                            <label>
-
-                                                                <input
-                                                                    type="checkbox"
-                                                                >
-
-                                                                <span>
-
-                                                                    ${replaceRecipeLinks(
-                                                                        ingredient
-                                                                    )}
-
-                                                                </span>
-
-                                                            </label>
-
-                                                        </li>
-
-                                                    `
-                                                )
-                                                .join("")
-                                        }
-
-                                    </ul>
-
-                                `
-                            )
-                            .join("")
-                }
-
-            </div>
-
 
             <!-- =================================
                  ZUBEREITUNG

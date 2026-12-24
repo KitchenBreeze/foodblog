@@ -111,6 +111,47 @@ body {
     color: white;
 }
 
+/* PORTIONSREGLER */
+
+.portion-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.portion-control button {
+    background: transparent;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.portion-control button:hover {
+    background: #d4af37;
+    color: #1a1a1a;
+}
+
+.portion-control span,
+.portion-control strong {
+    color: inherit;
+    font-weight: bold;
+    min-width: 90px;
+    text-align: center;
+    display: inline-block;
+}
+
 /* BUTTONS */
 
 .buttons {
@@ -148,10 +189,6 @@ button:hover {
     font-weight: 400;
     margin: 0 0 22px;
     color: #f2eee9;
-}
-
-.ingredient-list li {
-    margin-bottom: 14px;
 }
 
 /* INGREDIENTS */
@@ -2828,9 +2865,9 @@ const RECIPES = [
     },
     {
         "id": "31",
-        "title": "Baguette",
+        "title": "knuspriges Baguette wie vom Bäcker",
         "seoTitle": "Baguette selber backen – einfach, luftig & knusprig",
-        "metaDescription": "Einfaches Baguette mit knuspriger Kruste und fluffiger Krume. Dank langer Übernachtgare im Kühlschrank bekommt das selbst gebackene Brot ein tolles Aroma.",
+        "metaDescription": "Einfaches Baguette mit knuspriger Kruste und fluffiger Krume. Dank der langen Übernachtgare im Kühlschrank bekommt das selbst gebackene Brot ein tolles Aroma.",
         "keywords": [
             "Baguette",
             "Baguette Rezept",
@@ -2847,6 +2884,10 @@ const RECIPES = [
             "fluffiges Baguette",
             "Baguette mit knuspriger Kruste",
             "französisches Baguette",
+            "bestes baguette rezept",
+            "einfaches baguette",
+            "baguette originalrezept",
+            "Baguette luftig",
             "Brot selber backen",
             "Brot mit Trockenhefe",
             "einfaches Brotrezept",
@@ -2877,33 +2918,76 @@ const RECIPES = [
             "total": "18 Std. 15 min"
         },
         "related": [
-            "42",
-            "10",
-            "21"
+            "111",
+            "187",
+            "121"
         ],
         "portions": "1 Stück",
         "difficulty": "Einfach",
         "rating": 4.6,
         "description": "Einfaches, fluffiges Baguette mit herrlich knuspriger Kruste.",
         "ingredients": {
-            "Hinweis": [
-                "<b>Bitte beachte: Der Teig muss mindestens 16 Stunden im Kühlschrank ruhen.</b>"
-            ],
             "Teig": [
-                "250g Mehl (Type 550)",
-                "5g Salz",
-                "2g Trockenhefe",
-                "175ml lauwarmes Wasser (ca. 30°C)"
+                "250 g Mehl <i>(Type 550)</i>",
+                "5 g Salz",
+                "2 g Trockenhefe",
+                "175 ml lauwarmes Wasser <i>(ca. 35 °C)</i>"
             ]
         },
         "steps": [
-            "Das Mehl mit dem Salz und der Trockenhefe in einer Schüssel vermengen. In der Mitte eine Mulde formen, das Wasser hineingeben und alles mit einem Löffel verrühren, bis kein trockenes Mehl mehr zu sehen ist.",
-            "Eine Box mit Deckel leicht einölen, den Teig hineingeben, abdecken und 30min bei Zimmertemperatur ruhen lassen. Anschließend einmal dehnen und falten: Mit feuchten Händen ein Stück vom Teigrand nehmen, vorsichtig nach oben ziehen, bis ein Widerstand spürbar ist, und zur Mitte klappen. Dies einmal rundherum wiederholen, bis der gesamte Rand gedehnt wurde. Den Teig wieder abdecken, weitere 30min ruhen lassen, erneut dehnen und falten und anschließend für ca. 16 Std. in den Kühlschrank stellen.",
-            "Am nächsten Tag den Backofen auf 240°C Ober-/Unterhitze vorheizen und eine feuerfeste Schale mit Wasser auf den Boden des Ofens stellen.",
-            "Den Teig mit einer Teigkarte vorsichtig auf eine bemehlte Arbeitsfläche geben und behutsam zu einem ca. 20cm × 25cm großen Rechteck formen. <b>Dabei möglichst wenig Luft aus dem Teig drücken.</b> Das untere Drittel des Teiges zur Mitte falten, das obere Drittel darüberklappen und die Naht sowie die Enden gut zusammendrücken.",
-            "Den Teigstrang anschließend von der Mitte aus gleichmäßig mit den Händen zu einem ca. 35cm langen Strang <i>(optional mit spitz zulaufenden Enden)</i> ausrollen. Auf ein Baguetteblech legen <i>(alternativ funktioniert auch ein mit Backpapier belegtes Backblech)</i>, abdecken und weitere ca. 45min ruhen lassen.",
-            "Das Baguette optional drei Mal mit einem scharfen Messer im 45-Grad-Winkel einschneiden. Im vorgeheizten Backofen zunächst 15min backen. Anschließend die Wasserschale aus dem Ofen nehmen und das Baguette weitere ca. 5min fertig backen, bis es goldbraun ist und beim Klopfen auf die Unterseite hohl klingt. <i>(Falls es dir zu dunkel wird, locker mit Alufolie abdecken.)</i>",
-            "Aus dem Ofen nehmen und auf einem Kuchengitter mindestens 5min abkühlen lassen."
+            {
+                "text": "Das Mehl mit dem Salz und der Trockenhefe in einer rechteckigen Box mit Deckel <i>(alternativ eine Schüssel)</i> vermengen."
+            },
+            {
+                "text": "In der Mitte eine Mulde formen, das Wasser hineingeben und alles mit einem Löffel vermengen, bis kein trockenes Mehl mehr zu sehen ist."
+            },
+            {
+                "text": "Dann die Box abdecken und den Teig 30 Minuten bei Zimmertemperatur ruhen lassen."
+            },
+            {
+                "text": "Dann einmal dehnen und falten, d. h. mit feuchten Händen auf einer Seite unter den Teigrand greifen, den Teig behutsam nach oben ziehen, bis du einen deutlichen Widerstand spürst <i>(er darf nicht reißen)</i>, und ihn über die Mitte zur gegenüberliegenden Seite klappen. Dies einmal rundherum wiederholen, bis du den Teig an jeder Stelle des Randes einmal gedehnt hast."
+            },
+            {
+                "text": "Den Teig wieder abdecken, weitere 30 Minuten ruhen lassen, dann das Dehnen und Falten wiederholen, wieder abdecken und für ca. 14–18 Stunden in den Kühlschrank stellen."
+            },
+            {
+                "text": "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+                "images": [
+                    "images/baguette-teig1.jpeg"
+                ]
+            },
+            {
+                "text": "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht gut zudrücken.",
+                "images": [
+                    "images/baguette-teig2.jpeg",
+                    "images/baguette-teig3.jpeg",
+                    "images/baguette-teig4.jpeg"
+                ]
+            },
+            {
+                "text": "Dann den Teigstrang von der Mitte her gleichmäßig mit den Händen zu einem ca. 35–40 cm langen Strang <i>(optional mit leicht spitz zulaufenden Enden)</i> ausrollen.",
+                "images": [
+                    "images/baguette-teig5.jpeg"
+                ]
+            },
+            {
+                "text": "Auf ein leicht bemehltes Baguettebackblech geben <i>(alternativ geht auch ein mit Backpapier belegtes normales Backblech, dann wird es allerdings etwas breiter laufen)</i>, abdecken und weitere ca. 30 Minuten ruhen lassen. Ca. 20 Minuten vor Ende der Ruhezeit den Ofen auf 240 °C Ober-/Unterhitze vorheizen.",
+                "images": [
+                    "images/baguette-teig6.jpeg"
+                ]
+            },
+            {
+                "text": "Dann das Baguette optional dreimal mit einem scharfen Messer im 45-Grad-Winkel einschneiden."
+            },
+            {
+                "text": "In den Ofen schieben, etwas Wasser auf den Ofenboden schütten, um Dampf zu erzeugen, und für 15 Minuten backen. Dann die Ofentür einmal kurz öffnen, um den Dampf entweichen zu lassen, und das Baguette ca. 5 Minuten fertig backen, bis es schön goldbraun ist und sich beim Klopfen auf die Unterseite hohl anhört."
+            },
+            {
+                "text": "Dann das Baguette aus dem Ofen nehmen und noch mindestens 5 Minuten auf einem Gitterrost abkühlen lassen.",
+                "images": [
+                    "images/baguette-fertig.jpeg"
+                ]
+            }
         ]
     },
     {
@@ -17006,6 +17090,133 @@ const RECIPES = [
             "Wenn die Maultaschen fertig gebraten sind, die Eimasse unterrühren und unter ständigem Rühren ca. 2 Minuten fertig braten, bis die Eimasse gestockt ist.",
             "Vom Herd nehmen und mit den Frühlingszwiebeln servieren."
         ]
+    },
+    {
+        "id": "187",
+        "title": "aromatisches Zwiebelbaguette",
+        "seoTitle": "Zwiebelbaguette selber backen – aromatisch & knusprig",
+        "metaDescription": "Aromatisches Zwiebelbaguette mit goldbraun angebratenen Zwiebeln, knuspriger Kruste und fluffiger Krume. Dank langer Übernachtgare im Kühlschrank bekommt das selbst gebackene Baguette ein besonders gutes Aroma.",
+        "keywords": [
+            "Zwiebelbaguette",
+            "Zwiebelbaguette Rezept",
+            "Zwiebelbaguette selber backen",
+            "Zwiebelbaguette selber machen",
+            "Baguette mit Zwiebeln",
+            "Baguette mit Röstzwiebeln",
+            "Baguette mit gebratenen Zwiebeln",
+            "aromatisches Zwiebelbaguette",
+            "einfaches Zwiebelbaguette",
+            "knuspriges Zwiebelbaguette",
+            "luftiges Zwiebelbaguette",
+            "Baguette mit Übernachtgare",
+            "Baguette über Nacht",
+            "Baguette mit Trockenhefe",
+            "Baguette mit langer Teigführung",
+            "Baguette aus dem Backofen",
+            "Brot selber backen",
+            "einfaches Brotrezept",
+            "Brot ohne Ei",
+            "vegetarisches Baguette",
+            "Baguette mit Weizenmehl Type 550",
+            "einfaches Baguette Rezept",
+            "Brot mit wenig Hefe"
+        ],
+        "category": [
+            "Übernachtgare",
+            "Backen",
+            "Brot & Brötchen",
+            "Hefe",
+            "ohne Ei",
+            "Vegetarisch"
+        ],
+        "image": "images/aromatisches-zwiebel-baguette.jpeg",
+        "time": {
+            "preparation": "25 min",
+            "cooling": "15 min",
+            "baking": "20 min",
+            "rising": "17 Std. 30 min",
+            "total": "18 Std. 25 min"
+        },
+        "related": [
+            "31",
+            "183",
+            "11"
+        ],
+        "portions": "1 Stück",
+        "difficulty": "Einfach",
+        "rating": 4.6,
+        "description": "Einfaches, aromatisches Zwiebelbaguette mit goldbraun angebratenen Zwiebeln, einer fluffigen Krume und herrlich knuspriger Kruste.",
+        "ingredients": {
+            "Zwiebeln": [
+                "2 weiße Zwiebeln",
+                "10 g Butter",
+                "Salz"
+            ],
+            "Teig": [
+                "250 g Mehl <i>(Type 550)</i>",
+                "5 g Salz",
+                "2 g Trockenhefe",
+                "175 ml Wasser <i>(ca. 20 °C)</i>"
+            ]
+        },
+        "steps": [
+            {
+                "text": "Die Zwiebeln schälen und in kleine Würfel schneiden."
+            },
+            {
+                "text": "In einer beschichteten Pfanne die Butter schmelzen und die Zwiebeln darin mit etwas Salz ca. 10 Minuten bei mittlerer Hitze unter gelegentlichem Rühren goldbraun anbraten. Anschließend aus der Pfanne nehmen, auf einem flachen Teller verteilen und ca. 10 Minuten abkühlen lassen."
+            },
+            {
+                "text": "Das Mehl mit dem Salz und der Trockenhefe in einer rechteckigen Box mit Deckel <i>(alternativ eine Schüssel)</i> vermengen."
+            },
+            {
+                "text": "In der Mitte eine Mulde formen, das Wasser und die Zwiebeln hineingeben und alles mit einem Löffel vermengen, bis kein trockenes Mehl mehr zu sehen ist."
+            },
+            {
+                "text": "Dann die Box abdecken und den Teig 30 Minuten bei Zimmertemperatur ruhen lassen."
+            },
+            {
+                "text": "Dann einmal dehnen und falten, d. h. mit feuchten Händen auf einer Seite unter den Teigrand greifen, den Teig behutsam nach oben ziehen, bis du einen deutlichen Widerstand spürst <i>(er darf nicht reißen)</i>, und ihn über die Mitte zur gegenüberliegenden Seite klappen. Dies einmal rundherum wiederholen, bis du den Teig an jeder Stelle des Randes einmal gedehnt hast."
+            },
+            {
+                "text": "Den Teig wieder abdecken, weitere 30 Minuten ruhen lassen, dann das Dehnen und Falten wiederholen, wieder abdecken und für ca. 14–18 Stunden in den Kühlschrank stellen."
+            },
+            {
+                "text": "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+                "images": [
+                    "images/baguette-teig1.jpeg"
+                ]
+            },
+            {
+                "text": "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht gut zudrücken.",
+                "images": [
+                    "images/baguette-teig2.jpeg",
+                    "images/baguette-teig3.jpeg",
+                    "images/baguette-teig4.jpeg"
+                ]
+            },
+            {
+                "text": "Dann den Teigstrang von der Mitte her gleichmäßig mit den Händen zu einem ca. 35–40 cm langen Strang <i>(optional mit leicht spitz zulaufenden Enden)</i> ausrollen.",
+                "images": [
+                    "images/baguette-teig5.jpeg"
+                ]
+            },
+            {
+                "text": "Auf ein leicht bemehltes Baguettebackblech geben <i>(alternativ geht auch ein mit Backpapier belegtes normales Backblech, dann wird es allerdings etwas breiter laufen)</i>, abdecken und weitere ca. 30 Minuten ruhen lassen. Ca. 20 Minuten vor Ende der Ruhezeit den Ofen auf 240 °C Ober-/Unterhitze vorheizen.",
+                "images": [
+                    "images/baguette-teig6.jpeg"
+                ]
+            },
+            {
+                "text": "Dann das Baguette optional dreimal mit einem scharfen Messer im 45-Grad-Winkel einschneiden."
+            },
+            {
+                "text": "In den Ofen schieben, etwas Wasser auf den Ofenboden schütten, um Dampf zu erzeugen, und für 15 Minuten backen. Dann die Ofentür einmal kurz öffnen, um den Dampf entweichen zu lassen, und das Baguette ca. 5 Minuten fertig backen, bis es schön goldbraun ist und sich beim Klopfen auf die Unterseite hohl anhört."
+            },
+            {
+                "text": "Dann das Baguette aus dem Ofen nehmen und noch mindestens 5 Minuten auf einem Gitterrost abkühlen lassen."
+            }
+        ]
     }
 ];
 
@@ -17041,7 +17252,230 @@ function createSlug(title) {
 
 }
 
+/* =========================================
+   PORTIONEN UND ZUTATENMENGEN
+========================================= */
 
+function parseAmount(value) {
+
+    value = String(value).trim().replace(",", ".");
+
+    if (value.includes("/")) {
+
+        const parts = value.split("/");
+
+        return Number(parts[0]) / Number(parts[1]);
+
+    }
+
+    return Number(value);
+
+}
+
+
+function parsePortionInfo(value) {
+
+    const text = String(value || "").trim();
+
+    // Sonderfall: "1 Stück (für ca. 6 Portionen)"
+    const special = text.match(
+        /\(.*?(\d+(?:[.,]\d+)?)\s*(Portionen?)\b.*?\)/i
+    );
+
+    if (special) {
+
+        return {
+            count: Math.max(1, Math.round(parseAmount(special[1]))),
+            unit: special[2]
+        };
+
+    }
+
+    const match = text.match(
+        /^\s*(\d+(?:[.,]\d+)?)(?:\s+(.*))?$/
+    );
+
+    if (!match) {
+
+        return {
+            count: null,
+            unit: ""
+        };
+
+    }
+
+    return {
+        count: Math.max(1, Math.round(parseAmount(match[1]))),
+        unit: match[2] || "Portionen"
+    };
+
+}
+
+
+const portionInfo = parsePortionInfo(recipe?.portions);
+
+let currentPortions = portionInfo.count;
+
+
+function renderPortionControl() {
+
+    if (!portionInfo.count) {
+
+        return `Portionen: ${recipe.portions || ""}`;
+
+    }
+
+    return `
+        <div class="portion-control">
+
+            <span>Portionen:</span>
+
+            <button
+                type="button"
+                id="portionMinus"
+                aria-label="Eine Portion weniger"
+            >−</button>
+
+            <strong id="portionValue">
+                ${currentPortions}
+            </strong>
+
+            <span>${portionInfo.unit}</span>
+
+            <button
+                type="button"
+                id="portionPlus"
+                aria-label="Eine Portion mehr"
+            >+</button>
+
+        </div>
+    `;
+
+}
+
+
+function scaleIngredient(ingredient) {
+
+    if (!portionInfo.count || !currentPortions) {
+
+        return ingredient;
+
+    }
+
+    const factor =
+        currentPortions / portionInfo.count;
+
+    const match = String(ingredient).match(
+        /^(\s*)(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)(?:\s*([–-])\s*(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+))?(\s+)(.*)$/
+    );
+
+    if (!match) {
+
+        return ingredient;
+
+    }
+
+    const firstAmount = parseAmount(match[2]);
+
+    const secondAmount = match[4]
+        ? parseAmount(match[4])
+        : null;
+
+    const remainder = match[6];
+
+    // Eier werden auf ganze Stück gerundet.
+    // 1,4 Eier = 1 Ei; 1,5 Eier = 2 Eier.
+    const isEgg = /\b(?:Ei|Eier|Eigelb|Eiweiß)\b/i.test(remainder);
+
+    function formatAmount(amount) {
+
+        let result = amount * factor;
+
+        if (isEgg) {
+
+            result = Math.round(result);
+
+        } else {
+
+            result = Math.round(result * 100) / 100;
+
+        }
+
+        return String(result).replace(".", ",");
+
+    }
+
+    const first = formatAmount(firstAmount);
+
+    const second = secondAmount !== null
+        ? match[3] + formatAmount(secondAmount)
+        : "";
+
+    return (
+        match[1] +
+        first +
+        second +
+        match[5] +
+        remainder
+    );
+
+}
+
+
+function renderIngredientList(items) {
+
+    return `
+        <ul class="ingredient-list">
+
+            ${
+                items.map(ingredient => `
+
+                    <li>
+
+                        <label>
+
+                            <input type="checkbox">
+
+                            <span>
+                                ${replaceRecipeLinks(
+                                    scaleIngredient(ingredient)
+                                )}
+                            </span>
+
+                        </label>
+
+                    </li>
+
+                `).join("")
+            }
+
+        </ul>
+    `;
+
+}
+
+
+function renderIngredients() {
+
+    if (Array.isArray(recipe.ingredients)) {
+
+        return renderIngredientList(recipe.ingredients);
+
+    }
+
+    return Object.entries(recipe.ingredients || {})
+        .map(([section, items]) => `
+
+            <h3 style="margin-top:15px">
+                ${section}
+            </h3>
+
+            ${renderIngredientList(items)}
+
+        `)
+        .join("");
+
+}
 /* =========================================
    ZURÜCK-LINK
 
@@ -17452,12 +17886,9 @@ else {
 
             <div class="info-row">
 
-                <div>
-
-                    Portionen:
-                    ${recipe.portions || ""}
-
-                </div>
+             <div>
+    ${renderPortionControl()}
+</div>
 
 
                 <div>
@@ -17474,29 +17905,8 @@ else {
 
     <div class="recipe-category-tags">
 
-        ${
-            (
-                Array.isArray(recipe.category)
-                    ? recipe.category
-                    : [recipe.category]
-            )
-            .filter(category =>
-                category &&
-                category !== "Kochen" &&
-                category !== "Backen"
-            )
-            .map(category => `
-                <a
-                    class="recipe-category-tag"
-                    href="../rezepte.html?category=${encodeURIComponent(category)}&main=${encodeURIComponent(
-    recipe.category.includes("Backen") ? "Backen" : "Kochen"
-)}"
-                >
-                    ${category}
-                </a>
-            `)
-            .join("")
-        }
+        
+  ${renderIngredients()}
 
     </div>
 
@@ -17821,7 +18231,113 @@ else {
 
 }
 
+/* =========================================
+   PORTIONSREGLER AKTIVIEREN
+========================================= */
 
+const portionMinus =
+    document.getElementById("portionMinus");
+
+const portionPlus =
+    document.getElementById("portionPlus");
+
+const portionValue =
+    document.getElementById("portionValue");
+
+
+function updatePortions() {
+
+    if (!portionValue) return;
+
+    portionValue.textContent = currentPortions;
+
+    const ingredientContainer =
+        document.querySelector(".card");
+
+    if (!ingredientContainer) return;
+
+    const oldLists =
+        ingredientContainer.querySelectorAll(".ingredient-list");
+
+    const originalIngredients = recipe.ingredients;
+
+    if (Array.isArray(originalIngredients)) {
+
+        const list = ingredientContainer.querySelector(
+            ".ingredient-list"
+        );
+
+        if (list) {
+            list.innerHTML = originalIngredients.map(ingredient => `
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>${replaceRecipeLinks(
+                            scaleIngredient(ingredient)
+                        )}</span>
+                    </label>
+                </li>
+            `).join("");
+        }
+
+    } else {
+
+        const headings = ingredientContainer.querySelectorAll("h3");
+
+        let index = 0;
+
+        Object.values(originalIngredients || {}).forEach(items => {
+
+            const list = oldLists[index++];
+
+            if (!list) return;
+
+            list.innerHTML = items.map(ingredient => `
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>${replaceRecipeLinks(
+                            scaleIngredient(ingredient)
+                        )}</span>
+                    </label>
+                </li>
+            `).join("");
+
+        });
+
+    }
+
+}
+
+
+if (portionMinus) {
+
+    portionMinus.addEventListener("click", () => {
+
+        if (currentPortions > 1) {
+
+            currentPortions--;
+
+            updatePortions();
+
+        }
+
+    });
+
+}
+
+
+if (portionPlus) {
+
+    portionPlus.addEventListener("click", () => {
+
+        currentPortions++;
+
+        updatePortions();
+
+    });
+
+}
 /* =========================================
    REZEPT-LINKS ERSETZEN
 ========================================= */
@@ -17949,78 +18465,101 @@ updateFavoriteButton();
 
 
 /* =========================================
-   VERWANDTE REZEPTE
+   ZUFÄLLIGE VERWANDTE REZEPTE
 ========================================= */
 
 const relatedContainer =
-    document.getElementById(
-        "relatedRecipes"
-    );
+    document.getElementById("relatedRecipes");
 
 
 if (
     recipe &&
-    recipe.related &&
     relatedContainer &&
-    typeof RECIPES !== "undefined"
+    typeof RECIPES !== "undefined" &&
+    Array.isArray(RECIPES)
 ) {
 
-    recipe.related.forEach(
-        id => {
+    const candidates = RECIPES.filter(item =>
+        String(item.id) !== String(recipe.id)
+    );
 
-            const related =
-                RECIPES.find(
-                    item =>
-                        String(item.id) ===
-                        String(id)
-                );
+    const today =
+        new Date().toISOString().slice(0, 10);
 
+    const storageKey =
+        `kb-related-${recipe.id}-${today}`;
 
-            if (!related) {
-                return;
-            }
+    let selectedIds = [];
 
+    try {
 
-            const slug =
-                createSlug(
-                    related.title
-                );
+        selectedIds =
+            JSON.parse(localStorage.getItem(storageKey)) || [];
 
+    } catch (error) {
 
-            relatedContainer.innerHTML += `
+        selectedIds = [];
 
-                <a
-                    class="related-card"
-                    href="${slug}.html"
-                >
+    }
 
-                    <img
-                        src="../${related.image}"
-                        alt="${related.title}"
-                    >
+    let selectedRecipes = selectedIds
+        .map(id => candidates.find(item =>
+            String(item.id) === String(id)
+        ))
+        .filter(Boolean);
 
+    if (selectedRecipes.length !== 3) {
 
-                    <div
-                        class="related-content"
-                    >
+        const shuffled = [...candidates];
 
-                        <h3>
-                            ${related.title}
-                        </h3>
+        for (let i = shuffled.length - 1; i > 0; i--) {
 
+            const j = Math.floor(Math.random() * (i + 1));
 
-                        <p>
-                            ${related.description || ""}
-                        </p>
-
-                    </div>
-
-                </a>
-
-            `;
+            [shuffled[i], shuffled[j]] =
+                [shuffled[j], shuffled[i]];
 
         }
-    );
+
+        selectedRecipes = shuffled.slice(0, 3);
+
+        try {
+
+            localStorage.setItem(
+                storageKey,
+                JSON.stringify(
+                    selectedRecipes.map(item => item.id)
+                )
+            );
+
+        } catch (error) {}
+
+    }
+
+    relatedContainer.innerHTML =
+        selectedRecipes.map(related => `
+
+            <a
+                class="related-card"
+                href="${createSlug(related.title)}.html"
+            >
+
+                <img
+                    src="../${related.image}"
+                    alt="${related.title}"
+                >
+
+                <div class="related-content">
+
+                    <h3>${related.title}</h3>
+
+                    <p>${related.description || ""}</p>
+
+                </div>
+
+            </a>
+
+        `).join("");
 
 }
 

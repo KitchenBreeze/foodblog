@@ -17900,7 +17900,21 @@ else {
     </div>
 
 </div>
+<!-- =================================
+     ZUTATEN
+================================== -->
 
+<div class="card">
+
+    <h2>Zutaten</h2>
+
+    ${renderPortionControl()}
+
+    <div id="ingredientContent">
+        ${renderIngredients()}
+    </div>
+
+</div>
             <!-- =================================
                  ZUBEREITUNG
             ================================== -->
@@ -18090,61 +18104,12 @@ function updatePortions() {
 
     portionValue.textContent = currentPortions;
 
-    const ingredientContainer =
-        document.querySelector(".card");
+    const ingredientContent =
+        document.getElementById("ingredientContent");
 
-    if (!ingredientContainer) return;
+    if (!ingredientContent) return;
 
-    const oldLists =
-        ingredientContainer.querySelectorAll(".ingredient-list");
-
-    const originalIngredients = recipe.ingredients;
-
-    if (Array.isArray(originalIngredients)) {
-
-        const list = ingredientContainer.querySelector(
-            ".ingredient-list"
-        );
-
-        if (list) {
-            list.innerHTML = originalIngredients.map(ingredient => `
-                <li>
-                    <label>
-                        <input type="checkbox">
-                        <span>${replaceRecipeLinks(
-                            scaleIngredient(ingredient)
-                        )}</span>
-                    </label>
-                </li>
-            `).join("");
-        }
-
-    } else {
-
-        const headings = ingredientContainer.querySelectorAll("h3");
-
-        let index = 0;
-
-        Object.values(originalIngredients || {}).forEach(items => {
-
-            const list = oldLists[index++];
-
-            if (!list) return;
-
-            list.innerHTML = items.map(ingredient => `
-                <li>
-                    <label>
-                        <input type="checkbox">
-                        <span>${replaceRecipeLinks(
-                            scaleIngredient(ingredient)
-                        )}</span>
-                    </label>
-                </li>
-            `).join("");
-
-        });
-
-    }
+    ingredientContent.innerHTML = renderIngredients();
 
 }
 

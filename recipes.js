@@ -2365,9 +2365,9 @@ const RECIPES = [
 
 {
     id: "31",
-    title: "Baguette",
+    title: "knuspriges Baguette wie vom Bäcker",
     seoTitle: "Baguette selber backen – einfach, luftig & knusprig",
-    metaDescription: "Einfaches Baguette mit knuspriger Kruste und fluffiger Krume. Dank langer Übernachtgare im Kühlschrank bekommt das selbst gebackene Brot ein tolles Aroma.",
+    metaDescription: "Einfaches Baguette mit knuspriger Kruste und fluffiger Krume. Dank der langen Übernachtgare im Kühlschrank bekommt das selbst gebackene Brot ein tolles Aroma.",
     keywords: [
         "Baguette",
         "Baguette Rezept",
@@ -2384,6 +2384,10 @@ const RECIPES = [
         "fluffiges Baguette",
         "Baguette mit knuspriger Kruste",
         "französisches Baguette",
+        "bestes baguette rezept",
+        "einfaches baguette",
+        "baguette originalrezept",
+        "Baguette luftig",
         "Brot selber backen",
         "Brot mit Trockenhefe",
         "einfaches Brotrezept",
@@ -2396,16 +2400,16 @@ const RECIPES = [
         "Baguette mit Weizenmehl Type 550",
         "einfache Brotrezepte"
     ],
-    category: [ "Übernachtgare", "Backen", "Brot & Brötchen", "Hefe","ohne Ei", "Vegan", "Vegetarisch"],
+    category: ["Übernachtgare", "Backen", "Brot & Brötchen", "Hefe", "ohne Ei", "Vegan", "Vegetarisch"],
     image: "images/Baguette.jpeg",
-    time:{
-        preparation:"20 min",
-        cooling:"5 min",
-        baking:"20 min",
-        rising:"17 Std. 30 min",
-        total:"18 Std. 15 min"
+    time: {
+        preparation: "20 min",
+        cooling: "5 min",
+        baking: "20 min",
+        rising: "17 Std. 30 min",
+        total: "18 Std. 15 min"
     },
-    related: ["42", "10", "21"],
+    related: ["111", "187", "121"],
     portions: "1 Stück",
     difficulty: "Einfach",
     rating: 4.6,
@@ -2413,34 +2417,72 @@ const RECIPES = [
 
     /* 🍽️ ZUTATEN */
     ingredients: {
-
-        "Hinweis":[
-            "<b>Bitte beachte: Der Teig muss mindestens 16 Stunden im Kühlschrank ruhen.</b>"
-        ],
-
-        "Teig":[
-            "250g Mehl (Type 550)",
-            "5g Salz",
-            "2g Trockenhefe",
-            "175ml lauwarmes Wasser (ca. 30°C)"
+        "Teig": [
+            "250 g Mehl <i>(Type 550)</i>",
+            "5 g Salz",
+            "2 g Trockenhefe",
+            "175 ml lauwarmes Wasser <i>(ca. 35 °C)</i>"
         ]
     },
 
     /* 👨‍🍳 ZUBEREITUNG */
     steps: [
-        "Das Mehl mit dem Salz und der Trockenhefe in einer Schüssel vermengen. In der Mitte eine Mulde formen, das Wasser hineingeben und alles mit einem Löffel verrühren, bis kein trockenes Mehl mehr zu sehen ist.",
+        {
+            text: "Das Mehl mit dem Salz und der Trockenhefe in einer rechteckigen Box mit Deckel <i>(alternativ eine Schüssel)</i> vermengen."
+        },
 
-        "Eine Box mit Deckel leicht einölen, den Teig hineingeben, abdecken und 30min bei Zimmertemperatur ruhen lassen. Anschließend einmal dehnen und falten: Mit feuchten Händen ein Stück vom Teigrand nehmen, vorsichtig nach oben ziehen, bis ein Widerstand spürbar ist, und zur Mitte klappen. Dies einmal rundherum wiederholen, bis der gesamte Rand gedehnt wurde. Den Teig wieder abdecken, weitere 30min ruhen lassen, erneut dehnen und falten und anschließend für ca. 16 Std. in den Kühlschrank stellen.",
+        {
+            text: "In der Mitte eine Mulde formen, das Wasser hineingeben und alles mit einem Löffel vermengen, bis kein trockenes Mehl mehr zu sehen ist."
+        },
 
-        "Am nächsten Tag den Backofen auf 240°C Ober-/Unterhitze vorheizen und eine feuerfeste Schale mit Wasser auf den Boden des Ofens stellen.",
+        {
+            text: "Dann die Box abdecken und den Teig 30 Minuten bei Zimmertemperatur ruhen lassen."
+        },
 
-        "Den Teig mit einer Teigkarte vorsichtig auf eine bemehlte Arbeitsfläche geben und behutsam zu einem ca. 20cm × 25cm großen Rechteck formen. <b>Dabei möglichst wenig Luft aus dem Teig drücken.</b> Das untere Drittel des Teiges zur Mitte falten, das obere Drittel darüberklappen und die Naht sowie die Enden gut zusammendrücken.",
+        {
+            text: "Dann einmal dehnen und falten, d. h. mit feuchten Händen auf einer Seite unter den Teigrand greifen, den Teig behutsam nach oben ziehen, bis du einen deutlichen Widerstand spürst <i>(er darf nicht reißen)</i>, und ihn über die Mitte zur gegenüberliegenden Seite klappen. Dies einmal rundherum wiederholen, bis du den Teig an jeder Stelle des Randes einmal gedehnt hast."
+        },
 
-        "Den Teigstrang anschließend von der Mitte aus gleichmäßig mit den Händen zu einem ca. 35cm langen Strang <i>(optional mit spitz zulaufenden Enden)</i> ausrollen. Auf ein Baguetteblech legen <i>(alternativ funktioniert auch ein mit Backpapier belegtes Backblech)</i>, abdecken und weitere ca. 45min ruhen lassen.",
+        {
+            text: "Den Teig wieder abdecken, weitere 30 Minuten ruhen lassen, dann das Dehnen und Falten wiederholen, wieder abdecken und für ca. 14–18 Stunden in den Kühlschrank stellen."
+        },
 
-        "Das Baguette optional drei Mal mit einem scharfen Messer im 45-Grad-Winkel einschneiden. Im vorgeheizten Backofen zunächst 15min backen. Anschließend die Wasserschale aus dem Ofen nehmen und das Baguette weitere ca. 5min fertig backen, bis es goldbraun ist und beim Klopfen auf die Unterseite hohl klingt. <i>(Falls es dir zu dunkel wird, locker mit Alufolie abdecken.)</i>",
+        {
+            text: "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+            images: ["images/baguette-teig1.jpeg"]
+        },
 
-        "Aus dem Ofen nehmen und auf einem Kuchengitter mindestens 5min abkühlen lassen."
+        {
+            text: "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht gut zudrücken.",
+            images: [
+                "images/baguette-teig2.jpeg",
+                "images/baguette-teig3.jpeg",
+                "images/baguette-teig4.jpeg"
+            ]
+        },
+
+        {
+            text: "Dann den Teigstrang von der Mitte her gleichmäßig mit den Händen zu einem ca. 35–40 cm langen Strang <i>(optional mit leicht spitz zulaufenden Enden)</i> ausrollen.",
+            images: ["images/baguette-teig5.jpeg"]
+        },
+
+        {
+            text: "Auf ein leicht bemehltes Baguettebackblech geben <i>(alternativ geht auch ein mit Backpapier belegtes normales Backblech, dann wird es allerdings etwas breiter laufen)</i>, abdecken und weitere ca. 30 Minuten ruhen lassen. Ca. 20 Minuten vor Ende der Ruhezeit den Ofen auf 240 °C Ober-/Unterhitze vorheizen.",
+            images: ["images/baguette-teig6.jpeg"]
+        },
+
+        {
+            text: "Dann das Baguette optional dreimal mit einem scharfen Messer im 45-Grad-Winkel einschneiden."
+        },
+
+        {
+            text: "In den Ofen schieben, etwas Wasser auf den Ofenboden schütten, um Dampf zu erzeugen, und für 15 Minuten backen. Dann die Ofentür einmal kurz öffnen, um den Dampf entweichen zu lassen, und das Baguette ca. 5 Minuten fertig backen, bis es schön goldbraun ist und sich beim Klopfen auf die Unterseite hohl anhört."
+        },
+
+        {
+            text: "Dann das Baguette aus dem Ofen nehmen und noch mindestens 5 Minuten auf einem Gitterrost abkühlen lassen.",
+            images: ["images/baguette-fertig.jpeg"]
+        }
     ]
 },
 
@@ -17021,6 +17063,134 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         "Wenn die Maultaschen fertig gebraten sind, die Eimasse unterrühren und unter ständigem Rühren ca. 2 Minuten fertig braten, bis die Eimasse gestockt ist.",
 
         "Vom Herd nehmen und mit den Frühlingszwiebeln servieren."
+    ]
+},
+
+{
+    id: "187",
+    title: "aromatisches Zwiebelbaguette",
+    seoTitle: "Zwiebelbaguette selber backen – aromatisch & knusprig",
+    metaDescription: "Aromatisches Zwiebelbaguette mit goldbraun angebratenen Zwiebeln, knuspriger Kruste und fluffiger Krume. Dank langer Übernachtgare im Kühlschrank bekommt das selbst gebackene Baguette ein besonders gutes Aroma.",
+    keywords: [
+        "Zwiebelbaguette",
+        "Zwiebelbaguette Rezept",
+        "Zwiebelbaguette selber backen",
+        "Zwiebelbaguette selber machen",
+        "Baguette mit Zwiebeln",
+        "Baguette mit Röstzwiebeln",
+        "Baguette mit gebratenen Zwiebeln",
+        "aromatisches Zwiebelbaguette",
+        "einfaches Zwiebelbaguette",
+        "knuspriges Zwiebelbaguette",
+        "luftiges Zwiebelbaguette",
+        "Baguette mit Übernachtgare",
+        "Baguette über Nacht",
+        "Baguette mit Trockenhefe",
+        "Baguette mit langer Teigführung",
+        "Baguette aus dem Backofen",
+        "Brot selber backen",
+        "einfaches Brotrezept",
+        "Brot ohne Ei",
+        "vegetarisches Baguette",
+        "Baguette mit Weizenmehl Type 550",
+        "einfaches Baguette Rezept",
+        "Brot mit wenig Hefe"
+    ],
+    category: ["Übernachtgare", "Backen", "Brot & Brötchen", "Hefe", "ohne Ei", "Vegetarisch"],
+    image: "images/aromatisches-zwiebel-baguette.jpeg",
+    time: {
+        preparation: "25 min",
+        cooling: "15 min",
+        baking: "20 min",
+        rising: "17 Std. 30 min",
+        total: "18 Std. 25 min"
+    },
+    related: ["31", "183", "11"],
+    portions: "1 Stück",
+    difficulty: "Einfach",
+    rating: 4.6,
+    description: "Einfaches, aromatisches Zwiebelbaguette mit goldbraun angebratenen Zwiebeln, einer fluffigen Krume und herrlich knuspriger Kruste.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Zwiebeln": [
+            "2 weiße Zwiebeln",
+            "10 g Butter",
+            "Salz"
+        ],
+        "Teig": [
+            "250 g Mehl <i>(Type 550)</i>",
+            "5 g Salz",
+            "2 g Trockenhefe",
+            "175 ml Wasser <i>(ca. 20 °C)</i>"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        {
+            text: "Die Zwiebeln schälen und in kleine Würfel schneiden."
+        },
+
+        {
+            text: "In einer beschichteten Pfanne die Butter schmelzen und die Zwiebeln darin mit etwas Salz ca. 10 Minuten bei mittlerer Hitze unter gelegentlichem Rühren goldbraun anbraten. Anschließend aus der Pfanne nehmen, auf einem flachen Teller verteilen und ca. 10 Minuten abkühlen lassen."
+        },
+
+        {
+            text: "Das Mehl mit dem Salz und der Trockenhefe in einer rechteckigen Box mit Deckel <i>(alternativ eine Schüssel)</i> vermengen."
+        },
+
+        {
+            text: "In der Mitte eine Mulde formen, das Wasser und die Zwiebeln hineingeben und alles mit einem Löffel vermengen, bis kein trockenes Mehl mehr zu sehen ist."
+        },
+
+        {
+            text: "Dann die Box abdecken und den Teig 30 Minuten bei Zimmertemperatur ruhen lassen."
+        },
+
+        {
+            text: "Dann einmal dehnen und falten, d. h. mit feuchten Händen auf einer Seite unter den Teigrand greifen, den Teig behutsam nach oben ziehen, bis du einen deutlichen Widerstand spürst <i>(er darf nicht reißen)</i>, und ihn über die Mitte zur gegenüberliegenden Seite klappen. Dies einmal rundherum wiederholen, bis du den Teig an jeder Stelle des Randes einmal gedehnt hast."
+        },
+
+        {
+            text: "Den Teig wieder abdecken, weitere 30 Minuten ruhen lassen, dann das Dehnen und Falten wiederholen, wieder abdecken und für ca. 14–18 Stunden in den Kühlschrank stellen."
+        },
+
+        {
+            text: "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+            images: ["images/baguette-teig1.jpeg"]
+        },
+
+        {
+            text: "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht gut zudrücken.",
+            images: [
+                "images/baguette-teig2.jpeg",
+                "images/baguette-teig3.jpeg",
+                "images/baguette-teig4.jpeg"
+            ]
+        },
+
+        {
+            text: "Dann den Teigstrang von der Mitte her gleichmäßig mit den Händen zu einem ca. 35–40 cm langen Strang <i>(optional mit leicht spitz zulaufenden Enden)</i> ausrollen.",
+            images: ["images/baguette-teig5.jpeg"]
+        },
+
+        {
+            text: "Auf ein leicht bemehltes Baguettebackblech geben <i>(alternativ geht auch ein mit Backpapier belegtes normales Backblech, dann wird es allerdings etwas breiter laufen)</i>, abdecken und weitere ca. 30 Minuten ruhen lassen. Ca. 20 Minuten vor Ende der Ruhezeit den Ofen auf 240 °C Ober-/Unterhitze vorheizen.",
+            images: ["images/baguette-teig6.jpeg"]
+        },
+
+        {
+            text: "Dann das Baguette optional dreimal mit einem scharfen Messer im 45-Grad-Winkel einschneiden."
+        },
+
+        {
+            text: "In den Ofen schieben, etwas Wasser auf den Ofenboden schütten, um Dampf zu erzeugen, und für 15 Minuten backen. Dann die Ofentür einmal kurz öffnen, um den Dampf entweichen zu lassen, und das Baguette ca. 5 Minuten fertig backen, bis es schön goldbraun ist und sich beim Klopfen auf die Unterseite hohl anhört."
+        },
+
+        {
+            text: "Dann das Baguette aus dem Ofen nehmen und noch mindestens 5 Minuten auf einem Gitterrost abkühlen lassen.",
+        }
     ]
 },
 ]

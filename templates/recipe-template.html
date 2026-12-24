@@ -111,6 +111,47 @@ body {
     color: white;
 }
 
+/* PORTIONSREGLER */
+
+.portion-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.portion-control button {
+    background: transparent;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.portion-control button:hover {
+    background: #d4af37;
+    color: #1a1a1a;
+}
+
+.portion-control span,
+.portion-control strong {
+    color: inherit;
+    font-weight: bold;
+    min-width: 90px;
+    text-align: center;
+    display: inline-block;
+}
+
 /* BUTTONS */
 
 .buttons {
@@ -148,10 +189,6 @@ button:hover {
     font-weight: 400;
     margin: 0 0 22px;
     color: #f2eee9;
-}
-
-.ingredient-list li {
-    margin-bottom: 14px;
 }
 
 /* INGREDIENTS */
@@ -502,7 +539,230 @@ function createSlug(title) {
 
 }
 
+/* =========================================
+   PORTIONEN UND ZUTATENMENGEN
+========================================= */
 
+function parseAmount(value) {
+
+    value = String(value).trim().replace(",", ".");
+
+    if (value.includes("/")) {
+
+        const parts = value.split("/");
+
+        return Number(parts[0]) / Number(parts[1]);
+
+    }
+
+    return Number(value);
+
+}
+
+
+function parsePortionInfo(value) {
+
+    const text = String(value || "").trim();
+
+    // Sonderfall: "1 Stück (für ca. 6 Portionen)"
+    const special = text.match(
+        /\(.*?(\d+(?:[.,]\d+)?)\s*(Portionen?)\b.*?\)/i
+    );
+
+    if (special) {
+
+        return {
+            count: Math.max(1, Math.round(parseAmount(special[1]))),
+            unit: special[2]
+        };
+
+    }
+
+    const match = text.match(
+        /^\s*(\d+(?:[.,]\d+)?)(?:\s+(.*))?$/
+    );
+
+    if (!match) {
+
+        return {
+            count: null,
+            unit: ""
+        };
+
+    }
+
+    return {
+        count: Math.max(1, Math.round(parseAmount(match[1]))),
+        unit: match[2] || "Portionen"
+    };
+
+}
+
+
+const portionInfo = parsePortionInfo(recipe?.portions);
+
+let currentPortions = portionInfo.count;
+
+
+function renderPortionControl() {
+
+    if (!portionInfo.count) {
+
+        return `Portionen: ${recipe.portions || ""}`;
+
+    }
+
+    return `
+        <div class="portion-control">
+
+            <span>Portionen:</span>
+
+            <button
+                type="button"
+                id="portionMinus"
+                aria-label="Eine Portion weniger"
+            >−</button>
+
+            <strong id="portionValue">
+                ${currentPortions}
+            </strong>
+
+            <span>${portionInfo.unit}</span>
+
+            <button
+                type="button"
+                id="portionPlus"
+                aria-label="Eine Portion mehr"
+            >+</button>
+
+        </div>
+    `;
+
+}
+
+
+function scaleIngredient(ingredient) {
+
+    if (!portionInfo.count || !currentPortions) {
+
+        return ingredient;
+
+    }
+
+    const factor =
+        currentPortions / portionInfo.count;
+
+    const match = String(ingredient).match(
+        /^(\s*)(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)(?:\s*([–-])\s*(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+))?(\s+)(.*)$/
+    );
+
+    if (!match) {
+
+        return ingredient;
+
+    }
+
+    const firstAmount = parseAmount(match[2]);
+
+    const secondAmount = match[4]
+        ? parseAmount(match[4])
+        : null;
+
+    const remainder = match[6];
+
+    // Eier werden auf ganze Stück gerundet.
+    // 1,4 Eier = 1 Ei; 1,5 Eier = 2 Eier.
+    const isEgg = /\b(?:Ei|Eier|Eigelb|Eiweiß)\b/i.test(remainder);
+
+    function formatAmount(amount) {
+
+        let result = amount * factor;
+
+        if (isEgg) {
+
+            result = Math.round(result);
+
+        } else {
+
+            result = Math.round(result * 100) / 100;
+
+        }
+
+        return String(result).replace(".", ",");
+
+    }
+
+    const first = formatAmount(firstAmount);
+
+    const second = secondAmount !== null
+        ? match[3] + formatAmount(secondAmount)
+        : "";
+
+    return (
+        match[1] +
+        first +
+        second +
+        match[5] +
+        remainder
+    );
+
+}
+
+
+function renderIngredientList(items) {
+
+    return `
+        <ul class="ingredient-list">
+
+            ${
+                items.map(ingredient => `
+
+                    <li>
+
+                        <label>
+
+                            <input type="checkbox">
+
+                            <span>
+                                ${replaceRecipeLinks(
+                                    scaleIngredient(ingredient)
+                                )}
+                            </span>
+
+                        </label>
+
+                    </li>
+
+                `).join("")
+            }
+
+        </ul>
+    `;
+
+}
+
+
+function renderIngredients() {
+
+    if (Array.isArray(recipe.ingredients)) {
+
+        return renderIngredientList(recipe.ingredients);
+
+    }
+
+    return Object.entries(recipe.ingredients || {})
+        .map(([section, items]) => `
+
+            <h3 style="margin-top:15px">
+                ${section}
+            </h3>
+
+            ${renderIngredientList(items)}
+
+        `)
+        .join("");
+
+}
 /* =========================================
    ZURÜCK-LINK
 
@@ -913,12 +1173,9 @@ else {
 
             <div class="info-row">
 
-                <div>
-
-                    Portionen:
-                    ${recipe.portions || ""}
-
-                </div>
+             <div>
+    ${renderPortionControl()}
+</div>
 
 
                 <div>
@@ -935,29 +1192,8 @@ else {
 
     <div class="recipe-category-tags">
 
-        ${
-            (
-                Array.isArray(recipe.category)
-                    ? recipe.category
-                    : [recipe.category]
-            )
-            .filter(category =>
-                category &&
-                category !== "Kochen" &&
-                category !== "Backen"
-            )
-            .map(category => `
-                <a
-                    class="recipe-category-tag"
-                    href="../rezepte.html?category=${encodeURIComponent(category)}&main=${encodeURIComponent(
-    recipe.category.includes("Backen") ? "Backen" : "Kochen"
-)}"
-                >
-                    ${category}
-                </a>
-            `)
-            .join("")
-        }
+        
+  ${renderIngredients()}
 
     </div>
 
@@ -1282,7 +1518,113 @@ else {
 
 }
 
+/* =========================================
+   PORTIONSREGLER AKTIVIEREN
+========================================= */
 
+const portionMinus =
+    document.getElementById("portionMinus");
+
+const portionPlus =
+    document.getElementById("portionPlus");
+
+const portionValue =
+    document.getElementById("portionValue");
+
+
+function updatePortions() {
+
+    if (!portionValue) return;
+
+    portionValue.textContent = currentPortions;
+
+    const ingredientContainer =
+        document.querySelector(".card");
+
+    if (!ingredientContainer) return;
+
+    const oldLists =
+        ingredientContainer.querySelectorAll(".ingredient-list");
+
+    const originalIngredients = recipe.ingredients;
+
+    if (Array.isArray(originalIngredients)) {
+
+        const list = ingredientContainer.querySelector(
+            ".ingredient-list"
+        );
+
+        if (list) {
+            list.innerHTML = originalIngredients.map(ingredient => `
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>${replaceRecipeLinks(
+                            scaleIngredient(ingredient)
+                        )}</span>
+                    </label>
+                </li>
+            `).join("");
+        }
+
+    } else {
+
+        const headings = ingredientContainer.querySelectorAll("h3");
+
+        let index = 0;
+
+        Object.values(originalIngredients || {}).forEach(items => {
+
+            const list = oldLists[index++];
+
+            if (!list) return;
+
+            list.innerHTML = items.map(ingredient => `
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>${replaceRecipeLinks(
+                            scaleIngredient(ingredient)
+                        )}</span>
+                    </label>
+                </li>
+            `).join("");
+
+        });
+
+    }
+
+}
+
+
+if (portionMinus) {
+
+    portionMinus.addEventListener("click", () => {
+
+        if (currentPortions > 1) {
+
+            currentPortions--;
+
+            updatePortions();
+
+        }
+
+    });
+
+}
+
+
+if (portionPlus) {
+
+    portionPlus.addEventListener("click", () => {
+
+        currentPortions++;
+
+        updatePortions();
+
+    });
+
+}
 /* =========================================
    REZEPT-LINKS ERSETZEN
 ========================================= */
@@ -1410,78 +1752,101 @@ updateFavoriteButton();
 
 
 /* =========================================
-   VERWANDTE REZEPTE
+   ZUFÄLLIGE VERWANDTE REZEPTE
 ========================================= */
 
 const relatedContainer =
-    document.getElementById(
-        "relatedRecipes"
-    );
+    document.getElementById("relatedRecipes");
 
 
 if (
     recipe &&
-    recipe.related &&
     relatedContainer &&
-    typeof RECIPES !== "undefined"
+    typeof RECIPES !== "undefined" &&
+    Array.isArray(RECIPES)
 ) {
 
-    recipe.related.forEach(
-        id => {
+    const candidates = RECIPES.filter(item =>
+        String(item.id) !== String(recipe.id)
+    );
 
-            const related =
-                RECIPES.find(
-                    item =>
-                        String(item.id) ===
-                        String(id)
-                );
+    const today =
+        new Date().toISOString().slice(0, 10);
 
+    const storageKey =
+        `kb-related-${recipe.id}-${today}`;
 
-            if (!related) {
-                return;
-            }
+    let selectedIds = [];
 
+    try {
 
-            const slug =
-                createSlug(
-                    related.title
-                );
+        selectedIds =
+            JSON.parse(localStorage.getItem(storageKey)) || [];
 
+    } catch (error) {
 
-            relatedContainer.innerHTML += `
+        selectedIds = [];
 
-                <a
-                    class="related-card"
-                    href="${slug}.html"
-                >
+    }
 
-                    <img
-                        src="../${related.image}"
-                        alt="${related.title}"
-                    >
+    let selectedRecipes = selectedIds
+        .map(id => candidates.find(item =>
+            String(item.id) === String(id)
+        ))
+        .filter(Boolean);
 
+    if (selectedRecipes.length !== 3) {
 
-                    <div
-                        class="related-content"
-                    >
+        const shuffled = [...candidates];
 
-                        <h3>
-                            ${related.title}
-                        </h3>
+        for (let i = shuffled.length - 1; i > 0; i--) {
 
+            const j = Math.floor(Math.random() * (i + 1));
 
-                        <p>
-                            ${related.description || ""}
-                        </p>
-
-                    </div>
-
-                </a>
-
-            `;
+            [shuffled[i], shuffled[j]] =
+                [shuffled[j], shuffled[i]];
 
         }
-    );
+
+        selectedRecipes = shuffled.slice(0, 3);
+
+        try {
+
+            localStorage.setItem(
+                storageKey,
+                JSON.stringify(
+                    selectedRecipes.map(item => item.id)
+                )
+            );
+
+        } catch (error) {}
+
+    }
+
+    relatedContainer.innerHTML =
+        selectedRecipes.map(related => `
+
+            <a
+                class="related-card"
+                href="${createSlug(related.title)}.html"
+            >
+
+                <img
+                    src="../${related.image}"
+                    alt="${related.title}"
+                >
+
+                <div class="related-content">
+
+                    <h3>${related.title}</h3>
+
+                    <p>${related.description || ""}</p>
+
+                </div>
+
+            </a>
+
+        `).join("");
 
 }
 

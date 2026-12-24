@@ -443,6 +443,22 @@ button:hover {
 .recipe-category-tag:hover {
     background: #e9e2d8;
 }
+
+.portion-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    flex-wrap: nowrap;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.portion-control strong,
+.portion-control span {
+    white-space: nowrap;
+}
 </style>
 
 </head>
@@ -17332,13 +17348,12 @@ let currentPortions = portionInfo.count;
 
 function renderPortionControl() {
 
-   if (!portionInfo.count) {
-    return "";
-}
+    if (!portionInfo.count) {
+        return "";
+    }
+
     return `
         <div class="portion-control">
-
-            <span>Portionen:</span>
 
             <button
                 type="button"
@@ -17360,7 +17375,6 @@ function renderPortionControl() {
 
         </div>
     `;
-
 }
 
 

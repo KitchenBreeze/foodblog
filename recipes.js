@@ -17761,6 +17761,62 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
     ]
 },
 
+{
+    id: "194",
+    title: "einfacher Kräuterjoghurt",
+    seoTitle: "Einfacher Kräuterjoghurt mit Knoblauch – schneller Dip",
+    metaDescription: "Einfacher Kräuterjoghurt mit griechischem Joghurt, Knoblauch und Salatkräutern. In nur 5 Minuten zubereitet und ideal als schneller Dip zu Gemüse, Fleisch oder Kartoffeln.",
+    keywords: [
+        "einfacher Kräuterjoghurt",
+        "Kräuterjoghurt Rezept",
+        "Kräuterjoghurt selber machen",
+        "Kräuterjoghurt mit Knoblauch",
+        "Joghurt Dip",
+        "Joghurt Dip mit Knoblauch",
+        "schneller Kräuterdip",
+        "Kräuterdip selber machen",
+        "Dip mit griechischem Joghurt",
+        "Dip mit Salatkräutern",
+        "Knoblauch Joghurt Dip",
+        "einfacher Joghurt Dip",
+        "schneller Dip",
+        "Dip selber machen",
+        "Joghurtsauce",
+        "Joghurtsoße mit Kräutern",
+        "Dip zu Gemüse",
+        "Dip zu Kartoffeln",
+        "vegetarischer Dip"
+    ],
+    category: ["Kochen", "Aufstriche & Dips", "Vegetarisch"],
+    image: "images/einfacher-kräuter-joghurt.jpeg",
+    time: {
+        preparation: "5 min",
+        total: "5 min"
+    },
+    related: ["31", "183", "11"],
+    portions: "6 kleine Portionen",
+    difficulty: "Einfach",
+    rating: 4.6,
+    description: "Schneller, einfacher Kräuterjoghurt mit Knoblauch und Salatkräutern.- Perfekt als Dip zu Gemüse, Fleisch oder Kartoffeln.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "": [
+            "300 g griechischer Joghurt",
+            "1 große Knoblauchzehe",
+            "2 EL gefriergetrocknete Salatkräuter",
+            "1/2 TL Zitronenschale",
+            "Salz",
+            "Pfeffer"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        "Den Knoblauch schälen, durch eine Knoblauchpresse pressen, mit den restlichen Zutaten verrühren und gleich servieren oder am besten im Kühlschrank noch etwas ziehen lassen."
+    ]
+},
+
 
 ]
 module.exports = { RECIPES }; 

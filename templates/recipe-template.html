@@ -654,6 +654,7 @@ function renderPortionControl() {
 
 
 
+
 function scaleIngredient(ingredient) {
 
     if (!portionInfo.count || !currentPortions) {
@@ -676,15 +677,35 @@ function scaleIngredient(ingredient) {
     let remainder = match[6];
 
     const isEgg = /\b(?:Ei|Eier|Eigelb|Eiweiß)\b/i.test(remainder);
-    const isPiece = /\b(?:Stück|Stk\.?)\b/i.test(remainder);
+    const isPiece = /\b(?:Stück|Stk\.?|Zwiebel|Zwiebeln|Tomate|Tomaten)\b/i.test(remainder);
     const mainUnit = remainder.match(/^\s*(kg|g|ml|l|TL|EL)\b/i);
 
-    function formatNumber(value, whole = false) {
-        value = whole
-            ? Math.round(value)
-            : Math.round(value * 100) / 100;
+    function formatNumber(value, decimals = 0) {
+        value = Math.round(value * Math.pow(10, decimals)) /
+            Math.pow(10, decimals);
 
         return String(value).replace(".", ",");
+    }
+
+    function formatPiece(value) {
+        const rounded = Math.round(value * 4) / 4;
+
+        const fractions = {
+            0.25: "¼",
+            0.5: "½",
+            0.75: "¾"
+        };
+
+        const whole = Math.floor(rounded);
+        const fraction = Math.round((rounded - whole) * 100) / 100;
+
+        if (fractions[fraction]) {
+            return whole > 0
+                ? whole + " " + fractions[fraction]
+                : fractions[fraction];
+        }
+
+        return String(rounded);
     }
 
     function formatMainAmount(amount) {
@@ -696,25 +717,29 @@ function scaleIngredient(ingredient) {
             if (unit === "kg") {
                 value *= 1000;
                 remainder = remainder.replace(/^\s*kg\b/i, " g");
-                return formatNumber(value, true);
+                return formatNumber(value);
             }
 
             if (unit === "l") {
                 value *= 1000;
                 remainder = remainder.replace(/^\s*l\b/i, " ml");
-                return formatNumber(value, true);
+                return formatNumber(value);
             }
 
             if (unit === "g" || unit === "ml") {
-                return formatNumber(value, true);
+                return formatNumber(value);
             }
 
             if (unit === "tl" || unit === "el") {
-                return formatNumber(value);
+                return formatNumber(value, 2);
             }
         }
 
-        return formatNumber(value, isEgg || isPiece);
+        if (isEgg || isPiece) {
+            return formatPiece(value);
+        }
+
+        return formatNumber(value, 2);
     }
 
     const first = formatMainAmount(firstAmount);
@@ -723,13 +748,13 @@ function scaleIngredient(ingredient) {
         ? match[3] + formatMainAmount(secondAmount)
         : "";
 
-    // Gewichts- und Flüssigkeitsangaben in Klammern mitskalieren.
-    // Angaben mit "à" bleiben unverändert.
+    // Gewichts- und Flüssigkeitsangaben in Klammern skalieren.
+    // Angaben direkt nach "à" bleiben unverändert.
     remainder = remainder.replace(/\(([^)]*)\)/g, (bracket, content) => {
 
         const updated = content.replace(
-    /(?<!à\s)(\b(?:ca\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
-            (full, number, space, unit) => {
+            /(?<!à\s)(\b(?:ca\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
+            (full, prefix, number, space, unit) => {
 
                 let value = parseAmount(number) * factor;
                 let newUnit = unit;
@@ -742,7 +767,7 @@ function scaleIngredient(ingredient) {
                     newUnit = "ml";
                 }
 
-                return formatNumber(value, true) + space + newUnit;
+                return prefix + formatNumber(value) + space + newUnit;
             }
         );
 
@@ -751,6 +776,7 @@ function scaleIngredient(ingredient) {
 
     return match[1] + first + second + match[5] + remainder;
 }
+
 
 
 function scaleStepText(text) {

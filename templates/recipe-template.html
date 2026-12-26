@@ -652,73 +652,109 @@ function renderPortionControl() {
 }
 
 
+
 function scaleIngredient(ingredient) {
 
     if (!portionInfo.count || !currentPortions) {
-
         return ingredient;
-
     }
 
-    const factor =
-        currentPortions / portionInfo.count;
+    const factor = currentPortions / portionInfo.count;
 
     const match = String(ingredient).match(
         /^(\s*)(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)(?:\s*([–-])\s*(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+))?(\s+)(.*)$/
     );
 
     if (!match) {
-
         return ingredient;
-
     }
 
     const firstAmount = parseAmount(match[2]);
-
     const secondAmount = match[4]
         ? parseAmount(match[4])
         : null;
 
-    const remainder = match[6];
+    let remainder = match[6];
 
-    // Eier werden auf ganze Stück gerundet.
-    // 1,4 Eier = 1 Ei; 1,5 Eier = 2 Eier.
     const isEgg = /\b(?:Ei|Eier|Eigelb|Eiweiß)\b/i.test(remainder);
+    const isPiece = /\b(?:Stück|Stk\.?)\b/i.test(remainder);
 
-    function formatAmount(amount) {
-
-        let result = amount * factor;
-
-        if (isEgg) {
-
-            result = Math.round(result);
-
+    function formatNumber(value, roundWhole = false) {
+        if (roundWhole) {
+            value = Math.round(value);
         } else {
-
-            result = Math.round(result * 100) / 100;
-
+            value = Math.round(value * 100) / 100;
         }
 
-        return String(result).replace(".", ",");
-
+        return String(value).replace(".", ",");
     }
 
-    const first = formatAmount(firstAmount);
+    function formatMainAmount(amount) {
+        let value = amount * factor;
+
+        const unit = remainder.match(/^\s*(kg|l)\b/i);
+
+        if (unit) {
+            value *= 1000;
+            remainder = remainder.replace(
+                /^\s*(kg|l)\b/i,
+                unit[1].toLowerCase() === "kg" ? " g" : " ml"
+            );
+        }
+
+        return formatNumber(value, isEgg || isPiece);
+    }
+
+    const first = formatMainAmount(firstAmount);
 
     const second = secondAmount !== null
-        ? match[3] + formatAmount(secondAmount)
+        ? match[3] + formatMainAmount(secondAmount)
         : "";
 
-    return (
-        match[1] +
-        first +
-        second +
-        match[5] +
-        remainder
+    // Gewichtsangaben in Klammern mitskalieren.
+    // Feste Angaben wie "à 250 g" bleiben unverändert.
+    remainder = remainder.replace(
+        /(?<!à\s)(\b(?:ca\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
+        (full, prefix, number, space, unit) => {
+            let value = parseAmount(number) * factor;
+            let newUnit = unit;
+
+            if (unit.toLowerCase() === "kg") {
+                value *= 1000;
+                newUnit = "g";
+            } else if (unit.toLowerCase() === "l") {
+                value *= 1000;
+                newUnit = "ml";
+            }
+
+            return prefix + formatNumber(value) + space + newUnit;
+        }
     );
 
+    return match[1] + first + second + match[5] + remainder;
 }
 
+function scaleStepText(text) {
+
+    if (!portionInfo.count || !currentPortions) {
+        return text;
+    }
+
+    const factor = currentPortions / portionInfo.count;
+
+    return String(text).replace(
+        /\bin\s+(\d+)\s+(gleich\s+große\s+)?(Teile|Stücke|Portionen)\b/gi,
+        (match, number, equal, unit) => {
+
+            const newNumber = Math.max(
+                1,
+                Math.round(Number(number) * factor)
+            );
+
+            return `in ${newNumber} ${equal || ""}${unit}`;
+        }
+    );
+}
 
 function renderIngredientList(items) {
 
@@ -969,8 +1005,8 @@ if (recipe) {
         ? recipe.steps.map(step => ({
             "@type": "HowToStep",
             "text": typeof step === "string"
-                ? step
-                : step.text
+    ? scaleStepText(step)
+    : scaleStepText(step.text)
         }))
         : []
 

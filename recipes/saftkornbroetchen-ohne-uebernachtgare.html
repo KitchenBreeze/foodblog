@@ -10347,6 +10347,13 @@ const RECIPES = [
             "selbstgemachtes Weißbrot",
             "einfaches Weißbrot Rezept",
             "einfaches Brot backen",
+            "warburtons soft white farmhouse",
+            "warburtons soft white farmhouse copycat",
+            "englisches weißbrot rezeppt",
+            "warburtons soft white farmhouse rezept",
+            "warburtons soft white farmhouse recipe",
+            "bestes weißbrot rezept",
+            "weißbrot rezept",
             "Brot ohne Ei",
             "vegetarisches Brot",
             "Brot mit Trockenhefe"
@@ -10362,7 +10369,7 @@ const RECIPES = [
         "time": {
             "preparation": "45 min",
             "baking": "30 min",
-            "rising": "2 Std 30 min",
+            "rising": "2 Std",
             "cooling": "45 min",
             "total": "4 Std"
         },
@@ -10374,7 +10381,7 @@ const RECIPES = [
         "portions": "1 Brot",
         "difficulty": "Einfach",
         "rating": 4.6,
-        "description": "Weiches, fluffiges Weißbrot mit wattiger Konsistenz und weicher Krume.",
+        "description": "Unfassbar fluffiges, wattig-weiches, luftiges Brot mit weicher Kruste.-Ein klassisches, weiches Weißbrot wie aus dem englischen Supermarkt.",
         "ingredients": {
             "Tangzhong": [
                 "25 g Mehl <i>(Type 550)</i>",
@@ -10382,33 +10389,86 @@ const RECIPES = [
             ],
             "Teig": [
                 "475 g Mehl <i>(Type 550)</i>",
-                "15 g Magermilchpulver",
                 "9 g Salz",
                 "7 g Trockenhefe",
                 "10 g Zucker",
                 "30 g neutrales Öl",
-                "150 ml kalte Milch",
-                "130 ml kaltes Wasser"
+                "260 ml lauwarmes Wasser <i>(ca. 30 °C)</i>"
             ]
         },
         "steps": [
-            "Das Mehl für den Hauptteig mit der Milch und dem  Wasser kurz vermengen, bis die Flüssigkeit vollständig vom Mehl aufgenommen wurde. Abdecken und ca. 30 min ruhen lassen.",
-            "Währenddessen für den Tangzhong das Mehl mit der Milch in einem kleinen Topf vermengen und bei mittlerer Hitze unter Rühren zu einer Art dicken Pudding kochen. <b>(Am besten geht das ganze mit einem kleinen Schneebesen)</b> Vom Herd nehmen, möglichst flach auf einen flachen Teller geben und ohne Abdeckung ca. 10 min abkühlen lassen, bis die Masse ungefähr handwarm ist.",
-            "Nach der Ruhezeit die Hefe, den Zucker, das Milchpulver, das Salz und den abgekühlten Tangzhong zum Teig geben und alles mit dem Knethaken der Küchenmaschine ca. 1 min auf mittlerer Stufe kneten.",
-            "Den Teig ca. 1 min auf höchster Stufe und anschließend weitere 8 min auf mittlerer Stufe kneten, bis er glatt, elastisch und leicht klebrig ist.",
-            "Das Öl dazugeben, den Teig ca. 1 min auf höchster Stufe und danach weitere ca. 2-3 min auf mittlerer Stufe zu einem glatten, elastischen Teig kneten.",
-            "Den Teig in eine saubere Schüssel geben, mit einem feuchten Tuch abdecken und bei Raumtemperatur ca. 45–60 min gehen lassen, bis er sich fast verdoppelt hat.",
-            "In der Zwischenzeit eine hohe Kastenform für ein 750-g-Brot gut einfetten.",
-            "Den Teig auf einer leicht bemehlten Arbeitsfläche entgasen und in drei gleich große Stücke von jeweils ca. 305 g teilen. Die Teigstücke rundwirken.",
-            "Die Teigstücke auf ein leicht bemehltes Küchentuch legen, abdecken und 10 min ruhen lassen, damit sich das Gluten entspannt.",
-            "Jedes Teigstück auf einer leicht bemehlten Arbeitsfläche zu einem ca. 25 cm langen Oval ausrollen.",
-            "Das obere Drittel zur Mitte falten und das untere Drittel darüberlegen (Brief-Faltung). Anschließend das Teigstück um 90 Grad drehen.",
-            "Den Teig erneut leicht ausrollen und von oben nach unten sehr straff aufrollen. Dabei mit den Daumen Spannung aufbauen und die Naht gut verschließen.",
-            "Die drei Rollen mit der Naht nach unten und mit etwas Abstand nebeneinander in die gefettete Kastenform legen. Die Naht jedes Teigstücks sollte dabei jeweils in Richtung einer der beiden Seitenwände zeigen.",
-            "Die Teigstücke mit etwas Mehl bestäuben, die Form mit einem sauberen Tuch abdecken und den Teig an einem warmen Ort weitere ca. 60 min gehen lassen, bis er sich deutlich vergrößert hat und den Fingertest fast besteht. Bei leichtem Fingerdruck sollte die Delle kurz sichtbar bleiben und anschließend teilweise zurückfedern.",
-            "Ca. 15 min vor Ende der Gehzeit den Ofen auf 180 Grad Ober-/Unterhitze vorheizen.",
-            "Das Brot erneut mit etwas Mehl bestäuben und in den Ofen schieben. Etwas Wasser auf den Ofenboden schütten, um Dampf zu erzeugen, und die Ofentür sofort schließen. Das Brot im unteren Drittel des Ofens ca. 30 min backen, bis es bei leichtem Fingerdruck in der Mitte zurückfedert. Dabei nach ca. 10 min Backzeit die Ofentür kurz öffnen, um den Dampf entweichen zu lassen, und das Brot locker mit Alufolie abdecken.",
-            "Das Brot nach dem Backen aus der Form nehmen und ca. 15 min in ein sauberes Tuch wickeln. Anschließend aus dem Tuch nehmen, auf ein Kuchengitter legen und noch mind. 30 min abkühlen lassen."
+            {
+                "text": "Für den Tangzhong das Mehl mit der Milch in einem kleinen Topf vermengen und bei mittlerer Hitze unter Rühren zu einer Art dickem Pudding kochen. <b>(Am besten geht das Ganze mit einem kleinen Schneebesen.)</b> Vom Herd nehmen, möglichst dünn auf einem flachen Teller verstreichen und ohne Abdeckung ca. 10 Minuten abkühlen lassen, bis die Masse ungefähr handwarm ist."
+            },
+            {
+                "text": "Dann das Mehl mit der Hefe, dem Zucker und dem Salz in einer Schüssel vermengen, in der Mitte eine Mulde formen, Wasser und Tangzhong hineingeben und alles mit einem Löffel vermengen, bis sich alles einigermaßen verbunden hat."
+            },
+            {
+                "text": "Danach den Teig auf mittlerer Stufe ca. 5 min kneten, dann das Öl in den nächsten 5 min nach und nach dazugeben und anschließend den Teig auf mittlerer Stufe weitere ca. 10 min zu einem glatten, elastischen, leicht klebrigen Teig kneten."
+            },
+            {
+                "text": "Den Teig mit leicht geölten Händen und einer leicht geölten Teigkarte zu einer glatten Kugel formen <i>(nicht wundern, der Teig ist relativ klebrig)</i>, in eine gefettete Schüssel geben und ca. 60 min bei Raumtemperatur ruhen lassen, bis sich das Volumen fast verdoppelt hat.",
+                "images": [
+                    "images/soft-white-farmhouselaof-teig1.jpeg",
+                    "images/soft-white-farmhouselaof-teig2.jpeg"
+                ]
+            },
+            {
+                "text": "Nach der Ruhezeit den Teig auf einer leicht geölten Arbeitsfläche in 3 Teile <i>(à ca. 300 g)</i> teilen und jedes zu einer glatten Kugel formen <i>(Das geht am besten, wenn du das Teigstück mit den Handkanten in kreisenden Bewegungen zu einer Kugel schleifst.)</i>."
+            },
+            {
+                "text": "Die Kugeln auf einer gut gefetteten Stelle ca. 5 min abgedeckt entspannen lassen."
+            },
+            {
+                "text": "In der Zwischenzeit eine Kastenform <i>(ca. 28 cm)</i> leicht einfetten."
+            },
+            {
+                "text": "Dann jedes Teil mit einer gefetteten Teigrolle zu einem ca. 35 cm langen Oval ausrollen, die untere Hälfte zur Mitte klappen, die obere Hälfte darüberklappen und das Ende unter das Teigstück klappen.",
+                "images": [
+                    "images/soft-white-farmhouselaof-teig3.jpeg",
+                    "images/soft-white-farmhouselaof-teig4.jpeg",
+                    "images/soft-white-farmhouselaof-teig5.jpeg"
+                ]
+            },
+            {
+                "text": "Dann das Teigstück um 90 Grad drehen und erneut zu einem ca. 40 cm langen Rechteck ausrollen, eng aufrollen und die entstandene Naht gut mit den Fingerspitzen zudrücken.",
+                "images": [
+                    "images/soft-white-farmhouselaof-teig6.jpeg",
+                    "images/soft-white-farmhouselaof-teig7.jpeg",
+                    "images/soft-white-farmhouselaof-teig8.jpeg"
+                ]
+            },
+            {
+                "text": "Dann die drei Teigstücke mit der Naht nach unten und mit etwas Abstand in die Form geben. <i>(Nicht wundern, es ist relativ eng, die Teigstücke in die Form zu bekommen. Das soll so sein! Dafür einfach die Seiten etwas unter das Teigstück klappen.)</i>",
+                "images": [
+                    "images/soft-white-farmhouselaof-teig9.jpeg",
+                    "images/soft-white-farmhouselaof-teig10.jpeg"
+                ]
+            },
+            {
+                "text": "Dann mit etwas Mehl bestäuben und abgedeckt weitere 60 min bei Raumtemperatur ruhen lassen, bis sich das Volumen deutlich vergrößert hat.",
+                "images": [
+                    "images/soft-white-farmhouselaof-teig11.jpeg"
+                ]
+            },
+            {
+                "text": "Ca. 10 min vor Ende der Ruhezeit den Ofen auf 180 Grad Ober-/Unterhitze vorheizen."
+            },
+            {
+                "text": "Dann das aufgegangene Brot erneut mit etwas Mehl bestäuben, in den Ofen ins unterste Drittel schieben, den Ofen mit einer Sprühflasche kräftig beschwaden und das Brot 10 min backen.",
+                "images": [
+                    "images/soft-white-farmhouselaof-teig12.jpeg"
+                ]
+            },
+            {
+                "text": "Dann die Ofentür einmal öffnen, den Dampf entweichen lassen und das Brot weitere ca. 20 min fertig backen, bis es bei leichtem Fingerdruck auf eines der mittleren Teigstücke zurückfedert. <i>(Wenn du eine blasse Kruste möchtest, einfach nach 5–10 min Backzeit locker mit Alufolie abdecken.)</i>"
+            },
+            {
+                "text": "Das Brot aus dem Ofen nehmen, vorsichtig aus der Form lösen, in ein sauberes Geschirrtuch wickeln und für 20 min eingewickelt lassen."
+            },
+            {
+                "text": "Dann aus dem Tuch wickeln und auf einem Gitterrost vollständig auskühlen lassen."
+            }
         ]
     },
     {

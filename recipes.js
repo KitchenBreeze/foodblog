@@ -10242,6 +10242,13 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "selbstgemachtes Weißbrot",
         "einfaches Weißbrot Rezept",
         "einfaches Brot backen",
+        "warburtons soft white farmhouse",
+        "warburtons soft white farmhouse copycat",
+        "englisches weißbrot rezeppt",
+        "warburtons soft white farmhouse rezept",
+        "warburtons soft white farmhouse recipe",
+        "bestes weißbrot rezept",
+        "weißbrot rezept",
         "Brot ohne Ei",
         "vegetarisches Brot",
         "Brot mit Trockenhefe"
@@ -10309,7 +10316,7 @@ steps: [
         text: "In der Zwischenzeit eine Kastenform <i>(ca. 28 cm)</i> leicht einfetten."
     },
     {
-        text: "Dann jedes Teil zu einem ca. 35 cm langen Oval ausrollen, die untere Hälfte zur Mitte klappen, die obere Hälfte darüberklappen und das Ende unter das Teigstück klappen.",
+        text: "Dann jedes Teil mit einer gefetteten Teigrolle zu einem ca. 35 cm langen Oval ausrollen, die untere Hälfte zur Mitte klappen, die obere Hälfte darüberklappen und das Ende unter das Teigstück klappen.",
         images: [
             "images/soft-white-farmhouselaof-teig3.jpeg",
             "images/soft-white-farmhouselaof-teig4.jpeg",

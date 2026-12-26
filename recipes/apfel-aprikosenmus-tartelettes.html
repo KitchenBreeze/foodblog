@@ -18018,7 +18018,7 @@ function scaleIngredient(ingredient) {
     remainder = remainder.replace(/\(([^)]*)\)/g, (bracket, content) => {
 
         const updated = content.replace(
-            /(?<!à\s)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
+    /(?<!à\s)(\b(?:ca\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
             (full, number, space, unit) => {
 
                 let value = parseAmount(number) * factor;

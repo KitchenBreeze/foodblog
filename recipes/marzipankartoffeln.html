@@ -17595,7 +17595,7 @@ const RECIPES = [
             "183",
             "11"
         ],
-        "portions": "ca. 35 Stück",
+        "portions": "35 Stück",
         "difficulty": "Einfach",
         "rating": 4.6,
         "description": "Keine Eier zuhause und trotzdem Lust auf Plätzchen backen? - Dann ist diese einfache Plätzchenrezept perfekt für dich!",
@@ -17772,6 +17772,7 @@ function renderPortionControl() {
 
 
 
+
 function scaleIngredient(ingredient) {
 
     if (!portionInfo.count || !currentPortions) {
@@ -17784,9 +17785,7 @@ function scaleIngredient(ingredient) {
         /^(\s*)(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)(?:\s*([–-])\s*(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+))?(\s+)(.*)$/
     );
 
-    if (!match) {
-        return ingredient;
-    }
+    if (!match) return ingredient;
 
     const firstAmount = parseAmount(match[2]);
     const secondAmount = match[4]
@@ -17797,13 +17796,12 @@ function scaleIngredient(ingredient) {
 
     const isEgg = /\b(?:Ei|Eier|Eigelb|Eiweiß)\b/i.test(remainder);
     const isPiece = /\b(?:Stück|Stk\.?)\b/i.test(remainder);
+    const mainUnit = remainder.match(/^\s*(kg|g|ml|l|TL|EL)\b/i);
 
-    function formatNumber(value, roundWhole = false) {
-        if (roundWhole) {
-            value = Math.round(value);
-        } else {
-            value = Math.round(value * 100) / 100;
-        }
+    function formatNumber(value, whole = false) {
+        value = whole
+            ? Math.round(value)
+            : Math.round(value * 100) / 100;
 
         return String(value).replace(".", ",");
     }
@@ -17811,14 +17809,28 @@ function scaleIngredient(ingredient) {
     function formatMainAmount(amount) {
         let value = amount * factor;
 
-        const unit = remainder.match(/^\s*(kg|l)\b/i);
+        if (mainUnit) {
+            const unit = mainUnit[1].toLowerCase();
 
-        if (unit) {
-            value *= 1000;
-            remainder = remainder.replace(
-                /^\s*(kg|l)\b/i,
-                unit[1].toLowerCase() === "kg" ? " g" : " ml"
-            );
+            if (unit === "kg") {
+                value *= 1000;
+                remainder = remainder.replace(/^\s*kg\b/i, " g");
+                return formatNumber(value, true);
+            }
+
+            if (unit === "l") {
+                value *= 1000;
+                remainder = remainder.replace(/^\s*l\b/i, " ml");
+                return formatNumber(value, true);
+            }
+
+            if (unit === "g" || unit === "ml") {
+                return formatNumber(value, true);
+            }
+
+            if (unit === "tl" || unit === "el") {
+                return formatNumber(value);
+            }
         }
 
         return formatNumber(value, isEgg || isPiece);
@@ -17830,28 +17842,35 @@ function scaleIngredient(ingredient) {
         ? match[3] + formatMainAmount(secondAmount)
         : "";
 
-    // Gewichtsangaben in Klammern mitskalieren.
-    // Feste Angaben wie "à 250 g" bleiben unverändert.
-    remainder = remainder.replace(
-        /(?<!à\s)(\b(?:ca\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
-        (full, prefix, number, space, unit) => {
-            let value = parseAmount(number) * factor;
-            let newUnit = unit;
+    // Gewichts- und Flüssigkeitsangaben in Klammern mitskalieren.
+    // Angaben mit "à" bleiben unverändert.
+    remainder = remainder.replace(/\(([^)]*)\)/g, (bracket, content) => {
 
-            if (unit.toLowerCase() === "kg") {
-                value *= 1000;
-                newUnit = "g";
-            } else if (unit.toLowerCase() === "l") {
-                value *= 1000;
-                newUnit = "ml";
+        const updated = content.replace(
+            /(?<!à\s)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
+            (full, number, space, unit) => {
+
+                let value = parseAmount(number) * factor;
+                let newUnit = unit;
+
+                if (unit.toLowerCase() === "kg") {
+                    value *= 1000;
+                    newUnit = "g";
+                } else if (unit.toLowerCase() === "l") {
+                    value *= 1000;
+                    newUnit = "ml";
+                }
+
+                return formatNumber(value, true) + space + newUnit;
             }
+        );
 
-            return prefix + formatNumber(value) + space + newUnit;
-        }
-    );
+        return "(" + updated + ")";
+    });
 
     return match[1] + first + second + match[5] + remainder;
 }
+
 
 function scaleStepText(text) {
 
@@ -18550,12 +18569,32 @@ function updatePortions() {
 
     portionValue.textContent = currentPortions;
 
+    // Zutaten aktualisieren
     const ingredientContent =
         document.getElementById("ingredientContent");
 
-    if (!ingredientContent) return;
+    if (ingredientContent) {
+        ingredientContent.innerHTML = renderIngredients();
+    }
 
-    ingredientContent.innerHTML = renderIngredients();
+    // Zubereitung aktualisieren
+    const stepTexts = document.querySelectorAll(".step-text p");
+
+    if (Array.isArray(recipe.steps)) {
+
+        recipe.steps.forEach((step, index) => {
+
+            if (!stepTexts[index]) return;
+
+            const originalText =
+                typeof step === "string" ? step : step.text;
+
+            stepTexts[index].innerHTML =
+                scaleStepText(originalText);
+
+        });
+
+    }
 
 }
 

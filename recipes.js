@@ -17560,7 +17560,7 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         total: "2 Std"
     },
     related: ["31", "183", "11"],
-    portions: "ca. 35 Stück",
+    portions: "35 Stück",
     difficulty: "Einfach",
     rating: 4.6,
     description: "Keine Eier zuhause und trotzdem Lust auf Plätzchen backen? - Dann ist diese einfache Plätzchenrezept perfekt für dich!",

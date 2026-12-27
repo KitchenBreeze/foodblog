@@ -1498,7 +1498,7 @@ try {
 
 
 // Rezeptkarte ausgeben
-grid.innerHTML += `
+grid.insertAdjacentHTML("beforeend", `
 
     <div class="recipe-card">
 
@@ -1541,7 +1541,7 @@ grid.innerHTML += `
 
     </div>
 
-`;
+`);
 
     });
     /* =====================================

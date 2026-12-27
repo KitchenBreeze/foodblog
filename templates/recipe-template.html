@@ -708,39 +708,43 @@ function scaleIngredient(ingredient) {
         return String(rounded);
     }
 
-    function formatMainAmount(amount) {
-        let value = amount * factor;
+   function formatMainAmount(amount) {
+    let value = amount * factor;
 
-        if (mainUnit) {
-            const unit = mainUnit[1].toLowerCase();
+    if (
+        isEgg ||
+        isPiece ||
+        /\b(?:Pck\.?|Packung|Packungen)\b/i.test(remainder)
+    ) {
+        return formatPiece(value);
+    }
 
-            if (unit === "kg") {
-                value *= 1000;
-                remainder = remainder.replace(/^\s*kg\b/i, " g");
-                return formatNumber(value);
-            }
+    if (mainUnit) {
+        const unit = mainUnit[1].toLowerCase();
 
-            if (unit === "l") {
-                value *= 1000;
-                remainder = remainder.replace(/^\s*l\b/i, " ml");
-                return formatNumber(value);
-            }
-
-            if (unit === "g" || unit === "ml") {
-                return formatNumber(value);
-            }
-
-            if (unit === "tl" || unit === "el") {
-                return formatNumber(value, 2);
-            }
-        }
-
-        if (isEgg || isPiece) {
+        if (unit === "tl" || unit === "el") {
             return formatPiece(value);
         }
 
-        return formatNumber(value, 2);
+        if (unit === "kg") {
+            value *= 1000;
+            remainder = remainder.replace(/^\s*kg\b/i, " g");
+            return formatNumber(value);
+        }
+
+        if (unit === "l") {
+            value *= 1000;
+            remainder = remainder.replace(/^\s*l\b/i, " ml");
+            return formatNumber(value);
+        }
+
+        if (unit === "g" || unit === "ml") {
+            return formatNumber(value);
+        }
     }
+
+    return formatNumber(value, 2);
+}
 
     const first = formatMainAmount(firstAmount);
 

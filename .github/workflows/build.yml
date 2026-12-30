@@ -22,6 +22,9 @@ jobs:
 
       - name: Rezeptseiten generieren
         run: python generator/build-generator.py
+        
+      - name: Englische Rezeptseiten generieren
+        run: python generator/build-generator-en.py
 
       - name: Erzeugte Dateien speichern
         uses: stefanzweifel/git-auto-commit-action@v5

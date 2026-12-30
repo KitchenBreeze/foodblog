@@ -685,7 +685,7 @@ const RECIPES = [
         "Leckere Rezepte"
     ],
     tips:[
-        "Für eine extra schnelle Variante kannst du die Brote auch im Ofen bei höchster Grillstufe im obersten Drittel ca. 5min backen. <i>(Achtung es verbrennt schnell)</i>"
+        "Für eine extra schnelle Variante kannst du die Brote auch im Ofen bei höchster Grillstufe im obersten Drittel ca. 2-5min backen. <i>(Achtung es verbrennt schnell)</i>"
     ],
     category: ["Ofengerichte", "Hauptgerichte", "Kochen", "Backen", "Belegte Backwaren"],
     image: "images/Karlsbader-Schnitte.jpeg",
@@ -4819,6 +4819,10 @@ steps: [
         "Kartoffelsalat ohne Mayo",
         "Kartoffelsalat ohne Mayonnaise",
         "Kartoffelsalat Rezept",
+        "bester kartoffelsalat ohne mayo",
+        "kartoffelsalat ohne mayo rezept",
+        "kartoffelsalat mit würstchen ideen",
+        "kartoffelsalat weihnachten rezept",
         "veganer Kartoffelsalat",
         "veganer Kartoffelsalat ohne Mayo",
         "vegetarischer Kartoffelsalat",
@@ -4881,18 +4885,19 @@ steps: [
     /* 👨‍🍳 ZUBEREITUNG */
     steps: [
 
-        "Die Kartoffeln gründlich waschen, in einen Topf geben, mit kaltem Wasser bedecken und aufkochen. Sobald das Wasser kocht, salzen und die Kartoffeln ca. 20 min bei mittlerer Hitze leise köcheln lassen, bis sie gar sind.",
+       [
+    "Die Kartoffeln gründlich waschen, in einen Topf geben, mit Wasser bedecken, gut salzen, aufkochen und ca. 15 min sanft köcheln lassen, bis die Kartoffeln beim Einstechen mit einer Gabel gar sind.",
 
-        "Sobald die Kartoffeln gar sind, abgießen und ca. 5 min abkühlen lassen, sodass man sie gerade noch anfassen kann.",
+    "Sobald die Kartoffeln gar sind, abgießen und so kurz wie nötig abkühlen lassen <i>(ca. 3–4 min)</i>, bis man sie gerade so anfassen kann, ohne sich die Pfoten komplett zu verbrennen :).",
 
-        "Die Kartoffeln in mundgerechte Stücke schneiden und in eine große Schüssel mit Deckel oder einen Topf geben. Mit dem Weißweinessig vermischen und bei geöffnetem Deckel ca. 10 min weiter abkühlen lassen.",
+    "Die Kartoffeln in mundgerechte Stücke schneiden und in eine große Schüssel mit Deckel oder einen Topf geben. Mit dem Weißweinessig vermischen und bei geschlossenem Deckel ca. 10 min ziehen lassen.",
 
-        "In der Zwischenzeit die Zwiebel schälen und fein hacken und mit den italienischen Kräutern vermengen.",
+    "In der Zwischenzeit die Zwiebel schälen, fein hacken und mit den italienischen Kräutern vermengen.",
 
-        "Für das Dressing das Olivenöl, den Senf, den Balsamicoessig, das Salz und den Pfeffer mit einem Schneebesen verrühren, bis sich alles gleichmäßig verbunden hat.",
+    "Für das Dressing das Olivenöl, den Senf, den Balsamicoessig, das Salz und den Pfeffer mit einem Schneebesen <i>(oder einem Hand-Milchaufschäumer)</i> verrühren, bis sich alles gleichmäßig verbunden hat.",
 
-        "Die Zwiebeln und das Dressing zu den Kartoffeln geben und alles vorsichtig miteinander vermengen. Nach Belieben noch einmal mit Salz und Pfeffer abschmecken und mindestens 2 Std, besser über Nacht, an einem kühlen Ort ziehen lassen."
-    ]
+    "Die Zwiebeln und das Dressing zu den Kartoffeln geben und alles vorsichtig miteinander vermengen. Nach Belieben noch einmal mit Salz und Pfeffer abschmecken und mindestens 2 Std., besser über Nacht, an einem kühlen Ort ziehen lassen."
+]  ]
 },
 
 {

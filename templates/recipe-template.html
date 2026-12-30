@@ -57,7 +57,40 @@ body {
     text-decoration: none;
     font-size: 14px;
 }
+/* SPRACHSCHALTER */
 
+.language-switch {
+    position: fixed;
+    top: 20px;
+    right: 75px;
+    z-index: 1001;
+    color: #d4af37;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 9px 5px;
+    white-space: nowrap;
+}
+
+.language-switch a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+.language-switch a.active {
+    color: #ffffff;
+}
+
+.language-switch a:hover {
+    color: #ffffff;
+}
+
+@media print {
+    .language-switch {
+        display: none !important;
+    }
+}
 /* HERO */
 
 .hero-img {
@@ -469,7 +502,11 @@ button:hover {
 <!-- =========================================
      MENÜ
 ========================================= -->
-
+<div class="language-switch" id="languageSwitch">
+    <a href="#" id="languageDE">DE</a>
+    |
+    <a href="#" id="languageEN">EN</a>
+</div>
 <button
     class="home-menu-button right-menu-button"
     id="menuBtn"

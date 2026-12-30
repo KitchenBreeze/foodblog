@@ -154,7 +154,7 @@ const RECIPES_EN = [
         "chocolate cake with chocolate sprinkles",
         "easy egg-free cake"
     ],
-    category: ["Baking", "Cakes & Desserts", "Vegetarian", "Egg-Free"],
+    category: ["Baking", "Cakes", "Vegetarian", "Egg-Free"],
     image: "images/ameisenkuchen-mit-kirschen.jpeg",
     time: {
         preparation: "10 min",
@@ -418,7 +418,7 @@ const RECIPES_EN = [
         "how to make muffins without eggs",
         "easy banana muffins"
     ],
-    category: ["Sweet Bakes", "Muffins", "Baking", "Egg-Free"],
+    category: ["Mini Cakes", "Muffins", "Baking", "Egg-Free"],
     image: "images/bananenmuffin.jpg",
     time: {
         preparation: "5 min",
@@ -678,7 +678,7 @@ const RECIPES_EN = [
     tips: [
         "For an extra quick version, you can also bake the toasts in the oven on the highest grill setting, on the top rack, for about 2–5 minutes. <i>(Keep an eye on them – they can burn quickly!)</i>"
     ],
-    category: ["Oven Dishes", "Main Dishes", "Cooking", "Baking", "Open-Faced Sandwiches"],
+    category: ["Oven Dishes", "Main Dishes", "Cooking", "Baking", "Baked goods with toppings"],
     image: "images/Karlsbader-Schnitte.jpeg",
     time: {
         preparation: "5 min",
@@ -755,7 +755,7 @@ const RECIPES_EN = [
         "quick oven snacks",
         "pretzel topping ideas"
     ],
-    category: ["Snacks", "Baking", "Sweet & Savory Bakes", "Egg-Free", "Open-Faced Sandwiches"],
+    category: ["Snacks", "Baking", "Sweet & Savory Bakes", "Egg-Free", "Baked goods with toppings"],
     image: "images/brezel-hawaii.jpeg",
     time: {
         preparation: "15 min",
@@ -951,7 +951,7 @@ const RECIPES_EN = [
         "The longer the topping sits, the more the flavors develop.",
         "For extra crispy slices of bread, brush them with a little olive oil and toast briefly in a frying pan without adding any extra oil."
     ],
-    category: ["Bread", "Vegetarian", "Starters", "Cooking"],
+    category: ["Bread & Rolls", "Vegetarian", "Cooking"],
     image: "images/bruschetta.jpg",
     time: {
         preparation: "10 min",
@@ -1497,7 +1497,7 @@ const RECIPES_EN = [
     tips: [
         "You can keep the finished sandwiches warm in an oven preheated to 50 °C until they're all ready."
     ],
-    category: ["Bread", "Pan-Fried Dishes", "Main Courses", "Cooking"],
+    category: ["Bread & Rolls", "Pan-Fried Dishes", "Main Courses", "Cooking"],
     image: "images/Eifreies-Frenchtoast.jpeg",
     time: {
         preparation: "12 min",
@@ -1923,7 +1923,7 @@ const RECIPES_EN = [
         "You can also make this cake with frozen bananas. Just take them out of the freezer the evening before and let them thaw in the fridge overnight.",
         "When using fresh bananas, remember: the browner the banana, the sweeter and more flavorful it is."
     ],
-    category: ["Baking", "Cakes & Tarts"],
+    category: ["Baking", "Cakes"],
     image: "images/Erdnuss-Bananen-Kuchen.jpeg",
     time:{
         preparation:"15 min",
@@ -6175,7 +6175,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "tarte flambée alternative",
         "savoury baking recipes"
     ],
-    category: ["Oven dishes", "Cooking", "Savoury baked goods with toppings", "Baking", "Main courses", "Gluten-free"],
+    category: ["Oven dishes", "Cooking", "Baked goods with toppings", "Baking", "Main courses", "Gluten-free"],
     image: "images/lowcarb-flammkuchen.jpeg",
     time: {
         preparation: "10 min",
@@ -6258,7 +6258,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "summer cake with mirabelle plums",
         "mirabelle plum cake with coffee"
     ],
-    category: ["Cakes & Tarts", "Baking", "Egg-free", "Vegetarian"],
+    category: ["Cakes", "Baking", "Egg-free", "Vegetarian"],
     image: "images/vanille-mirabellen-kuchen.jpeg",
     time: {
         preparation: "10 min",
@@ -6422,7 +6422,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "You can make delicious [[cracker|crackers]] with any leftover pastry.",
         "You can also prepare the pastry the day before or even 2 days in advance and store it in the fridge, wrapped in cling film."
     ],
-    category: ["Baking", "Savoury baked goods with toppings", "Oven dishes", "Cooking", "Main courses"],
+    category: ["Baking", "Baked goods with toppings", "Oven dishes", "Cooking", "Main courses"],
     image: "images/quiche-lorraine.jpeg",
     time: {
         preparation: "20 min",
@@ -6609,7 +6609,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "baking cake without eggs",
         "sweet and tangy cake"
     ],
-    category: ["Cakes & Tarts", "Baking", "Egg-free", "Vegetarian"],
+    category: ["Cakes", "Baking", "Egg-free", "Vegetarian"],
     image: "images/orangen-maracuja-kuchen.jpeg",
     time: {
         preparation: "10 min",
@@ -6696,7 +6696,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "easy pizza recipes",
         "vegetarian pizza without eggs"
     ],
-    category: ["Savoury baked goods with toppings", "Baking", "Egg-free", "Cooking", "Yeast", "Oven dishes", "Main courses", "Celebrations", "Halloween"],
+    category: ["Baked goods with toppings", "Baking", "Egg-free", "Cooking", "Yeast", "Oven dishes", "Main courses", "Celebrations", "Halloween"],
     image: "images/wednesdaypizza.jpeg",
     time: {
         preparation: "34 min",
@@ -8293,7 +8293,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "cake for chocolate lovers",
         "chocolate cake for children"
     ],
-    category: ["Vegetarian", "Baking", "Egg-Free", "Cakes & Tarts"],
+    category: ["Vegetarian", "Baking", "Egg-Free", "Cakes"],
     image: "images/saftiger-schokokuchen.jpeg",
     time: {
         preparation: "10 min",
@@ -10709,7 +10709,7 @@ steps: [
     tips: [
         "I had 70 g of cookie dough left over. You can easily use it to bake cookies."
     ],
-    category: ["Baking", "Egg-Free", "Vegetarian", "Cakes & Tarts"],
+    category: ["Baking", "Egg-Free", "Vegetarian", "Cakes"],
     image: "images/brookies-ohne-ei.jpeg",
     time: {
         preparation: "25 min",
@@ -11239,7 +11239,7 @@ steps: [
         "pound cake with nougat"
     ],
 
-    category: ["Baking", "Cakes & Tarts", "Vegetarian"],
+    category: ["Baking", "Cakes", "Vegetarian"],
     image: "images/nougatkuchen.jpeg",
     time: {
         preparation: "15 min",
@@ -12348,7 +12348,7 @@ steps: [
     tips: [
         "If you leave the cake to cool overnight, you can loosely cover it with aluminium foil after 1–2 hours for the remainder of the cooling time."
     ],
-    category: ["Baking", "Egg-Free", "Vegetarian", "Cakes & Tarts"],
+    category: ["Baking", "Egg-Free", "Vegetarian", "Cakes"],
     image: "images/gedeckter-apfelkuchen.jpeg",
     time: {
         preparation: "55 min",
@@ -13726,7 +13726,7 @@ tips:[
         "cake with hazelnuts and almonds",
         "carrot cake in a springform pan"
     ],
-    category: ["Baking", "Vegetarian", "Cakes & Tarts"],
+    category: ["Baking", "Vegetarian", "Cakes"],
     image: "images/saftig-aromatischer-karottenkuchen.jpeg",
     time: {
         preparation: "15 min",
@@ -14587,7 +14587,7 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         "vegan parrot cake",
         "vegan Christmas cake"
     ],
-    category: ["Baking", "Cakes & Tarts", "Celebrations", "Vegetarian", "Egg-Free", "Christmas", "Vegan"],
+    category: ["Baking", "Cakes", "Celebrations", "Vegetarian", "Egg-Free", "Christmas", "Vegan"],
     image: "images/weihnachtlicher-papageienkuchen.jpeg",
     time: {
         preparation: "15 min",

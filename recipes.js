@@ -964,7 +964,7 @@ const RECIPES = [
         "Je länger das Topping durchzieht, desto intensiver entfalten sich die Aromen.",
         "Für besonders knusprige Brotscheiben kannst du sie mit etwas Olivenöl bestreichen und in einer Pfanne ohne zusätzliches Öl kurz anrösten."
     ],
-    category: ["Brot", "Vegetarisch", "Vorspeisen", "Kochen"],
+    category: ["Brot & Brötchen", "Vegetarisch",  "Kochen"],
     image: "images/bruschetta.jpg",
     time: {
         preparation: "10 min",
@@ -1522,7 +1522,7 @@ const RECIPES = [
     tips: [
         "Die fertigen Brote kannst du im auf 50 °C vorgeheizten Backofen warm halten, bis alle fertig sind."
     ],
-    category: ["Brot", "Pfannengerichte", "Hauptgerichte", "Kochen"],
+    category: ["Brot & Brötchen", "Pfannengerichte", "Hauptgerichte", "Kochen"],
     image: "images/Eifreies-Frenchtoast.jpeg",
     time: {
         preparation: "12 min",
@@ -16515,6 +16515,15 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
 
     related: ["133", "27", "38"],
     portions: "12 Scheiben",
+portionScaling: {
+    type: "stacked",
+    piecesPerStack: 4,
+    stacksPerPan: 3,
+    baseWidthCm: 33,
+    baseLengthCm: 36,
+    scaleDimension: "length",
+    cutSpacingCm: 9
+},
     difficulty: "Einfach",
     rating: 4.6,
 

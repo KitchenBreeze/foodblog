@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+    KitchenBreeze Ingredient Finder
+</title>
+
+<link
+    rel="icon"
+    type="image/png"
+    href="../images/logo1.png"
+>
+
+
+<style>
+
+/* =========================================
+   GRUNDLAYOUT
+========================================= */
+
+body {
+
+    margin: 0;
+
+    font-family: Georgia, serif;
+
+    background: #0f0f10;
+
+    color: #f2eee9;
+
+}
+
+
+.container {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 30px;
+
+}
+
+
+h1 {
+
+    text-align: center;
+
+    font-weight: 300;
+
+    font-size: 40px;
+
+}
+
+
+.back {
+
+    color: #b8b2aa;
+
+    text-decoration: none;
+
+}
+
+
+/* =========================================
+   EINFÜHRUNG
+========================================= */
+
+.intro {
+
+    text-align: center;
+
+    color: #ddd;
+
+    margin-bottom: 35px;
+
+}
+
+
+.finder-steps {
+
+    max-width: 700px;
+
+    margin: 0 auto 40px;
+
+    color: #b8b2aa;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   SUCHBEREICH
+========================================= */
+
+.search-box {
+
+    margin-top: 40px;
+
+    text-align: center;
+
+}
+
+
+#ingredientInput {
+
+    width: 80%;
+
+    max-width: 500px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #333;
+
+    background: #171718;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-family: Georgia, serif;
+
+    box-sizing: border-box;
+
+}
+
+
+#ingredientInput:focus {
+
+    outline: none;
+
+    border-color: #777;
+
+}
+
+
+/* =========================================
+   AUSWAHL
+========================================= */
+
+.options {
+
+    margin: 25px auto;
+
+    text-align: center;
+
+}
+
+
+.mode-option {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    color: #ddd;
+
+    cursor: pointer;
+
+    margin: 12px 0;
+
+}
+
+
+.mode-option input {
+
+    display: none;
+
+}
+
+
+.mode-option span {
+
+    width: 18px;
+
+    height: 18px;
+
+    border: 2px solid #777;
+
+    border-radius: 4px;
+
+    display: inline-block;
+
+    position: relative;
+
+}
+
+
+.mode-option input:checked + span {
+
+    background: white;
+
+    border-color: white;
+
+}
+
+
+.mode-option input:checked + span::after {
+
+    content: "✓";
+
+    color: #111;
+
+    position: absolute;
+
+    font-size: 14px;
+
+    left: 2px;
+
+    top: -2px;
+
+}
+
+
+/* =========================================
+   UNSICHTBARER SUCHBUTTON
+========================================= */
+
+.search-button {
+
+    display: none;
+
+}
+
+
+/* =========================================
+   REZEPTE
+========================================= */
+
+#results {
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+}
+
+
+.recipe-card {
+
+    display: flex;
+
+    gap: 20px;
+
+    background: #171718;
+
+    padding: 15px;
+
+    border-radius: 16px;
+
+    margin-top: 20px;
+
+}
+
+
+.recipe-card img {
+
+    width: 120px;
+
+    height: 120px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+}
+
+
+.recipe-card h2 {
+
+    margin: 0;
+
+    font-weight: 300;
+
+}
+
+
+.recipe-card p {
+
+    color: #b8b2aa;
+
+    line-height: 1.5;
+
+}
+
+
+a {
+
+    color: white;
+
+    text-decoration: none;
+
+}
+
+
+/* =========================================
+   HANDY
+========================================= */
+
+@media (max-width: 800px) {
+
+    .container {
+
+        padding: 20px;
+
+    }
+
+
+    h1 {
+
+        font-size: 34px;
+
+    }
+
+
+    #ingredientInput {
+
+        width: 100%;
+
+        max-width: none;
+
+    }
+
+
+    .finder-steps {
+
+        font-size: 15px;
+
+    }
+
+
+    .recipe-card {
+
+        gap: 14px;
+
+        padding: 12px;
+
+    }
+
+
+    .recipe-card img {
+
+        width: 95px;
+
+        height: 95px;
+
+        flex-shrink: 0;
+
+    }
+
+
+    .recipe-card h2 {
+
+        font-size: 20px;
+
+    }
+
+
+    .recipe-card p {
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+/* =========================================
+   KLEINE HANDYS
+========================================= */
+
+@media (max-width: 500px) {
+
+    .container {
+
+        padding: 16px;
+
+    }
+
+
+    h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .recipe-card img {
+
+        width: 85px;
+
+        height: 85px;
+
+    }
+
+}
+
+/* =========================================
+   ZUTATEN-SUCHE
+========================================= */
+
+.ingredient-search {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.ingredient-search #ingredientInput {
+    flex: 1;
+    margin: 0;
+    border-radius: 12px 0 0 12px;
+}
+
+.ingredient-search #searchButton {
+    width: 52px;
+    min-width: 52px;
+    border: none;
+    border-radius: 0 12px 12px 0;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+#searchButton {
+    background: #171718;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 0 16px;
+    margin-left: 6px;
+}
+
+#searchButton:hover {
+    background: #171718;
+    border-color: #777;
+}
+
+
+/* =========================================
+   KITCHENBREEZE – PREMIUM ZUTATENFINDER
+========================================= */
+
+body {
+    background:
+        radial-gradient(ellipse at top, #25211d 0%, #0f0f10 65%);
+    color: #f2eee9;
+}
+
+.container {
+    max-width: 1000px;
+    padding: 35px 25px 60px;
+}
+
+.back {
+    color: #c0a078;
+    transition: color 0.2s ease;
+}
+
+.back:hover {
+    color: #e2c69e;
+}
+
+h1 {
+    color: #d4b68b;
+    font-size: clamp(32px, 5vw, 46px);
+    margin: 35px 0 15px;
+    letter-spacing: 0.5px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #c9c0b5;
+    line-height: 1.8;
+}
+
+.finder-steps {
+    max-width: 700px;
+    padding: 22px 28px;
+    border: 1px solid rgba(192, 160, 120, 0.25);
+    border-radius: 20px;
+    background: rgba(255,255,255,0.025);
+    color: #c9c0b5;
+}
+
+.finder-steps p {
+    margin: 8px 0;
+    line-height: 1.7;
+}
+
+.search-box {
+    max-width: 760px;
+    margin: 35px auto 45px;
+    padding: 28px;
+    border: 1px solid rgba(192, 160, 120, 0.3);
+    border-radius: 24px;
+    background: linear-gradient(145deg, #201e1c, #171718);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.ingredient-search {
+    max-width: 100%;
+}
+
+.ingredient-search #ingredientInput {
+    min-height: 58px;
+    padding: 16px 20px;
+    border: 1px solid #554638;
+    border-right: none;
+    border-radius: 15px 0 0 15px;
+    background: #111112;
+    color: #fff;
+    font-size: 16px;
+}
+
+#ingredientInput:focus {
+    border-color: #c0a078;
+    box-shadow: 0 0 0 3px rgba(192,160,120,0.12);
+}
+
+#ingredientInput::placeholder {
+    color: #898078;
+}
+
+.ingredient-search #searchButton {
+    min-width: 60px;
+    border: 1px solid #c0a078;
+    border-radius: 0 15px 15px 0;
+    background: linear-gradient(135deg, #c0a078, #98774f);
+    color: #171412;
+    font-size: 24px;
+    transition: 0.2s ease;
+}
+
+.ingredient-search #searchButton:hover {
+    background: #dfc39c;
+}
+
+.options {
+    margin: 25px 0 5px;
+}
+
+.mode-option {
+    justify-content: flex-start;
+    width: fit-content;
+    margin: 14px auto;
+    color: #ded5ca;
+}
+
+.mode-option span {
+    border-color: #a88a67;
+    border-radius: 6px;
+}
+
+.mode-option input:checked + span {
+    background: #c0a078;
+    border-color: #c0a078;
+}
+
+.mode-option input:checked + span::after {
+    color: #171412;
+}
+
+#results {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.recipe-card {
+    align-items: center;
+    padding: 18px;
+    border: 1px solid rgba(192,160,120,0.2);
+    border-radius: 20px;
+    background: linear-gradient(145deg, #211f1d, #171718);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-3px);
+    border-color: #a88a67;
+}
+
+.recipe-card img {
+    width: 145px;
+    height: 125px;
+    border-radius: 14px;
+}
+
+.recipe-card h2 {
+    color: #d4b68b;
+    font-size: 23px;
+}
+
+.recipe-card p {
+    color: #c0b8ae;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 16px 40px;
+    }
+
+    .search-box {
+        padding: 20px 15px;
+        border-radius: 19px;
+    }
+
+    .finder-steps {
+        padding: 17px;
+    }
+
+    .recipe-card {
+        align-items: flex-start;
+        gap: 13px;
+        padding: 12px;
+    }
+
+    .recipe-card img {
+        width: 100px;
+        height: 105px;
+    }
+
+    .recipe-card h2 {
+        font-size: 18px;
+    }
+}
+
+/* Zutatenfinder: schlicht und mittig */
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Anleitung ausblenden */
+.finder-steps {
+    display: none !important;
+}
+
+/* Keine zusätzlichen Kästen */
+.search-box,
+.options {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* Suche mittig */
+.ingredient-search {
+    margin: 30px auto;
+    justify-content: center;
+}
+
+/* Auswahl mittig */
+.options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Ergebnisse mittig */
+#results {
+    max-width: 850px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+.back {
+    display: block;
+    width: fit-content;
+    text-align: left;
+    margin: 0 0 25px 0;
+}
+
+
+/* Burgermenü – Position und Darstellung */
+.home-menu-button {
+    position: fixed;
+    top: 24px;
+    left: 24px;
+    z-index: 1002;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(192, 160, 120, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.home-menu-button span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #d4b58a;
+}
+
+.home-side-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1001;
+    width: 280px;
+    max-width: 85vw;
+    height: 100vh;
+    padding: 90px 25px 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.home-side-menu.open {
+    transform: translateX(0);
+}
+
+.home-side-menu a {
+    display: block;
+    padding: 14px 16px;
+    color: #f2eee9;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.home-menu-logo img {
+    display: block;
+    max-width: 150px;
+    height: auto;
+    margin: 0 auto 25px;
+}
+
+.home-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.65);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.home-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+html {
+    min-height: 100%;
+    background: #0f0f10;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(192, 160, 120, 0.16),
+            transparent 55%
+        ),
+        linear-gradient(
+            180deg,
+            #171514 0%,
+            #111112 45%,
+            #0f0f10 100%
+        ) !important;
+    background-attachment: fixed !important;
+    color: #f2eee9;
+}
+.home-menu-button {
+    left: auto !important;
+    right: 24px !important;
+    background: #171615 !important;
+    border: 1px solid rgba(192, 160, 120, 0.5) !important;
+}
+
+.home-menu-button span {
+    background: #d4b58a !important;
+}
+
+.home-side-menu {
+    background: #171615 !important;
+    color: #f2eee9 !important;
+}
+
+.home-side-menu a {
+    color: #f2eee9 !important;
+}
+
+.home-side-menu a.active,
+.home-side-menu a:hover {
+    background: rgba(192, 160, 120, 0.12) !important;
+    color: #d7b78d !important;
+}
+</style>
+
+</head>
+
+
+<body>
+
+<!-- MENÜ -->
+<button
+    class="home-menu-button"
+    id="menuBtn"
+    aria-label="Open menu"
+    aria-controls="sideMenu"
+    aria-expanded="false"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<nav
+    class="home-side-menu"
+    id="sideMenu"
+    aria-label="Main navigation"
+>
+    <div class="home-menu-logo">
+        <img src="../images/logo1.png" alt="KitchenBreeze">
+    </div>
+
+    <a href="index.html">Home</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="ingredient-finder.html" class="active">Ingredient Finder</a>
+    <a href="favorites.html">Favorites</a>
+    <a href="weekly-planner.html">Weekly Planner</a>
+</nav>
+
+<div class="home-overlay" id="overlay"></div>
+
+
+<div class="container">
+
+
+    <!-- =====================================
+         ZURÜCK
+    ====================================== -->
+
+   <a
+    class="back"
+    href="index.html"
+>
+    ← Back
+</a>
+
+
+    <!-- =====================================
+         TITEL
+    ====================================== -->
+
+    <h1>
+    Ingredient Finder
+</h1>
+
+
+<!-- =====================================
+     EINLEITUNG
+====================================== -->
+
+<div class="intro">
+
+    <p>
+        Do you have ingredients at home but don't know
+        what to cook with them?
+        The KitchenBreeze Ingredient Finder helps you
+        discover recipes that match your ingredients.
+    </p>
+
+</div>
+
+
+
+<!-- =====================================
+     STEPS
+====================================== -->
+
+<div class="finder-steps">
+
+    <p>
+        1. Enter the ingredients you have at home
+        in the search field.
+    </p>
+
+    <p>
+        2. Choose whether all ingredients or just
+        one of them should be included.
+    </p>
+
+    <p>
+        3. Choose a matching recipe and
+        let's get cooking!
+    </p>
+
+</div>
+
+</div>
+
+<!-- =========================================
+     SUCHBEREICH
+========================================= -->
+
+<form
+    class="search-box"
+    id="ingredientSearchForm"
+>
+
+    <!-- =====================================
+     SUCHFELD
+====================================== -->
+
+<div class="ingredient-search home-search">
+
+    <input
+        id="ingredientInput"
+        type="search"
+        enterkeyhint="search"
+        inputmode="text"
+        placeholder="e.g. potatoes cheese tomatoes"
+        autocomplete="off"
+        aria-label="Enter ingredients"
+    >
+
+    <button
+        id="searchButton"
+        type="button"
+        class="search-icon"
+        aria-label="Search ingredients"
+title="Search"
+    >
+        ⌕
+    </button>
+
+</div>
+
+    <!-- =====================================
+         AUSWAHL
+    ====================================== -->
+
+    <div class="options">
+
+        <label class="mode-option">
+
+            <input
+                type="radio"
+                name="mode"
+                value="all"
+                checked
+            >
+
+            <span></span>
+
+            All ingredients must be included
+
+        </label>
+
+
+
+        <label class="mode-option">
+
+            <input
+                type="radio"
+                name="mode"
+                value="one"
+            >
+
+            <span></span>
+
+            At least one ingredient is enough
+
+        </label>
+
+    </div>
+
+
+
+    <!-- =====================================
+         UNSICHTBARER SUBMIT-BUTTON
+    ====================================== -->
+
+    <button
+    type="submit"
+    class="search-button"
+    aria-hidden="true"
+    tabindex="-1"
+>
+    Search
+</button>
+
+</form>
+
+
+
+<!-- =========================================
+     ERGEBNISSE
+========================================= -->
+
+<div id="results"></div>
+
+
+
+<!-- =========================================
+     REZEPTE
+========================================= -->
+
+<script src="../recipes-en.js"></script>
+<script>
+const RECIPES = RECIPES_EN;
+</script>
+
+
+<script>
+
+/* =========================================
+   ZUTATEN AUS REZEPT AUSLESEN
+========================================= */
+
+function getAllIngredients(recipe) {
+
+    if (!recipe.ingredients) {
+        return [];
+    }
+
+    if (Array.isArray(recipe.ingredients)) {
+        return recipe.ingredients;
+    }
+
+    let all = [];
+
+    Object.values(recipe.ingredients).forEach(group => {
+
+        if (Array.isArray(group)) {
+            all.push(...group);
+        }
+
+    });
+
+    return all;
+}
+
+
+
+/* =========================================
+   REZEPT-DATEI ERMITTELN
+========================================= */
+
+function getRecipeUrl(recipe) {
+
+    if (recipe.slug) {
+        return `recipes/${recipe.slug}.html`;
+    }
+
+    if (recipe.filename) {
+        return `recipes/${recipe.filename}`;
+    }
+
+    if (recipe.file) {
+        return `recipes/${recipe.file}`;
+    }
+
+    if (recipe.url) {
+        return recipe.url;
+    }
+
+    if (recipe.title) {
+
+        const slug = String(recipe.title || "")
+            .toLowerCase()
+            .replaceAll("ä", "ae")
+            .replaceAll("ö", "oe")
+            .replaceAll("ü", "ue")
+            .replaceAll("ß", "ss")
+            .replace(/[^a-z0-9\s-]/g, "")
+            .replace(/\s+/g, "-")
+            .replace(/-+/g, "-")
+            .replace(/^-|-$/g, "");
+
+        return `recipes/${slug}.html`;
+    }
+
+    return "#";
+}
+
+
+
+/* =========================================
+   SUCHZUSTAND SPEICHERN
+========================================= */
+
+function saveFinderState() {
+
+    const inputElement =
+        document.getElementById("ingredientInput");
+
+    const selectedMode =
+        document.querySelector(
+            'input[name="mode"]:checked'
+        );
+
+    if (!inputElement) {
+        return;
+    }
+
+    const input =
+        inputElement.value;
+
+    const mode =
+        selectedMode
+            ? selectedMode.value
+            : "all";
+
+    sessionStorage.setItem(
+        "zutatenfinderInput",
+        input
+    );
+
+    sessionStorage.setItem(
+        "zutatenfinderMode",
+        mode
+    );
+}
+
+
+
+/* =========================================
+   SUCHZUSTAND LADEN
+========================================= */
+
+function loadFinderState() {
+
+    const savedInput =
+        sessionStorage.getItem(
+            "zutatenfinderInput"
+        );
+
+    const savedMode =
+        sessionStorage.getItem(
+            "zutatenfinderMode"
+        );
+
+
+
+    /* Suchfeld wiederherstellen */
+
+    if (savedInput !== null) {
+
+        document.getElementById(
+            "ingredientInput"
+        ).value = savedInput;
+
+    }
+
+
+
+    /* Auswahl wiederherstellen */
+
+    if (savedMode !== null) {
+
+        const modeInput =
+            document.querySelector(
+                `input[name="mode"][value="${savedMode}"]`
+            );
+
+        if (modeInput) {
+            modeInput.checked = true;
+        }
+
+    }
+
+
+
+    /* Suche automatisch wieder ausführen */
+
+    if (
+        savedInput !== null &&
+        savedInput.trim() !== ""
+    ) {
+
+        searchIngredients(false);
+
+    }
+
+}
+
+
+
+/* =========================================
+   SCROLLPOSITION SPEICHERN
+========================================= */
+
+function saveFinderScrollPosition() {
+
+    sessionStorage.setItem(
+        "zutatenfinderScroll",
+        String(window.scrollY)
+    );
+
+}
+
+
+
+/* =========================================
+   SCROLLPOSITION WIEDERHERSTELLEN
+========================================= */
+
+function restoreFinderScrollPosition() {
+
+    const savedScroll =
+        sessionStorage.getItem(
+            "zutatenfinderScroll"
+        );
+
+    if (savedScroll !== null) {
+
+        setTimeout(() => {
+
+            window.scrollTo({
+                top: Number(savedScroll),
+                behavior: "auto"
+            });
+
+        }, 100);
+
+    }
+
+}
+
+
+
+/* =========================================
+   ZUTATEN SUCHEN
+========================================= */
+
+function searchIngredients(saveState = true) {
+
+    const inputElement =
+        document.getElementById(
+            "ingredientInput"
+        );
+
+    const input =
+        inputElement.value
+            .toLowerCase();
+
+
+
+    /* =====================================
+       SUCHZUSTAND SPEICHERN
+    ====================================== */
+
+    if (saveState) {
+        saveFinderState();
+    }
+
+
+
+    /* =====================================
+       EINGABE AUFTEILEN
+    ====================================== */
+
+    const wanted =
+        input
+            .split(/[\s,]+/)
+            .map(i => i.trim())
+            .filter(i => i);
+
+
+
+    const selectedMode =
+        document.querySelector(
+            'input[name="mode"]:checked'
+        );
+
+    const mode =
+        selectedMode
+            ? selectedMode.value
+            : "all";
+
+
+
+    const results =
+        document.getElementById(
+            "results"
+        );
+
+
+
+    results.innerHTML = "";
+
+
+
+    /* =====================================
+       KEINE ZUTATEN
+    ====================================== */
+
+    if (wanted.length === 0) {
+
+        return;
+
+    }
+
+
+
+    let matches = [];
+
+
+
+    /* =====================================
+       ALLE REZEPTE DURCHSUCHEN
+    ====================================== */
+
+    RECIPES.forEach(recipe => {
+
+        const ingredients =
+            getAllIngredients(recipe)
+
+                .map(i =>
+
+                    String(i)
+
+                        .replace(
+                            /<[^>]*>/g,
+                            ""
+                        )
+
+                        .toLowerCase()
+
+                );
+
+
+
+        let found = [];
+
+        let missing = [];
+
+
+
+        /* =================================
+           JEDE GESUCHTE ZUTAT PRÜFEN
+        ================================= */
+
+        wanted.forEach(search => {
+
+            const match =
+                ingredients.find(i => {
+
+                    const cleanIngredient =
+                        i
+
+                            .replace(
+                                /[0-9.,*/½¼¾]+/g,
+                                ""
+                            )
+
+                            .replace(
+                                /\b(g|kg|mg|ml|l|tl|el)\b/g,
+                                ""
+                            )
+
+                            .trim()
+
+                            .toLowerCase();
+
+
+
+                    let a =
+                        cleanIngredient;
+
+                    let b =
+                        search;
+
+
+
+                    /* =========================
+                       SONDERFALL LAUCH
+                    ========================= */
+
+                    if (
+                        b === "lauch" &&
+                        a.includes("knoblauch")
+                    ) {
+
+                        return false;
+
+                    }
+
+
+
+                    /* =========================
+                       WÖRTER AUFTEILEN
+                    ========================= */
+
+                    const words =
+                        a.split(/\s+/);
+
+
+
+                    /* =========================
+                       KURZE BEGRIFFE
+                    ========================= */
+
+                    if (b.length <= 3) {
+
+                        return words.some(word => {
+
+                            return (
+
+                                word === b ||
+
+                                word === b + "e" ||
+
+                                word === b + "er" ||
+
+                                word === b + "en"
+
+                            );
+
+                        });
+
+                    }
+
+
+
+                    /* =========================
+                       LÄNGERE BEGRIFFE
+                    ========================= */
+
+                    return words.some(word => {
+
+                        return (
+
+                            word === b ||
+
+                            word.startsWith(b) ||
+
+                            word.includes(b)
+
+                        );
+
+                    });
+
+                });
+
+
+
+            if (match) {
+
+                found.push(search);
+
+            }
+            else {
+
+                missing.push(search);
+
+            }
+
+        });
+
+
+
+        /* =================================
+           ERGEBNIS PRÜFEN
+        ================================= */
+
+        let ok;
+
+
+
+        if (mode === "all") {
+
+            ok =
+                missing.length === 0;
+
+        }
+        else {
+
+            ok =
+                found.length > 0;
+
+        }
+
+
+
+        if (ok) {
+
+            matches.push({
+
+                recipe,
+                found,
+                missing
+
+            });
+
+        }
+
+    });
+
+
+
+    /* =====================================
+       BESTE TREFFER ZUERST
+    ====================================== */
+
+    matches.sort((a, b) =>
+
+        a.missing.length -
+        b.missing.length
+
+    );
+
+
+
+    /* =====================================
+       ANZAHL DER ERGEBNISSE
+    ====================================== */
+
+    results.innerHTML = `
+
+        <p style="
+            text-align:center;
+            color:#b8b2aa;
+            margin-top:30px;
+            margin-bottom:20px;
+        ">
+
+            ${matches.length}
+matching recipes found
+
+        </p>
+
+    `;
+
+
+
+    /* =====================================
+       REZEPTE AUSGEBEN
+    ====================================== */
+
+    matches.forEach(match => {
+
+        const recipeUrl =
+            getRecipeUrl(
+                match.recipe
+            );
+
+
+
+        results.innerHTML += `
+
+            <a
+
+                href="${recipeUrl}?from=zutatenfinder"
+
+                onclick="saveFinderScrollPosition()"
+
+            >
+
+                <div class="recipe-card">
+
+                    <img
+
+                        src="../${match.recipe.image}"
+
+                        alt="${match.recipe.title}"
+
+                    >
+
+
+
+                    <div>
+
+                        <h2>
+
+                            ${match.recipe.title}
+
+                        </h2>
+
+
+
+                        <p>
+
+                            ${match.recipe.description || ""}
+
+                        </p>
+
+
+
+                        ${
+
+                            match.missing.length === 0
+
+                            ?
+
+                            `
+
+                            <p style="color:#8fd18f;">
+
+                                ✓ All ingredients available
+
+                            </p>
+
+                            `
+
+                            :
+
+                            `
+
+                            <p style="color:#e5c66b;">
+
+                                Still missing:<br>
+
+                                ${match.missing.join(", ")}
+
+                            </p>
+
+                            `
+
+                        }
+
+                    </div>
+
+                </div>
+
+            </a>
+
+        `;
+
+    });
+
+
+
+    /* =====================================
+       AUF DEM HANDY ZU DEN ERGEBNISSEN
+    ====================================== */
+
+    if (
+
+        window.innerWidth <= 800 &&
+
+        matches.length > 0 &&
+
+        saveState
+
+    ) {
+
+        setTimeout(() => {
+
+            document
+                .getElementById("results")
+                .scrollIntoView({
+
+                    behavior: "smooth",
+
+                    block: "start"
+
+                });
+
+        }, 100);
+
+    }
+
+}
+document
+    .getElementById("searchButton")
+    .addEventListener("click", function () {
+        searchIngredients();
+    });
+
+
+
+/* =========================================
+   FORMULAR ABSENDEN
+========================================= */
+
+const ingredientSearchForm =
+    document.getElementById(
+        "ingredientSearchForm"
+    );
+
+
+
+ingredientSearchForm.addEventListener(
+    "submit",
+    function(event) {
+
+        event.preventDefault();
+
+        searchIngredients(true);
+
+    }
+);
+
+
+
+/* =========================================
+   SUCHZUSTAND BEIM ÖFFNEN WIEDERHERSTELLEN
+========================================= */
+
+loadFinderState();
+
+
+
+/* =========================================
+   SCROLLPOSITION WIEDERHERSTELLEN
+========================================= */
+
+restoreFinderScrollPosition();
+
+</script>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const sideMenu = document.getElementById("sideMenu");
+const overlay = document.getElementById("overlay");
+
+function closeMenu() {
+    sideMenu.classList.remove("open");
+    overlay.classList.remove("show");
+    menuBtn.setAttribute("aria-expanded", "false");
+}
+
+menuBtn.addEventListener("click", () => {
+    const isOpen = sideMenu.classList.toggle("open");
+    overlay.classList.toggle("show", isOpen);
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+});
+
+overlay.addEventListener("click", closeMenu);
+</script>
+</body>
+
+</html>

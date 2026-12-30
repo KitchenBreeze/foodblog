@@ -2836,7 +2836,45 @@ input:focus-visible {
     background: linear-gradient(135deg, #ad8068, #c49a7e);
 }
 
+/* =================================
+   SPRACHSCHALTER DE / EN
+================================= */
 
+.language-switch {
+    position: fixed;
+    top: 20px;
+    right: 85px;
+    z-index: 1002;
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #c0a078;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.language-switch a {
+    color: #c0a078;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.language-switch a.active,
+.language-switch a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 500px) {
+    .language-switch {
+        top: 19px;
+        right: 75px;
+        font-size: 14px;
+    }
+}
 
 
 

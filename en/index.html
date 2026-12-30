@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta name="google-site-verification" content="rFGtMZBx11V6ijtk7jvfmQirgEFh4n7b2a50t98i3SY" />
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<meta
+    name="description"
+    content="KitchenBreeze – easy, homemade recipes for every day."
+>
+
+<title>
+    KitchenBreeze – Homemade simply tastes better.
+</title>
+
+<link
+    rel="icon"
+    type="image/png"
+    href="../facion.png"
+>
+
+<link
+    rel="apple-touch-icon"
+    href="../facion.png"
+>
+<link rel="stylesheet" href="../home.css">
+
+<link rel="stylesheet" href="../rezepte.css">
+<script src="../recipes-en.js"></script>
+<script>
+    const RECIPES = RECIPES_EN;
+</script>
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     MENÜ
+========================================= -->
+<div class="language-switch" id="languageSwitch">
+    <a href="../index.html" id="languageDE">DE</a>
+    <span>|</span>
+    <a href="index.html" class="active" id="languageEN">EN</a>
+</div>
+<button
+    class="home-menu-button"
+    id="menuBtn"
+    aria-label="Open menu"
+    aria-controls="sideMenu"
+    aria-expanded="false"
+>
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+</button>
+
+
+<nav
+    class="home-side-menu"
+    id="sideMenu"
+    aria-label="Main navigation"
+>
+
+    <div class="home-menu-logo">
+
+        <img
+            src="../images/logo1.png"
+            alt="KitchenBreeze"
+        >
+
+    </div>
+
+    <a
+        href="index.html"
+        class="active"
+    >
+        Home
+    </a>
+
+    <a href="../rezepte.html">
+        Recipes
+    </a>
+
+    <a href="../zutatenfinder.html">
+        Ingredient Finder
+    </a>
+
+    <a href="../favoriten.html">
+        Favorites
+    </a>
+
+    <a href="../wochenplan.html">
+        Weekly Planner
+    </a>
+
+</nav>
+
+
+<div
+    class="home-overlay"
+    id="overlay"
+>
+</div>
+
+
+
+<main>
+
+
+<!-- =========================================
+     HERO
+========================================= -->
+
+<section class="home-hero">
+
+    <div class="home-hero-inner">
+
+
+        <img
+            class="home-logo"
+            src="../images/logo1.png"
+            alt="KitchenBreeze"
+        >
+
+
+        <p class="home-claim">
+            Homemade simply tastes better.
+        </p>
+
+
+        <h1>
+            What would you like to cook today?
+        </h1>
+
+
+        <p class="home-subtitle">
+            Discover easy, delicious recipes for every day.
+        </p>
+
+
+
+        <!-- =====================================
+             SUCHLEISTE
+        ====================================== -->
+
+        <form
+            class="home-search"
+            id="homeSearch"
+        >
+
+            <span
+                class="search-icon"
+                aria-hidden="true"
+            >
+                ⌕
+            </span>
+
+
+            <input
+                id="searchInput"
+                type="search"
+                placeholder="Search for a recipe, ingredient or dish ..."
+                autocomplete="off"
+                aria-label="Search recipes"
+            >
+
+
+            <button
+                type="button"
+                class="home-search-clear"
+                id="searchClear"
+                aria-label=""Clear search"
+                title="Clear search"
+            >
+                ×
+            </button>
+
+        </form>
+
+
+
+        <!-- =====================================
+             ZUTATENFINDER
+        ====================================== -->
+
+        <a
+            class="ingredient-button"
+            id="ingredientButton"
+            href="zutatenfinder.html"
+        >
+            Ingredient Finder
+        </a>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     SUCHERGEBNISSE
+========================================= -->
+
+<section
+    class="home-search-results"
+    id="searchResults"
+>
+
+    <div class="home-section-heading">
+
+        <span>
+            Search
+        </span>
+
+        <h2>
+            Found recipes.
+        </h2>
+
+    </div>
+
+
+    <div
+        class="home-recipe-grid"
+        id="searchResultsGrid"
+    >
+    </div>
+
+
+    <div
+        class="home-no-results"
+        id="noSearchResults"
+        style="display: none;"
+    >
+
+        <h3>
+            No recipes found.
+        </h3>
+
+        <p>
+            Try something else.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     NORMALER HOME-INHALT
+========================================= -->
+
+<div id="normalHomeContent">
+
+
+
+<!-- =========================================
+     NEUESTE REZEPTE – SLIDER
+========================================= -->
+
+<section class="home-latest">
+
+    <div class="home-section-heading">
+
+        <span>
+            KitchenBreeze
+        </span>
+
+        <h2>
+            Latest recipes
+        </h2>
+
+        <p>
+            Discover newly added recipes.
+        </p>
+
+    </div>
+
+
+
+    <div
+        class="home-slider"
+        id="latestSlider"
+    >
+
+
+        <!-- VORHERIGES -->
+
+        <button
+            type="button"
+            class="home-slider-arrow home-slider-prev"
+            id="sliderPrev"
+            aria-label="Previous recipe"
+        >
+            ‹
+        </button>
+
+
+
+        <!-- SLIDER FENSTER -->
+
+        <div class="home-slider-window">
+
+            <div
+                class="home-slider-track"
+                id="latestRecipes"
+            >
+            </div>
+
+        </div>
+
+
+
+        <!-- NÄCHSTES -->
+
+        <button
+            type="button"
+            class="home-slider-arrow home-slider-next"
+            id="sliderNext"
+            aria-label="Next Rezept"
+        >
+            ›
+        </button>
+
+
+    </div>
+
+
+
+    <!-- PUNKTE -->
+
+    <div
+        class="home-slider-dots"
+        id="sliderDots"
+    >
+    </div>
+
+
+
+    <!-- ALLE REZEPTE -->
+
+    <div class="home-more">
+
+        <a href="../rezepte.html">
+            All recipes
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     WAS PASST HEUTE?
+========================================= -->
+
+<section class="home-sections">
+
+    <div class="home-section-heading">
+
+        <span>
+            Discover
+        </span>
+
+        <h2>
+                What's on today?
+</h2>
+
+        <p>
+            Find the perfect recipe for you day.
+        </p>
+
+    </div>
+
+
+
+    <div class="home-category-grid">
+
+
+
+        <!-- =================================
+             ALLE REZEPTE
+        ================================== -->
+
+        <a
+             href="../rezepte.html"
+            class="home-category-card category-all"
+        >
+
+            <div class="category-content">
+
+                <span>
+                    All recipes
+                </span>
+
+                <h3>
+                    Recipe Collection
+                </h3>
+
+                <p>
+                   All KitchenBreeze recipes at a glance.
+                </p>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- =================================
+             VEGETARISCH
+        ================================== -->
+
+        <a
+            href="../rezepte.html?categories=Vegetarisch"
+            class="home-category-card category-vegetarian"
+        >
+
+            <div class="category-content">
+
+                <span>
+                    Vegetarian
+                </span>
+
+                <h3>
+                    Fresh & Vegetarian
+                </h3>
+
+                <p>
+                    Tasty ideas without any meat at all.
+                </p>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- =================================
+             VEGAN
+        ================================== -->
+
+        <a
+         href="../rezepte.html?categories=Vegan"
+            class="home-category-card category-vegan"
+        >
+
+            <div class="category-content">
+
+                <span>
+                    Vegan
+                </span>
+
+                <h3>
+                    Enjoy plant-based food
+                </h3>
+
+                <p>
+                    Easy vegan recipes for every day.
+                </p>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- =================================
+             SCHNELL
+        ================================== -->
+
+        <a
+            href="rezepte.html?quick=true"
+            class="home-category-card category-quick"
+        >
+
+            <div class="category-content">
+
+                <span>
+                    Quick & easy
+                </span>
+
+                <h3>
+                    Ready in 45 minutes
+                </h3>
+
+                <p>
+                   Delicious recipes that take 45 minutes or less.
+                </p>
+
+            </div>
+
+        </a>
+
+
+    </div>
+
+</section>
+
+
+</div>
+
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer
+    class="home-footer"
+    id="homeFooter"
+>
+
+    <div class="footer-main">
+
+        <div>
+            <strong>
+                KitchenBreeze
+            </strong>
+
+            <p>
+               Homemade simply tastes better.
+            </p>
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="../rezepte.html">
+                Recipes
+            </a>
+
+            <a href="zutatenfinder.html">
+                Ingredient Finder
+            </a>
+
+            <a href="favoriten.html">
+                Favorites
+            </a>
+
+            <a href="wochenplan.html">Weekly Planner</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-copyright">
+
+        © 2026 KitchenBreeze – All rights reserved.
+
+    </div>
+
+</footer>
+
+
+<script>
+
+
+/* =========================================
+   MENÜ
+========================================= */
+
+const menuBtn =
+    document.getElementById(
+        "menuBtn"
+    );
+
+
+const sideMenu =
+    document.getElementById(
+        "sideMenu"
+    );
+
+
+const overlay =
+    document.getElementById(
+        "overlay"
+    );
+
+
+menuBtn.addEventListener(
+    "click",
+    () => {
+
+        const open =
+            sideMenu.classList.toggle(
+                "open"
+            );
+
+
+        overlay.classList.toggle(
+            "show",
+            open
+        );
+
+
+        menuBtn.setAttribute(
+            "aria-expanded",
+            String(open)
+        );
+
+    }
+);
+
+
+overlay.addEventListener(
+    "click",
+    () => {
+
+        sideMenu.classList.remove(
+            "open"
+        );
+
+
+        overlay.classList.remove(
+            "show"
+        );
+
+
+        menuBtn.setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+    }
+);
+
+
+
+/* =========================================
+   SLUG
+========================================= */
+
+function createSlug(title) {
+
+    return String(title || "")
+        .toLowerCase()
+        .replaceAll("ä", "ae")
+        .replaceAll("ö", "oe")
+        .replaceAll("ü", "ue")
+        .replaceAll("ß", "ss")
+        .replace(
+            /[^a-z0-9\s-]/g,
+            ""
+        )
+        .replace(
+            /\s+/g,
+            "-"
+        )
+        .replace(
+            /-+/g,
+            "-"
+        )
+        .replace(
+            /^-|-$/g,
+            ""
+        );
+
+}
+
+
+
+/* =========================================
+   ELEMENTE
+========================================= */
+
+const latestContainer =
+    document.getElementById(
+        "latestRecipes"
+    );
+
+
+const latestSlider =
+    document.getElementById(
+        "latestSlider"
+    );
+
+
+const sliderDots =
+    document.getElementById(
+        "sliderDots"
+    );
+
+
+const sliderPrev =
+    document.getElementById(
+        "sliderPrev"
+    );
+
+
+const sliderNext =
+    document.getElementById(
+        "sliderNext"
+    );
+
+
+const searchForm =
+    document.getElementById(
+        "homeSearch"
+    );
+
+
+const searchInput =
+    document.getElementById(
+        "searchInput"
+    );
+
+
+const searchClear =
+    document.getElementById(
+        "searchClear"
+    );
+
+
+const searchResults =
+    document.getElementById(
+        "searchResults"
+    );
+
+
+const searchResultsGrid =
+    document.getElementById(
+        "searchResultsGrid"
+    );
+
+
+const noSearchResults =
+    document.getElementById(
+        "noSearchResults"
+    );
+
+
+const normalHomeContent =
+    document.getElementById(
+        "normalHomeContent"
+    );
+
+
+const homeFooter =
+    document.getElementById(
+        "homeFooter"
+    );
+
+
+const ingredientButton =
+    document.getElementById(
+        "ingredientButton"
+    );
+
+
+
+/* =========================================
+   SLIDER
+========================================= */
+
+let currentSlide = 0;
+
+let sliderTimer = null;
+
+
+if (
+    typeof RECIPES !== "undefined" &&
+    latestContainer &&
+    latestSlider &&
+    sliderDots
+) {
+
+
+    /* =====================================
+       DIE 5 NEUESTEN REZEPTE
+    ====================================== */
+
+    const latestRecipes =
+        RECIPES
+            .slice()
+            .sort(
+                (a, b) =>
+                    Number(b.id) -
+                    Number(a.id)
+            )
+            .slice(0, 5);
+
+
+
+    /* =====================================
+       REZEPTKARTEN ERSTELLEN
+    ====================================== */
+
+    latestRecipes.forEach(
+        recipe => {
+
+            latestContainer.innerHTML += `
+
+                <a
+                    class="home-recipe-card"
+                    href="recipes/${createSlug(recipe.title)}.html"
+                >
+
+                    <div class="home-recipe-image">
+
+                        <img
+                            src="../${recipe.image}"
+                            alt="${recipe.title}"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="home-recipe-content">
+
+    <h3>
+        ${recipe.title}
+    </h3>
+
+    <p class="home-recipe-time">
+
+        <span
+            class="home-time-icon"
+            aria-hidden="true"
+        ></span>
+
+        <span>
+            ${recipe.time?.total || ""}
+        </span>
+
+    </p>
+
+</div>
+
+                </a>
+
+            `;
+
+        }
+    );
+
+
+
+    /* =====================================
+       PUNKTE ERSTELLEN
+    ====================================== */
+
+    latestRecipes.forEach(
+        (recipe, index) => {
+
+            const dot =
+                document.createElement(
+                    "button"
+                );
+
+
+            dot.type = "button";
+
+
+            dot.className =
+                "home-slider-dot";
+
+
+            dot.setAttribute(
+                "aria-label",
+               `Show ${index + 1} recipe`
+            );
+
+
+            dot.addEventListener(
+                "click",
+                () => {
+
+                    showSlide(index);
+
+                    restartSlider();
+
+                }
+            );
+
+
+            sliderDots.appendChild(
+                dot
+            );
+
+        }
+    );
+
+
+
+    /* =====================================
+       SLIDE ANZEIGEN
+    ====================================== */
+
+    function showSlide(index) {
+
+        if (
+            latestRecipes.length === 0
+        ) {
+            return;
+        }
+
+
+        if (index < 0) {
+
+            index =
+                latestRecipes.length - 1;
+
+        }
+
+
+        if (
+            index >=
+            latestRecipes.length
+        ) {
+
+            index = 0;
+
+        }
+
+
+        currentSlide = index;
+
+
+        latestContainer.style.transform =
+            `translateX(-${currentSlide * 100}%)`;
+
+
+        const dots =
+            document.querySelectorAll(
+                ".home-slider-dot"
+            );
+
+
+        dots.forEach(
+            (dot, dotIndex) => {
+
+                dot.classList.toggle(
+                    "active",
+                    dotIndex === currentSlide
+                );
+
+            }
+        );
+
+    }
+
+
+
+    /* =====================================
+       NÄCHSTES REZEPT
+    ====================================== */
+
+    function nextSlide() {
+
+        showSlide(
+            currentSlide + 1
+        );
+
+    }
+
+
+
+    /* =====================================
+       VORHERIGES REZEPT
+    ====================================== */
+
+    function previousSlide() {
+
+        showSlide(
+            currentSlide - 1
+        );
+
+    }
+
+
+
+    /* =====================================
+       PFEIL NÄCHSTES
+    ====================================== */
+
+    sliderNext.addEventListener(
+        "click",
+        () => {
+
+            nextSlide();
+
+            restartSlider();
+
+        }
+    );
+
+
+
+    /* =====================================
+       PFEIL VORHERIGES
+    ====================================== */
+
+    sliderPrev.addEventListener(
+        "click",
+        () => {
+
+            previousSlide();
+
+            restartSlider();
+
+        }
+    );
+
+
+
+    /* =====================================
+       AUTOMATISCHER WECHSEL
+       ALLE 5 SEKUNDEN
+    ====================================== */
+
+    function startSlider() {
+
+        clearInterval(
+            sliderTimer
+        );
+
+
+        sliderTimer =
+            setInterval(
+                () => {
+
+                    nextSlide();
+
+                },
+                3000
+            );
+
+    }
+
+
+
+    /* =====================================
+       SLIDER NEU STARTEN
+    ====================================== */
+
+    function restartSlider() {
+
+        clearInterval(
+            sliderTimer
+        );
+
+        startSlider();
+
+    }
+
+
+
+    /* =====================================
+       START
+    ====================================== */
+
+    showSlide(0);
+
+    startSlider();
+
+
+
+    /* =====================================
+       PAUSE BEI MOUSEOVER
+    ====================================== */
+
+    latestSlider.addEventListener(
+        "mouseenter",
+        () => {
+
+            clearInterval(
+                sliderTimer
+            );
+
+        }
+    );
+
+
+    latestSlider.addEventListener(
+        "mouseleave",
+        () => {
+
+            startSlider();
+
+        }
+    );
+
+}
+
+
+
+/* =========================================
+   REZEPTKARTE FÜR SUCHERGEBNISSE
+========================================= */
+
+function createRecipeCard(recipe) {
+
+    const recipeUrl =
+        `recipes/${createSlug(recipe.title)}.html`;
+
+    return `
+
+        <div class="recipe-card">
+
+            <div class="recipe-card-image">
+
+                <a href="${recipeUrl}">
+
+                    <img
+                        src="../${recipe.image}"
+                        alt="${recipe.title}"
+                        loading="lazy"
+                    >
+
+                </a>
+
+                <button
+                    class="favorite-button"
+                    data-favorite-id="${recipe.id}"
+                    aria-label="Add to favorites"
+                    aria-pressed="false"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+            </div>
+
+            <div class="recipe-card-content">
+
+                <a
+                    href="${recipeUrl}"
+                    class="recipe-card-title"
+                >
+
+                    <h2>${recipe.title}</h2>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    `;
+}
+
+
+
+/* =========================================
+   SUCHERGEBNISSE ANZEIGEN
+========================================= */
+
+function showSearchResults() {
+
+    const query =
+        searchInput.value
+            .trim()
+            .toLowerCase();
+
+
+
+    /* =====================================
+       SUCHFELD LEER
+    ====================================== */
+
+    if (!query) {
+
+        searchResults.classList.remove(
+            "active"
+        );
+
+
+        normalHomeContent.style.display =
+            "";
+
+
+        homeFooter.style.display =
+            "";
+
+
+        ingredientButton.style.display =
+            "";
+
+
+        searchResultsGrid.innerHTML =
+            "";
+
+
+        noSearchResults.style.display =
+            "none";
+
+
+        searchClear.classList.remove(
+            "visible"
+        );
+
+
+        return;
+
+    }
+
+
+
+    /* =====================================
+       SUCHE AKTIV
+    ====================================== */
+
+    searchResults.classList.add(
+        "active"
+    );
+
+
+    normalHomeContent.style.display =
+        "none";
+
+
+    homeFooter.style.display =
+        "none";
+
+
+    ingredientButton.style.display =
+        "none";
+
+
+    searchClear.classList.add(
+        "visible"
+    );
+
+
+
+    /* =====================================
+       REZEPTE FILTERN
+    ====================================== */
+
+    const results =
+        typeof RECIPES !== "undefined"
+            ? RECIPES.filter(
+                recipe => {
+
+                    const title =
+                        String(
+                            recipe.title || ""
+                        ).toLowerCase();
+
+
+                    const description =
+                        String(
+                            recipe.description || ""
+                        ).toLowerCase();
+
+
+                    const category =
+                        Array.isArray(
+                            recipe.category
+                        )
+                            ? recipe.category
+                                .join(" ")
+                                .toLowerCase()
+                            : String(
+                                recipe.category || ""
+                            ).toLowerCase();
+
+
+                    let ingredients = "";
+
+
+                    if (
+                        Array.isArray(
+                            recipe.ingredients
+                        )
+                    ) {
+
+                        ingredients =
+                            recipe.ingredients
+                                .join(" ")
+                                .toLowerCase();
+
+                    }
+                    else if (
+                        recipe.ingredients
+                    ) {
+
+                        ingredients =
+                            Object.values(
+                                recipe.ingredients
+                            )
+                            .flat()
+                            .join(" ")
+                            .toLowerCase();
+
+                    }
+
+
+                    return (
+                        title.includes(query) ||
+                        description.includes(query) ||
+                        category.includes(query) ||
+                        ingredients.includes(query)
+                    );
+
+                }
+            )
+            : [];
+
+
+
+    /* =====================================
+       ERGEBNISSE AUSGEBEN
+    ====================================== */
+
+    searchResultsGrid.innerHTML =
+        results
+            .map(
+                recipe =>
+                    createRecipeCard(
+                        recipe
+                    )
+            )
+            .join("");
+
+
+
+    /* =====================================
+       KEINE ERGEBNISSE
+    ====================================== */
+
+    if (
+        results.length === 0
+    ) {
+
+        noSearchResults.style.display =
+            "block";
+
+    }
+    else {
+
+        noSearchResults.style.display =
+            "none";
+
+    }
+
+}
+
+
+
+/* =========================================
+   SUCHFORM
+========================================= */
+
+searchForm.addEventListener(
+    "submit",
+    event => {
+
+        event.preventDefault();
+
+        showSearchResults();
+
+    }
+);
+
+
+
+/* =========================================
+   LIVE-SUCHE
+========================================= */
+
+searchInput.addEventListener(
+    "input",
+    showSearchResults
+);
+
+
+
+/* =========================================
+   SUCHFELD LÖSCHEN
+========================================= */
+
+searchClear.addEventListener(
+    "click",
+    () => {
+
+        searchInput.value = "";
+
+        searchInput.focus();
+
+        showSearchResults();
+
+    }
+);
+
+
+
+/* =========================================
+   ESC = SUCHE LÖSCHEN
+========================================= */
+
+searchInput.addEventListener(
+    "keydown",
+    event => {
+
+        if (
+            event.key === "Escape"
+        ) {
+
+            searchInput.value = "";
+
+            showSearchResults();
+
+        }
+
+    }
+);
+
+
+</script>
+
+
+<!-- =========================================
+     MOBILE SLIDER DESIGN
+     
+     Wird bewusst hier eingebunden, damit
+     der Slider unabhängig von alten Regeln
+     in home.css korrekt dargestellt wird.
+========================================= -->
+
+<style>
+
+@media (max-width: 800px) {
+
+    /*
+       Slider-Fenster
+    */
+
+    .home-slider-window {
+        border-radius: 18px;
+        overflow: hidden;
+        width: 100%;
+    }
+
+
+    /*
+       Jede Slide exakt gleich groß
+    */
+
+    .home-slider-track .home-recipe-card {
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 100%;
+        border-radius: 18px;
+        overflow: hidden;
+    }
+
+
+    /*
+       Einheitliche Bildfläche
+    */
+
+    .home-slider-track .home-recipe-image {
+        width: 100%;
+        height: 280px;
+        aspect-ratio: auto;
+        background: var(--kb-card);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+
+    /*
+       Komplettes Bild anzeigen
+       ohne Abschneiden
+    */
+
+    .home-slider-track .home-recipe-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        display: block;
+    }
+
+
+    /*
+       Rezeptinformationen
+    */
+
+    .home-slider-track .home-recipe-content {
+        padding: 17px 14px 20px;
+        text-align: center;
+    }
+
+
+    /*
+       Titel mittig
+    */
+
+    .home-slider-track .home-recipe-content h3 {
+        margin: 0 0 7px;
+        font-size: 21px;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+
+    /*
+       Gesamtzeit mittig
+    */
+
+    .home-slider-track .home-recipe-content p {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.4;
+        text-align: center;
+        color: var(--kb-muted);
+        display: block;
+        -webkit-line-clamp: unset;
+        -webkit-box-orient: unset;
+        overflow: visible;
+    }
+
+
+    /*
+       Pfeile
+    */
+
+    .home-slider-arrow {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        font-size: 27px;
+    }
+
+
+    .home-slider-prev {
+        left: 8px;
+    }
+
+
+    .home-slider-next {
+        right: 8px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    /*
+       Auf kleinen Smartphones
+       ebenfalls exakt dieselbe Höhe
+    */
+
+    .home-slider-track .home-recipe-image {
+        height: 240px;
+    }
+
+
+    .home-slider-track .home-recipe-content {
+        padding: 15px 10px 18px;
+    }
+
+
+    .home-slider-track .home-recipe-content h3 {
+        font-size: 19px;
+    }
+
+
+    .home-slider-track .home-recipe-content p {
+        font-size: 13px;
+    }
+
+
+    .home-slider-arrow {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        font-size: 25px;
+    }
+
+}
+
+#searchResultsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+@media (max-width: 800px) {
+    #searchResultsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    #searchResultsGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+
+
+</body>
+
+</html> 

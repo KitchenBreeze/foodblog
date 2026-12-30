@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KitchenBreeze Rezept</title>
+
+<meta id="metaDescription" name="description" content="">
+
+<script id="recipeSchema" type="application/ld+json"></script>
+
+<link rel="icon" type="image/png" href="../../images/logo1.png">
+
+<link rel="stylesheet" href="../../recipe-style.css">
+<link rel="stylesheet" href="../../home.css">
+
+<style>
+
+.step-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.step-image {
+    width: 280px;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #0f0f10;
+    color: #f2eee9;
+}
+
+/* TOP */
+
+.topbar {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.back {
+    color: #b8b2aa;
+    text-decoration: none;
+    font-size: 14px;
+}
+/* SPRACHSCHALTER */
+
+.language-switch {
+    position: fixed;
+    top: 20px;
+    right: 75px;
+    z-index: 1001;
+    color: #d4af37;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 9px 5px;
+    white-space: nowrap;
+}
+
+.language-switch a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+.language-switch a.active {
+    color: #ffffff;
+}
+
+.language-switch a:hover {
+    color: #ffffff;
+}
+
+@media print {
+    .language-switch {
+        display: none !important;
+    }
+}
+/* HERO */
+
+.hero-img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+/* CONTAINER */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TITLE */
+
+.title {
+    font-size: 40px;
+    font-weight: 300;
+    margin: 20px 0 5px;
+    text-align: center;
+}
+
+/* TIME + INFO */
+
+.time-row,
+.info-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+    width: 100%;
+    margin: 25px auto;
+}
+
+.time-row > div,
+.info-row > div {
+    text-align: center;
+    min-width: 120px;
+}
+
+.time-row strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 18px;
+    color: white;
+}
+
+/* PORTIONSREGLER */
+
+.portion-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.portion-control button {
+    background: transparent;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.portion-control button:hover {
+    background: #d4af37;
+    color: #1a1a1a;
+}
+
+.portion-control span,
+.portion-control strong {
+    color: inherit;
+    font-weight: bold;
+    min-width: 90px;
+    text-align: center;
+    display: inline-block;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+button {
+    background: #171718;
+    border: 1px solid #2a2a2a;
+    color: #f2eee9;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #222;
+}
+
+/* CARD */
+
+.card {
+    background: transparent;
+    border-radius: 0;
+    padding: 30px 0;
+    margin-top: 0;
+    border-top: 1px solid #2a2a2a;
+}
+
+.card h2 {
+    font-size: 24px;
+    font-weight: 400;
+    margin: 0 0 22px;
+    color: #f2eee9;
+}
+
+/* INGREDIENTS */
+
+.ingredient-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ingredient-list li {
+    margin-bottom: 10px;
+}
+
+.ingredient-list label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    color: #ddd;
+}
+
+.ingredient-list input {
+    width: 18px;
+    height: 18px;
+    accent-color: white;
+}
+
+/* STEPS */
+
+.step {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.step-number {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border-radius: 50%;
+    background: #2a2a2a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step-text {
+    color: #ddd;
+    flex: 1;
+}
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 1.5cm;
+    }
+
+    body {
+        background: white !important;
+        color: black !important;
+        font-family: Georgia, serif;
+        font-size: 12pt;
+    }
+
+    /* AUSBLENDEN */
+
+    .topbar,
+    .buttons,
+    .back,
+    input[type="checkbox"],
+    footer,
+    .related-section {
+        display: none !important;
+    }
+
+    /* CONTAINER */
+
+    .container {
+        max-width: 100%;
+        padding: 0;
+        margin: 0 auto;
+    }
+
+    /* TITEL */
+
+    .title {
+        text-align: center;
+        font-size: 28pt;
+        color: black !important;
+        margin-bottom: 20px;
+        page-break-after: avoid;
+    }
+
+    /* HAUPTBILD */
+
+    .hero-img {
+        display: block;
+        margin: 0 auto 10px auto;
+        width: 45%;
+        max-height: 150px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    /* BESCHREIBUNG AUSBLENDEN */
+
+    p[style*="text-align:center"] {
+        display: none !important;
+    }
+
+    /* ZEITEN + INFOS */
+
+    .time-row,
+    .info-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        text-align: center;
+        margin: 8px 0;
+        color: black !important;
+        font-size: 11pt;
+    }
+
+    .time-row strong {
+        display: block;
+        font-size: 13pt;
+        margin-top: 4px;
+        color: black !important;
+    }
+
+    /* ZUTATEN / ZUBEREITUNG BOXEN */
+
+    .card {
+        background: white !important;
+        color: black !important;
+        border: none;
+        padding: 0;
+        margin-top: 15px;
+        page-break-inside: avoid;
+    }
+
+    .card h2 {
+        color: black !important;
+        border-bottom: 1px solid #999;
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+    }
+
+    /* ZUTATEN */
+
+    .ingredient-list {
+        list-style: disc;
+        padding-left: 20px;
+    }
+
+    .ingredient-list label {
+        display: inline;
+        color: black !important;
+    }
+
+    .ingredient-list input {
+        display: none;
+    }
+
+    /* ZUBEREITUNG */
+
+    .step {
+        display: flex !important;
+        gap: 12px;
+        margin-bottom: 15px;
+        page-break-inside: avoid;
+    }
+
+    .step-number {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        background: none !important;
+        color: black !important;
+        font-weight: bold;
+        width: 25px;
+        min-width: 25px;
+    }
+
+    .step-text {
+        display: block !important;
+        flex: 1;
+        color: black !important;
+    }
+
+    .step-text p {
+        color: black !important;
+    }
+
+    /* SCHRITTBILDER AUSBLENDEN */
+
+    .step-images {
+        display: none !important;
+    }
+
+    /* LISTEN / TIPPS */
+
+    ul {
+        color: black !important;
+    }
+
+    li {
+        color: black !important;
+    }
+
+    /* PRINT FOOTER */
+
+    .print-footer {
+        display: block;
+        text-align: center;
+        font-size: 8pt;
+        color: #888;
+        margin-top: 60px;
+    }
+
+
+}
+
+/* Kategorien auf der Rezeptseite */
+
+.recipe-categories {
+    margin-top: 15px;
+}
+
+.recipe-category-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.recipe-category-tag {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--kb-border);
+    border-radius: 20px;
+    background: var(--kb-card);
+    color: var(--kb-text);
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.recipe-category-tag:hover {
+    background: #e9e2d8;
+}
+
+.portion-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    flex-wrap: nowrap;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.portion-control strong,
+.portion-control span {
+    white-space: nowrap;
+}
+</style>
+
+</head>
+
+
+<body>
+
+<!-- =========================================
+     MENÜ
+========================================= -->
+<div class="language-switch" id="languageSwitch">
+    <a href="#" id="languageDE">DE</a>
+    |
+    <a href="#" id="languageEN">EN</a>
+</div>
+<button
+    class="home-menu-button right-menu-button"
+    id="menuBtn"
+    aria-label="Menü öffnen"
+    aria-controls="sideMenu"
+    aria-expanded="false"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<nav
+    class="home-side-menu right-side-menu"
+    id="sideMenu"
+    aria-label="Hauptnavigation"
+>
+
+    <div class="home-menu-logo">
+        <img
+            src="../../images/logo1.png"
+            alt="KitchenBreeze"
+        >
+    </div>
+
+    <a href="../index.html">
+        Home
+    </a>
+
+    <a href="../rezepte.html">
+        Recipes
+    </a>
+
+   <a href="../ingredient-finder.html";">
+    Ingredient Finder
+</a>
+
+<a href="../../favoriten.html">
+    Favorites
+</a>
+
+<a href="../../wochenplan.html">
+    Weekly Planner
+</a>
+
+</nav>
+
+<div
+    class="home-overlay"
+    id="overlay"
+></div>
+
+<div id="content"></div>
+
+<!-- RECIPE_DATA -->
+
+<script>
+
+/* =========================================
+   REZEPTDATEN
+========================================= */
+
+const recipe = RECIPE_DATA;
+
+const container =
+    document.getElementById("content");
+
+
+/* =========================================
+   SLUG
+========================================= */
+
+function createSlug(title) {
+
+    return title
+        .toLowerCase()
+        .replaceAll("ä", "ae")
+        .replaceAll("ö", "oe")
+        .replaceAll("ü", "ue")
+        .replaceAll("ß", "ss")
+        .replace(/[^a-z0-9\s-]/g, "")
+        .replace(/\s+/g, "-");
+
+}
+
+/* =========================================
+   PORTIONEN UND ZUTATENMENGEN
+========================================= */
+
+function parseAmount(value) {
+
+    value = String(value).trim().replace(",", ".");
+
+    if (value.includes("/")) {
+
+        const parts = value.split("/");
+
+        return Number(parts[0]) / Number(parts[1]);
+
+    }
+
+    return Number(value);
+
+}
+
+
+function parsePortionInfo(value) {
+
+    const text = String(value || "").trim();
+
+ // Special case: "1 piece (for approx. 6 servings)"
+const special = text.match(
+    /\(.*?(\d+(?:[.,]\d+)?)\s*(servings?|portions?)\b.*?\)/i
+);
+
+    if (special) {
+
+        return {
+            count: Math.max(1, Math.round(parseAmount(special[1]))),
+            unit: special[2]
+        };
+
+    }
+
+    const match = text.match(
+        /^\s*(\d+(?:[.,]\d+)?)(?:\s+(.*))?$/
+    );
+
+    if (!match) {
+
+        return {
+            count: null,
+            unit: ""
+        };
+
+    }
+
+    return {
+        count: Math.max(1, Math.round(parseAmount(match[1]))),
+        unit: match[2] || "servings"
+    };
+
+}
+
+
+const portionInfo = parsePortionInfo(recipe?.portions);
+
+let currentPortions = portionInfo.count;
+
+
+function renderPortionControl() {
+
+    if (!portionInfo.count) {
+        return "";
+    }
+
+    return `
+        <div class="portion-control">
+
+            <button
+                type="button"
+                id="portionMinus"
+                aria-label="One serving less"
+            >−</button>
+
+            <strong id="portionValue">
+                ${currentPortions}
+            </strong>
+
+            <span>${portionInfo.unit}</span>
+
+            <button
+                type="button"
+                id="portionPlus"
+                aria-label="One serving more"
+            >+</button>
+
+        </div>
+    `;
+}
+
+
+
+
+
+
+function scaleIngredient(ingredient) {
+
+    if (!portionInfo.count || !currentPortions) {
+        return ingredient;
+    }
+
+    const factor = currentPortions / portionInfo.count;
+
+    const match = String(ingredient).match(
+        /^(\s*)(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)(?:\s*([–-])\s*(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+))?(\s+)(.*)$/
+    );
+
+    if (!match) return ingredient;
+
+    const firstAmount = parseAmount(match[2]);
+    const secondAmount = match[4]
+        ? parseAmount(match[4])
+        : null;
+
+    let remainder = match[6];
+
+    const isEgg = /\b(?:egg|eggs|yolk|yolks|whites)\b/i.test(remainder);
+
+    const isPiece = /\b(?:piece|pieces|onion|onions|tomato|tomatoes|clove|cloves)\b/i.test(remainder);
+
+    const mainUnit = remainder.match(/^\s*(kg|g|ml|l|tsp|tbsp)\b/i);
+
+    function formatNumber(value, decimals = 0) {
+        value = Math.round(value * Math.pow(10, decimals)) /
+            Math.pow(10, decimals);
+
+        return String(value).replace(",", ".");
+    }
+
+    function formatPiece(value) {
+        const rounded = Math.round(value * 4) / 4;
+
+        const fractions = {
+            0.25: "¼",
+            0.5: "½",
+            0.75: "¾"
+        };
+
+        const whole = Math.floor(rounded);
+        const fraction = Math.round((rounded - whole) * 100) / 100;
+
+        if (fractions[fraction]) {
+            return whole > 0
+                ? whole + " " + fractions[fraction]
+                : fractions[fraction];
+        }
+
+        return String(rounded);
+    }
+
+    function formatMainAmount(amount) {
+
+        let value = amount * factor;
+
+        if (
+            isEgg ||
+            isPiece ||
+            /\b(?:pack|package|packages)\b/i.test(remainder)
+        ) {
+            return formatPiece(value);
+        }
+
+        if (mainUnit) {
+
+            const unit = mainUnit[1].toLowerCase();
+
+            if (unit === "tsp" || unit === "tbsp") {
+                return formatPiece(value);
+            }
+
+            if (unit === "kg") {
+                value *= 1000;
+                remainder = remainder.replace(/^\s*kg\b/i, " g");
+                return formatNumber(value);
+            }
+
+            if (unit === "l") {
+                value *= 1000;
+                remainder = remainder.replace(/^\s*l\b/i, " ml");
+                return formatNumber(value);
+            }
+
+            if (unit === "g" || unit === "ml") {
+                return formatNumber(value);
+            }
+        }
+
+        return formatNumber(value, 2);
+    }
+
+    const first = formatMainAmount(firstAmount);
+
+    const second = secondAmount !== null
+        ? match[3] + formatMainAmount(secondAmount)
+        : "";
+
+    remainder = remainder.replace(/\(([^)]*)\)/g, (bracket, content) => {
+
+        const updated = content.replace(
+            /(\b(?:approx\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
+            (full, prefix, number, space, unit) => {
+
+                let value = parseAmount(number) * factor;
+                let newUnit = unit;
+
+                if (unit.toLowerCase() === "kg") {
+                    value *= 1000;
+                    newUnit = "g";
+                } else if (unit.toLowerCase() === "l") {
+                    value *= 1000;
+                    newUnit = "ml";
+                }
+
+                return prefix + formatNumber(value) + space + newUnit;
+            }
+        );
+
+        return "(" + updated + ")";
+    });
+
+    return match[1] + first + second + match[5] + remainder;
+}
+
+
+
+
+
+function scaleStepText(text) {
+
+    if (!portionInfo.count || !currentPortions) {
+        return text;
+    }
+
+    const factor = currentPortions / portionInfo.count;
+
+    return String(text).replace(
+        /\binto\s+(\d+)\s+(equal\s+)?(parts|pieces|portions)\b/gi,
+        (match, number, equal, unit) => {
+
+            const newNumber = Math.max(
+                1,
+                Math.round(Number(number) * factor)
+            );
+
+            return `into ${newNumber} ${equal || ""}${unit}`;
+        }
+    );
+}
+
+
+function renderIngredientList(items) {
+
+    return `
+        <ul class="ingredient-list">
+
+            ${
+                items.map(ingredient => `
+
+                    <li>
+
+                        <label>
+
+                            <input type="checkbox">
+
+                            <span>
+                                ${replaceRecipeLinks(
+                                    scaleIngredient(ingredient)
+                                )}
+                            </span>
+
+                        </label>
+
+                    </li>
+
+                `).join("")
+            }
+
+        </ul>
+    `;
+
+}
+
+
+function renderIngredients() {
+
+    if (Array.isArray(recipe.ingredients)) {
+
+        return renderIngredientList(recipe.ingredients);
+
+    }
+
+    return Object.entries(recipe.ingredients || {})
+        .map(([section, items]) => `
+
+            <h3 style="margin-top:15px">
+                ${section}
+            </h3>
+
+            ${renderIngredientList(items)}
+
+        `)
+        .join("");
+
+}
+/* =========================================
+   ZURÜCK-LINK
+
+   FILTER + SCHNELLFILTER BEIBEHALTEN
+========================================= */
+
+
+function getBackUrl() {
+
+    const params = new URLSearchParams(window.location.search);
+
+    // INGREDIENT FINDER
+    if (params.get("from") === "zutatenfinder") {
+        return "../ingredient-finder.html";
+    }
+
+    const backParams = new URLSearchParams();
+
+    // CATEGORIES
+    const categories = params.get("categories");
+
+    if (categories) {
+        backParams.set("categories", categories);
+    }
+
+    // QUICK FILTER
+    if (params.get("quick") === "true") {
+        backParams.set("quick", "true");
+    }
+
+    // BACK TO ENGLISH RECIPE OVERVIEW
+    const query = backParams.toString();
+
+    return query
+        ? "../rezepte.html?" + query
+        : "../rezepte.html";
+}
+
+
+
+/* =========================================
+   SEO
+========================================= */
+
+function toIsoDuration(value) {
+    if (!value) return undefined;
+
+    const text = String(value).toLowerCase();
+
+    const hours =
+        Number(text.match(/(\d+)\s*(?:hours?|hrs?\.?|stunden?|std\.?|h)/)?.[1]) || 0;
+
+    const minutes =
+        Number(text.match(/(\d+)\s*(?:minutes?|mins?\.?|minuten?|min\.?)/)?.[1]) || 0;
+
+    if (hours === 0 && minutes === 0) return undefined;
+
+    return `PT${hours ? hours + "H" : ""}${minutes ? minutes + "M" : ""}`;
+}
+
+if (recipe) {
+
+    document.title =
+    (recipe.seoTitle || recipe.title) +
+    " – KitchenBreeze";
+
+
+    const metaDescription =
+        document.getElementById(
+            "metaDescription"
+        );
+
+    if (metaDescription) {
+
+        metaDescription.setAttribute(
+            "content",
+            recipe.description || ""
+        );
+
+    }
+
+
+    /* =====================================
+       GOOGLE RECIPE SCHEMA
+    ===================================== */
+
+    const schema =
+        document.getElementById(
+            "recipeSchema"
+        );
+
+    if (schema) {
+
+        schema.textContent =
+            JSON.stringify({
+
+                "@context":
+                    "https://schema.org",
+
+                "@type":
+                    "Recipe",
+
+                "name":
+                    recipe.title,
+
+                "image": [
+
+                    window.location.origin +
+    "/foodblog/" +
+    recipe.image
+                ],
+
+                "description":
+                    recipe.description || "",
+
+   "author": {
+    "@type": "Organization",
+    "name": "KitchenBreeze"
+},
+
+"recipeYield":
+    recipe.portions,
+
+"prepTime":
+    toIsoDuration(recipe.time?.preparation),
+
+"cookTime":
+    toIsoDuration(
+        recipe.time?.cooking ||
+        recipe.time?.baking
+    ),
+
+"totalTime":
+    toIsoDuration(recipe.time?.total),
+
+"recipeCategory":
+    Array.isArray(recipe.category)
+        ? recipe.category.join(", ")
+        : recipe.category,
+
+"recipeIngredient":
+    recipe.ingredients
+        ? (
+            Array.isArray(recipe.ingredients)
+                ? recipe.ingredients
+                : Object.values(recipe.ingredients).flat()
+        )
+            .map(ingredient =>
+                String(ingredient)
+                    .replace(/<[^>]*>/g, "")
+                    .trim()
+            )
+            .filter(ingredient => ingredient.length > 0)
+        : [],
+
+"recipeInstructions":
+    Array.isArray(recipe.steps)
+        ? recipe.steps.map(step => ({
+            "@type": "HowToStep",
+            "text": typeof step === "string"
+    ? scaleStepText(step)
+    : scaleStepText(step.text)
+        }))
+        : []
+
+            });
+
+    }
+
+}
+
+
+/* =========================================
+   REZEPT NICHT GEFUNDEN
+========================================= */
+
+if (!recipe) {
+
+    container.innerHTML =
+        "<p style='text-align:center;'>Recipe not found</p>";
+
+}
+
+
+/* =========================================
+   REZEPT AUSGEBEN
+========================================= */
+
+else {
+
+    container.innerHTML = `
+
+        <div class="topbar">
+
+            <a
+    class="back"
+    id="backToRecipes"
+    href="${getBackUrl()}"
+>
+    ${
+        new URLSearchParams(window.location.search).get("from") === "ingredient finder"
+            ? "← Back to the ingredient finder"
+            : "← To the recipe collection"
+    }
+</a>
+
+        </div>
+
+
+        <div class="container">
+
+
+            <!-- HAUPTBILD -->
+
+            <img
+    class="hero-img"
+    src="../../${recipe.image}"
+    alt="${recipe.title} – KitchenBreeze"
+>
+
+
+            <!-- TITEL -->
+
+            <h1 class="title">
+                ${recipe.title}
+            </h1>
+
+<!-- RECIPE DESCRIPTION -->
+
+<p class="recipe-description">
+    ${recipe.description || ""}
+</p>
+          
+<!-- =================================
+     TIMES
+================================== -->
+
+<div class="time-row">
+
+    ${
+        recipe.time?.preparation
+            ? `
+                <div>
+                    Preparation<br>
+                    <strong>${recipe.time.preparation}</strong>
+                </div>
+              `
+            : ""
+    }
+
+    ${
+        recipe.time?.cooking
+            ? `
+                <div>
+                    Cooking<br>
+                    <strong>${recipe.time.cooking}</strong>
+                </div>
+              `
+            : ""
+    }
+
+    ${
+        recipe.time?.baking
+            ? `
+                <div>
+                    Baking<br>
+                    <strong>${recipe.time.baking}</strong>
+                </div>
+              `
+            : ""
+    }
+
+    ${
+        recipe.time?.rising
+            ? `
+                <div>
+                    Rising time<br>
+                    <strong>${recipe.time.rising}</strong>
+                </div>
+              `
+            : ""
+    }
+
+    ${
+        recipe.time?.resting
+            ? `
+                <div>
+                    Resting time<br>
+                    <strong>${recipe.time.resting}</strong>
+                </div>
+              `
+            : ""
+    }
+
+    ${
+        recipe.time?.cooling
+            ? `
+                <div>
+                    Cooling time<br>
+                    <strong>${recipe.time.cooling}</strong>
+                </div>
+              `
+            : ""
+    }
+
+    ${
+        recipe.time?.total
+            ? `
+                <div>
+                    Total time<br>
+                    <strong>${recipe.time.total}</strong>
+                </div>
+              `
+            : ""
+    }
+
+</div>
+
+           
+<!-- =================================
+     INFO
+================================== -->
+
+<div class="info-row">
+
+   <div>
+    Difficulty:
+    ${recipe.difficulty || ""}
+</div>
+
+</div>
+<!-- =================================
+     ZUTATEN
+================================== -->
+
+<div class="card">
+
+    <h2>Ingredients</h2>
+
+    ${renderPortionControl()}
+
+    <div id="ingredientContent">
+        ${renderIngredients()}
+    </div>
+
+</div>
+            <!-- =================================
+                 ZUBEREITUNG
+            ================================== -->
+
+            <div class="card">
+
+                <h2>
+                    Instructions
+                </h2>
+
+
+                ${
+                    Array.isArray(recipe.steps)
+
+                        ? recipe.steps
+
+                            .map(
+
+                                (step, i) => `
+
+                                    <div class="step">
+
+                                        <div
+                                            class="step-number"
+                                        >
+                                            ${i + 1}
+                                        </div>
+
+
+                                        <div
+                                            class="step-text"
+                                        >
+
+                                            <p>
+
+                                                ${
+                                                    typeof step === "string"
+                                                        ? step
+                                                        : step.text
+                                                }
+
+                                            </p>
+
+
+                                            ${
+                                                typeof step !== "string" &&
+                                                step.images &&
+                                                step.images.length
+
+                                                    ? `
+
+                                                        <div
+                                                            class="step-images"
+                                                            style="width:100%;"
+                                                        >
+
+                                                            ${
+                                                                step.images
+                                                                    .map(
+                                                                        image => `
+
+                                                                            <img
+                                                                                src="../../${image}"
+                                                                                class="step-image"
+                                                                                alt="${recipe.title} – Preparation step"
+                                                                            >
+
+                                                                        `
+                                                                    )
+                                                                    .join("")
+                                                            }
+
+                                                        </div>
+
+                                                      `
+
+                                                    : ""
+                                            }
+
+                                        </div>
+
+                                    </div>
+
+                                `
+
+                            )
+
+                            .join("")
+
+                        : ""
+
+                }
+
+            </div>
+
+
+            <!-- =================================
+                 TIPPS
+            ================================== -->
+
+            ${
+                recipe.tips &&
+                recipe.tips.length
+
+                    ? `
+
+                        <div class="card">
+
+                           <h2>
+    💡 Tips
+</h2>
+
+
+                            <ul>
+
+                                ${
+                                    recipe.tips
+                                        .map(
+                                            tip => `
+
+                                                <li>
+
+                                                    ${replaceRecipeLinks(
+                                                        tip
+                                                    )}
+
+                                                </li>
+
+                                            `
+                                        )
+                                        .join("")
+                                }
+
+                            </ul>
+
+                        </div>
+
+                      `
+
+                    : ""
+
+            }
+
+
+            <!-- =================================
+                 VERWANDTE REZEPTE
+            ================================== -->
+
+            <div class="related-section">
+
+                <h2>
+                     You might also like
+                </h2>
+
+
+                <div
+                    class="related-container"
+                    id="relatedRecipes"
+                ></div>
+
+            </div>
+
+
+        </div>
+
+    `;
+
+}
+
+/* =========================================
+   PORTIONSREGLER AKTIVIEREN
+========================================= */
+
+const portionMinus =
+    document.getElementById("portionMinus");
+
+const portionPlus =
+    document.getElementById("portionPlus");
+
+const portionValue =
+    document.getElementById("portionValue");
+
+
+function updatePortions() {
+
+    if (!portionValue) return;
+
+    portionValue.textContent = currentPortions;
+
+    // Zutaten aktualisieren
+    const ingredientContent =
+        document.getElementById("ingredientContent");
+
+    if (ingredientContent) {
+        ingredientContent.innerHTML = renderIngredients();
+    }
+
+    // Zubereitung aktualisieren
+    const stepTexts = document.querySelectorAll(".step-text p");
+
+    if (Array.isArray(recipe.steps)) {
+
+        recipe.steps.forEach((step, index) => {
+
+            if (!stepTexts[index]) return;
+
+            const originalText =
+                typeof step === "string" ? step : step.text;
+
+            stepTexts[index].innerHTML =
+                scaleStepText(originalText);
+
+        });
+
+    }
+
+}
+
+
+if (portionMinus) {
+
+    portionMinus.addEventListener("click", () => {
+
+        if (currentPortions > 1) {
+
+            currentPortions--;
+
+            updatePortions();
+
+        }
+
+    });
+
+}
+
+
+if (portionPlus) {
+
+    portionPlus.addEventListener("click", () => {
+
+        currentPortions++;
+
+        updatePortions();
+
+    });
+
+}
+/* =========================================
+   REZEPT-LINKS ERSETZEN
+========================================= */
+
+function replaceRecipeLinks(text) {
+
+    if (!text) {
+        return "";
+    }
+
+    return String(text).replace(
+        /\[\[(.*?)\|(.*?)\]\]/g,
+        (match, slug, title) => {
+
+            return `
+
+                <a href="${slug}.html">
+
+                    ${title}
+
+                </a>
+
+            `;
+
+        }
+    );
+
+}
+
+
+/* =========================================
+   FAVORITEN
+========================================= */
+
+const favoriteBtn =
+    document.getElementById(
+        "favoriteBtn"
+    );
+
+
+let favorites =
+    JSON.parse(
+        localStorage.getItem(
+            "favorites"
+        )
+    ) || [];
+
+
+function updateFavoriteButton() {
+
+    if (
+        !favoriteBtn ||
+        !recipe
+    ) {
+
+        return;
+
+    }
+
+
+    if (
+        favorites.includes(
+            recipe.id
+        )
+    ) {
+
+        favoriteBtn.innerHTML =
+            "❤️ Gespeichert";
+
+    }
+
+    else {
+
+        favoriteBtn.innerHTML =
+            "♡ Favorit";
+
+    }
+
+}
+
+
+if (favoriteBtn) {
+
+    favoriteBtn.onclick = function () {
+
+        if (
+            favorites.includes(
+                recipe.id
+            )
+        ) {
+
+            favorites =
+                favorites.filter(
+                    id =>
+                        id !== recipe.id
+                );
+
+        }
+
+        else {
+
+            favorites.push(
+                recipe.id
+            );
+
+        }
+
+
+        localStorage.setItem(
+            "favorites",
+            JSON.stringify(
+                favorites
+            )
+        );
+
+
+        updateFavoriteButton();
+
+    };
+
+}
+
+
+updateFavoriteButton();
+
+
+/* =========================================
+   ZUFÄLLIGE VERWANDTE REZEPTE
+========================================= */
+
+const relatedContainer =
+    document.getElementById("relatedRecipes");
+
+
+if (
+    recipe &&
+    relatedContainer &&
+    typeof RECIPES !== "undefined" &&
+    Array.isArray(RECIPES)
+) {
+
+    const candidates = RECIPES.filter(item =>
+        String(item.id) !== String(recipe.id)
+    );
+
+    const today =
+        new Date().toISOString().slice(0, 10);
+
+    const storageKey =
+        `kb-related-${recipe.id}-${today}`;
+
+    let selectedIds = [];
+
+    try {
+
+        selectedIds =
+            JSON.parse(localStorage.getItem(storageKey)) || [];
+
+    } catch (error) {
+
+        selectedIds = [];
+
+    }
+
+    let selectedRecipes = selectedIds
+        .map(id => candidates.find(item =>
+            String(item.id) === String(id)
+        ))
+        .filter(Boolean);
+
+    if (selectedRecipes.length !== 3) {
+
+        const shuffled = [...candidates];
+
+        for (let i = shuffled.length - 1; i > 0; i--) {
+
+            const j = Math.floor(Math.random() * (i + 1));
+
+            [shuffled[i], shuffled[j]] =
+                [shuffled[j], shuffled[i]];
+
+        }
+
+        selectedRecipes = shuffled.slice(0, 3);
+
+        try {
+
+            localStorage.setItem(
+                storageKey,
+                JSON.stringify(
+                    selectedRecipes.map(item => item.id)
+                )
+            );
+
+        } catch (error) {}
+
+    }
+
+    relatedContainer.innerHTML =
+        selectedRecipes.map(related => `
+
+            <a
+                class="related-card"
+                href="${createSlug(related.title)}.html"
+            >
+
+                <img
+                    src="../../${related.image}"
+                    alt="${related.title}"
+                >
+
+                <div class="related-content">
+
+                    <h3>${related.title}</h3>
+
+                    <p>${related.description || ""}</p>
+
+                </div>
+
+            </a>
+
+        `).join("");
+
+}
+
+/* =========================================
+   MENÜ
+========================================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const sideMenu = document.getElementById("sideMenu");
+const overlay = document.getElementById("overlay");
+
+if (menuBtn && sideMenu && overlay) {
+
+    menuBtn.addEventListener("click", () => {
+
+        const open = sideMenu.classList.toggle("open");
+
+        overlay.classList.toggle("show", open);
+
+        menuBtn.setAttribute("aria-expanded", String(open));
+
+    });
+
+    overlay.addEventListener("click", () => {
+
+        sideMenu.classList.remove("open");
+
+        overlay.classList.remove("show");
+
+        menuBtn.setAttribute("aria-expanded", "false");
+
+    });
+
+}
+
+</script>
+
+
+
+
+</body>
+
+</html>

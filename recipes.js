@@ -16515,15 +16515,6 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
 
     related: ["133", "27", "38"],
     portions: "12 Scheiben",
-portionScaling: {
-    type: "stacked",
-    piecesPerStack: 4,
-    stacksPerPan: 3,
-    baseWidthCm: 33,
-    baseLengthCm: 36,
-    scaleDimension: "length",
-    cutSpacingCm: 9
-},
     difficulty: "Einfach",
     rating: 4.6,
 

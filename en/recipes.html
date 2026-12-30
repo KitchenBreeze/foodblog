@@ -1,0 +1,1976 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+    name="description"
+    content="Explore all KitchenBreeze recipes – easy homemade recipes for cooking and baking."
+>
+
+<title>Recipes – KitchenBreeze</title>
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="facion.png"
+    >
+    <link
+    rel="stylesheet"
+    href="../home.css"
+>
+
+    <link
+        rel="stylesheet"
+        href="../rezepte.css"
+    >
+
+
+</head>
+
+
+<body>
+<button
+    class="home-menu-button right-menu-button"
+    id="menuBtn"
+    aria-label="Menü öffnen"
+    aria-controls="sideMenu"
+    aria-expanded="false"
+>
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+</button>
+
+<nav
+    class="home-side-menu right-side-menu"
+    id="sideMenu"
+    aria-label="Hauptnavigation"
+>
+
+    <div class="home-menu-logo">
+
+        <img
+            src="../images/logo1.png"
+            alt="KitchenBreeze"
+        >
+
+    </div>
+
+    <a href="index.html">
+        Startseite
+    </a>
+
+   <a href="recipes.html" class="active">Recipes</a>
+
+    <a href="zutatenfinder.html">
+        Zutatenfinder
+    </a>
+
+    <a href="favoriten.html">
+        Favoriten
+    </a>
+
+    <a href="wochenplan.html">
+        Wochenplan
+    </a>
+
+
+</nav>
+
+<!-- =========================================
+     ZURÜCK
+========================================= -->
+
+<div class="recipes-back">
+
+    <a href="index.html">
+        ← Zur Übersicht
+    </a>
+
+</div>
+
+
+<!-- =========================================
+     KOPF
+========================================= -->
+
+<header class="recipes-header">
+
+    <a
+        href="index.html"
+        class="recipes-logo"
+    >
+
+        <img
+            src="../images/logo1.png"
+            alt="KitchenBreeze"
+        >
+
+    </a>
+
+</header>
+
+
+<main>
+
+
+<!-- =========================================
+     TITEL
+========================================= -->
+
+<section class="recipes-hero">
+
+    <div class="recipes-hero-inner">
+
+        <h1>
+            Recipe Collection
+        </h1>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     SUCHE + FILTER
+========================================= -->
+
+<section class="recipes-tools">
+
+
+    <!-- SUCHE -->
+
+    <div class="recipes-search">
+
+        <span class="recipes-search-icon">
+            ⌕
+        </span>
+
+        <input
+            id="searchInput"
+            type="search"
+            placeholder="Search recipes ..."
+            autocomplete="off"
+            aria-label="Discover recipes"
+        >
+
+    </div>
+
+
+    <!-- FILTER -->
+
+    <div class="filter-container">
+
+        <button
+            class="filter-button"
+            id="filterBtn"
+            type="button"
+        >
+
+            Categories
+
+            <span>
+                ⌄
+            </span>
+
+        </button>
+
+
+        <div
+    class="filter-dropdown"
+    id="filterDropdown"
+>
+
+    <button
+        class="filter-item active"
+        data-cat="all"
+        type="button"
+    >
+        All
+    </button>
+
+
+    <!-- KOCHEN -->
+
+<button
+    class="filter-main-category"
+    type="button"
+    data-category-toggle="cooking"
+>
+    Cooking
+    <span>⌄</span>
+</button>
+
+<div
+    class="filter-subcategories"
+    id="category-cooking"
+>
+
+<button
+    class="filter-item"
+    data-cat="Cooking"
+    type="button"
+>
+    All cooking recipes
+</button>
+
+    <button class="filter-item" data-cat="Cooking|Pasta" type="button">
+        Pasta
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Rice" type="button">
+        Rice
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Soups & Stews" type="button">
+        Soups & Stews
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Salads" type="button">
+        Salads
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Side Dishes" type="button">
+        Side Dishes
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Spreads & Dips" type="button">
+        Spreads & Dips
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Snacks" type="button">
+        Snacks
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Sweet Main Courses" type="button">
+        Sweet Main Courses
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Desserts" type="button">
+        Desserts
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Main Courses" type="button">
+        Main Courses
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Oven Dishes" type="button">
+        Oven Dishes
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Meat" type="button">
+        Meat
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Fish" type="button">
+        Fish
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Vegetarian" type="button">
+        Vegetarian
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Vegan" type="button">
+        Vegan
+    </button>
+
+    <button class="filter-item" data-cat="Cooking|Airfryer" type="button">
+        Airfryer
+    </button>
+
+</div>
+
+
+<!-- BACKEN -->
+
+<button
+    class="filter-main-category"
+    type="button"
+    data-category-toggle="baking"
+>
+    Baking
+    <span>⌄</span>
+</button>
+
+<div
+    class="filter-subcategories"
+    id="category-baking"
+>
+<button
+    class="filter-item"
+    data-cat="Baking"
+    type="button"
+>
+    All baking recipes
+</button>
+    <button class="filter-item" data-cat="Baking|Snacks" type="button">
+        Snacks
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Mini Cakes" type="button">
+       Mini Cakes
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Biscuits" type="button">
+       Biscuits
+    </button>
+
+     <button class="filter-item" data-cat="Baking|Yeast" type="button">
+        Yeast
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Bread & Rolls" type="button">
+        Bread & Rolls
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Cakes" type="button">
+      Cakes
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Muffins" type="button">
+        Muffins
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Egg-Free" type="button">
+        Egg-Free
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Baked goods with toppings" type="button">
+        Baked goods with toppings
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Vegetarian" type="button">
+        Vegetarian
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Vegan" type="button">
+        Vegan
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Gluten-Free" type="button">
+        Gluten-Free
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Airfryer" type="button">
+        Airfryer
+    </button>
+
+    <button class="filter-item" data-cat="Baking|Overnight Fermentation" type="button">
+        Overnight Fermentation
+    </button>
+
+</div>
+
+<!-- FESTE -->
+
+<button
+    class="filter-main-category"
+    type="button"
+    data-category-toggle="celebrations"
+>
+    Celebrations
+    <span>⌄</span>
+</button>
+
+<div
+    class="filter-subcategories"
+    id="category-celebrations"
+>
+<button
+    class="filter-item"
+    data-cat="Celebrations"
+    type="button"
+>
+    All celebrations recipes
+</button>
+    <button class="filter-item" data-cat="Celebrations|Christmas" type="button">
+        Christmas
+    </button>
+
+    <button class="filter-item" data-cat="Celebrations|Easter" type="button">
+       Easter
+    </button>
+
+       <button class="filter-item" data-cat="Celebrations|Halloween" type="button">
+        Halloween
+    </button>
+
+      <button class="filter-item" data-cat="Celebrations|Vegetarian" type="button">
+        Vegetarian
+    </button>
+
+    <button class="filter-item" data-cat="Celebrations|Vegan" type="button">
+       Vegan
+    </button>
+
+
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     REZEPTE
+========================================= -->
+
+<section class="recipes-section">
+
+    <div
+        id="activeFilters"
+        class="active-filters"
+        aria-live="polite"
+    ></div>
+
+    <div
+        class="recipe-grid"
+        id="recipeGrid"
+    ></div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer class="recipes-footer">
+
+    <strong>
+        KitchenBreeze
+    </strong>
+
+    <p>
+        Homemade simply tastes better.
+    </p>
+
+    <p>
+        © 2026 KitchenBreeze – All rights reserved.
+    </p>
+
+</footer>
+
+
+<!-- =========================================
+     REZEPTE DATEN
+========================================= -->
+
+<script src="../recipes-en.js"></script>
+<script>
+const RECIPES = RECIPES_EN;
+</script>
+<script>
+
+
+/* =========================================
+   SLUG ERSTELLEN
+========================================= */
+
+function createSlug(title) {
+
+    return String(title || "")
+        .toLowerCase()
+        .replaceAll("ä", "ae")
+        .replaceAll("ö", "oe")
+        .replaceAll("ü", "ue")
+        .replaceAll("ß", "ss")
+        .replace(/[^a-z0-9\s-]/g, "")
+        .replace(/\s+/g, "-")
+        .replace(/-+/g, "-")
+        .replace(/^-|-$/g, "");
+
+}
+
+
+/* =========================================
+   ELEMENTE
+========================================= */
+
+const grid =
+    document.getElementById("recipeGrid");
+
+const searchInput =
+    document.getElementById("searchInput");
+
+const filterBtn =
+    document.getElementById("filterBtn");
+
+const filterDropdown =
+    document.getElementById("filterDropdown");
+
+const filterItems =
+    document.querySelectorAll(".filter-item");
+
+
+/* =========================================
+   RECIPES PRÜFEN
+========================================= */
+
+if (typeof RECIPES === "undefined") {
+
+    console.error(
+        "❌ RECIPES ist nicht geladen! recipes.js prüfen!"
+    );
+
+}
+
+
+/* =========================================
+   URL AUSLESEN
+========================================= */
+
+const urlParams = new URLSearchParams(
+    window.location.search
+);
+
+const urlCategories = urlParams.get("categories");
+
+let urlQuick = urlParams.get("quick") === "true";
+
+const urlSearch = urlParams.get("search") || "";
+
+const urlCategory = urlParams.get("category");
+
+const urlMain = urlParams.get("main");
+
+
+/* =========================================
+   AUS URL GELADENE KATEGORIEN
+========================================= */
+
+let selectedCategories = [];
+
+// Mehrere Kategorien aus der URL laden
+if (urlCategories) {
+
+    selectedCategories = urlCategories
+        .split(",")
+        .map(category => {
+            try {
+                return decodeURIComponent(category);
+            } catch {
+                return category;
+            }
+        })
+        .filter(Boolean);
+
+}
+
+// Einzelne Kategorie von einer Rezeptdetailseite laden
+else if (urlCategory) {
+
+    if (urlMain) {
+        selectedCategories = [
+            `${urlMain}|${urlCategory}`
+        ];
+    } else {
+        selectedCategories = [urlCategory];
+    }
+
+}
+
+// Standard: Alle Rezepte
+if (selectedCategories.length === 0) {
+
+    selectedCategories = ["all"];
+
+}
+
+
+/* =========================================
+   SUCHE AUS URL WIEDERHERSTELLEN
+========================================= */
+
+if (searchInput) {
+
+    searchInput.value = urlSearch;
+
+}
+
+/* =========================================
+   FILTER BUTTONS AKTUALISIEREN
+========================================= */
+
+function updateFilterButtons() {
+
+    filterItems.forEach(item => {
+
+        const category = item.dataset.cat;
+
+        item.classList.remove("active");
+
+        if (selectedCategories.includes(category)) {
+            item.classList.add("active");
+        }
+
+    });
+
+    if (selectedCategories.includes("all")) {
+
+        const allButton = document.querySelector(
+            '[data-cat="all"]'
+        );
+
+        if (allButton) {
+            allButton.classList.add("active");
+        }
+
+    }
+
+}
+/* =========================================
+   AKTIVE FILTER-CHIPS ANZEIGEN
+========================================= */
+
+function renderActiveFilters() {
+
+    const activeFilters = document.getElementById("activeFilters");
+
+    if (!activeFilters) return;
+
+    activeFilters.innerHTML = "";
+
+    const categories = selectedCategories.filter(
+        category => category !== "all"
+    );
+
+    categories.forEach(category => {
+
+        const item = [...filterItems].find(
+            filter => filter.dataset.cat === category
+        );
+
+        const label = item
+            ? item.textContent.trim()
+            : category.replace("|", " – ");
+
+        activeFilters.innerHTML += `
+            <span class="active-filter-chip">
+                ${label}
+                <button
+                    type="button"
+                    data-remove-category="${category}"
+                    aria-label="${label} entfernen"
+                >×</button>
+            </span>
+        `;
+    });
+
+    if (urlQuick) {
+
+        activeFilters.innerHTML += `
+            <span class="active-filter-chip">
+                Max. 45 Minuten
+                <button
+                    type="button"
+                    data-remove-quick="true"
+                    aria-label="Schnellfilter entfernen"
+                >×</button>
+            </span>
+        `;
+
+    }
+
+    if (categories.length > 0 || urlQuick) {
+
+        activeFilters.innerHTML += `
+            <button
+                type="button"
+                class="clear-all-filters"
+                data-clear-filters="true"
+            >
+                Alle Filter zurücksetzen
+            </button>
+        `;
+
+    }
+
+}
+/* =========================================
+   FILTER-CHIPS BEDIENEN
+========================================= */
+
+document.getElementById("activeFilters").addEventListener("click", event => {
+
+    const removeCategory = event.target.closest("[data-remove-category]");
+    const removeQuick = event.target.closest("[data-remove-quick]");
+    const clearFilters = event.target.closest("[data-clear-filters]");
+
+    if (removeCategory) {
+
+        const category = removeCategory.dataset.removeCategory;
+
+        selectedCategories = selectedCategories.filter(
+            item => item !== category
+        );
+
+        if (selectedCategories.length === 0) {
+            selectedCategories = ["all"];
+        }
+
+    }
+
+    if (removeQuick) {
+        urlQuick = false;
+    }
+
+    if (clearFilters) {
+        selectedCategories = ["all"];
+        urlQuick = false;
+    }
+
+    updateFilterButtons();
+    updateUrl();
+    render();
+
+});
+
+/* =========================================
+   URL AKTUALISIEREN
+========================================= */
+
+function updateUrl() {
+
+    const params = new URLSearchParams();
+
+    /* KATEGORIEN */
+
+    const categories = selectedCategories.filter(
+        category => category !== "all"
+    );
+
+    if (categories.length > 0) {
+
+        params.set(
+            "categories",
+            categories.join(",")
+        );
+
+    }
+
+    /* SCHNELLFILTER */
+
+    if (urlQuick) {
+
+        params.set(
+            "quick",
+            "true"
+        );
+
+    }
+
+    /* SUCHE */
+
+    const search = searchInput
+        ? searchInput.value.trim()
+        : "";
+
+    if (search) {
+
+        params.set(
+            "search",
+            search
+        );
+
+    }
+
+    /* URL SETZEN */
+
+    const query = params.toString();
+
+    const newUrl = query
+        ? `${window.location.pathname}?${query}`
+        : window.location.pathname;
+
+    window.history.replaceState(
+        {},
+        "",
+        newUrl
+    );
+
+}
+
+
+/* =========================================
+   FILTER MENÜ ÖFFNEN / SCHLIESSEN
+========================================= */
+
+if (
+    filterBtn &&
+    filterDropdown
+) {
+
+    filterBtn.addEventListener(
+        "click",
+        event => {
+
+            event.stopPropagation();
+
+            filterDropdown.classList.toggle(
+                "open"
+            );
+
+        }
+    );
+
+
+    document.addEventListener(
+        "click",
+        event => {
+
+            if (
+                !filterDropdown.contains(
+                    event.target
+                ) &&
+                event.target !== filterBtn
+            ) {
+
+                filterDropdown.classList.remove(
+                    "open"
+                );
+
+            }
+
+        }
+    );
+
+}
+/* =========================================
+   KATEGORIEN
+========================================= */
+
+filterItems.forEach(item => {
+
+
+    item.addEventListener(
+        "click",
+        () => {
+
+
+            const category =
+                item.dataset.cat;
+
+
+            /* =============================
+               ALLE
+            ============================= */
+
+            if (
+                category === "all"
+            ) {
+
+                selectedCategories = [
+                    "all"
+                ];
+
+                updateFilterButtons();
+
+                updateUrl();
+
+                render();
+
+                return;
+
+            }
+
+
+            /* =============================
+               ALLE ENTFERNEN
+            ============================= */
+
+            selectedCategories =
+                selectedCategories.filter(
+                    cat =>
+                        cat !== "all"
+                );
+
+
+            /* =============================
+               FILTER AN / AUS
+            ============================= */
+
+            if (
+                selectedCategories.includes(
+                    category
+                )
+            ) {
+
+                selectedCategories =
+                    selectedCategories.filter(
+                        cat =>
+                            cat !== category
+                    );
+
+            }
+
+            else {
+
+                selectedCategories.push(
+                    category
+                );
+
+            }
+
+
+            /* =============================
+               KEIN FILTER
+            ============================= */
+
+            if (
+                selectedCategories.length === 0
+            ) {
+
+                selectedCategories = [
+                    "all"
+                ];
+
+            }
+
+
+            updateFilterButtons();
+
+            updateUrl();
+
+            render();
+
+        }
+    );
+
+});
+
+
+/* =========================================
+   SUCHE
+========================================= */
+
+if (searchInput) {
+
+    searchInput.addEventListener(
+        "input",
+        () => {
+
+            updateUrl();
+
+            render();
+
+        }
+    );
+
+}
+
+
+/* =========================================
+   GESAMTZEIT IN MINUTEN
+========================================= */
+
+function getTotalMinutes(recipe) {
+
+
+    if (
+        !recipe ||
+        !recipe.time ||
+        !recipe.time.total
+    ) {
+
+        return Infinity;
+
+    }
+
+
+    const time =
+        String(
+            recipe.time.total
+        )
+        .toLowerCase()
+        .trim();
+
+
+    let minutes = 0;
+
+
+    /* =====================================
+       STUNDEN
+    ===================================== */
+
+    const hoursMatch =
+        time.match(
+           /stunden?|std\.?|hours?|hrs?\.?|h/i
+        );
+
+
+    if (hoursMatch) {
+
+        minutes +=
+            parseFloat(
+                hoursMatch[1]
+                    .replace(
+                        ",",
+                        "."
+                    )
+            ) * 60;
+
+    }
+
+
+    /* =====================================
+       MINUTEN
+    ===================================== */
+
+    const minutesMatch =
+        time.match(
+            /(\d+)\s*(?:minuten?|min\.?|m)/
+        );
+
+
+    if (minutesMatch) {
+
+        minutes +=
+            parseInt(
+                minutesMatch[1],
+                10
+            );
+
+    }
+
+
+    /* =====================================
+       NUR ZAHL
+    ===================================== */
+
+    if (
+        !hoursMatch &&
+        !minutesMatch
+    ) {
+
+        const numberOnly =
+            time.match(
+                /^\d+$/
+            );
+
+
+        if (numberOnly) {
+
+            minutes =
+                parseInt(
+                    numberOnly[0],
+                    10
+                );
+
+        }
+
+    }
+
+
+    return minutes || Infinity;
+
+}
+
+
+/* =========================================
+   ZUTATEN FÜR SUCHE
+========================================= */
+
+function getIngredientsText(recipe) {
+
+
+    if (
+        !recipe ||
+        !recipe.ingredients
+    ) {
+
+        return "";
+
+    }
+
+
+    /* =====================================
+       ARRAY
+    ===================================== */
+
+    if (
+        Array.isArray(
+            recipe.ingredients
+        )
+    ) {
+
+        return recipe.ingredients
+            .join(" ")
+            .toLowerCase();
+
+    }
+
+
+    /* =====================================
+       OBJEKT
+    ===================================== */
+
+    if (
+        typeof recipe.ingredients ===
+        "object"
+    ) {
+
+        return Object.values(
+            recipe.ingredients
+        )
+        .flat()
+        .join(" ")
+        .toLowerCase();
+
+    }
+
+
+    return String(
+        recipe.ingredients
+    ).toLowerCase();
+
+}
+
+
+/* =========================================
+   RENDER
+========================================= */
+
+function render() {
+
+
+    if (
+        typeof RECIPES ===
+        "undefined"
+    ) {
+
+        console.error(
+            "❌ RECIPES fehlt! recipes.js prüfen!"
+        );
+
+        return;
+
+    }
+
+
+    if (!grid) {
+
+        return;
+
+    }
+
+
+    const search =
+        searchInput
+            ? searchInput.value
+                .trim()
+                .toLowerCase()
+            : "";
+
+
+    /* =====================================
+       REZEPTE FILTERN
+    ===================================== */
+
+    let filtered =
+
+        RECIPES
+            .slice()
+
+
+            /* =============================
+               NEUESTE ZUERST
+            ============================= */
+
+            .sort(
+                (a, b) =>
+                    Number(b.id) -
+                    Number(a.id)
+            )
+
+
+/* =============================
+   KATEGORIEN
+============================= */
+
+.filter(recipe => {
+
+    if (
+        selectedCategories.includes("all") ||
+        selectedCategories.length === 0
+    ) {
+        return true;
+    }
+
+    const categories =
+        Array.isArray(recipe.category)
+            ? recipe.category
+            : [];
+
+    const selected = selectedCategories.map(
+        category => {
+
+            const parts = category.split("|");
+
+            return {
+                main: parts[0],
+                sub: parts[1] || null
+            };
+
+        }
+    );
+
+    const mainCategories = selected.filter(
+        item => !item.sub
+    );
+
+    const subCategories = selected.filter(
+        item => item.sub
+    );
+
+    const mainMatches =
+        mainCategories.length === 0 ||
+        mainCategories.some(
+            item => categories.includes(item.main)
+        );
+
+    // Diese Kategorien gelten als UND-Filter
+    const dietaryCategories = subCategories.filter(
+        item =>
+            ["Vegan", "Vegetarian", "Meat", "Fish", "Gluten-Free"]
+                .includes(item.sub)
+    );
+
+    // Alle anderen Unterkategorien gelten als ODER-Filter
+    const otherCategories = subCategories.filter(
+        item =>
+            !["Vegan", "Vegetarian", "Meat", "Fish", "Gluten-Free"]
+                .includes(item.sub)
+    );
+
+    const dietaryMatches =
+        dietaryCategories.every(
+            item =>
+                categories.includes(item.main) &&
+                categories.includes(item.sub)
+        );
+
+    const otherMatches =
+        otherCategories.length === 0 ||
+        otherCategories.some(
+            item =>
+                categories.includes(item.main) &&
+                categories.includes(item.sub)
+        );
+
+    return (
+        mainMatches &&
+        dietaryMatches &&
+        otherMatches
+    );
+
+})
+            /* =============================
+               SUCHE
+            ============================= */
+
+            .filter(recipe => {
+
+
+                if (!search) {
+
+                    return true;
+
+                }
+
+
+                const title =
+                    String(
+                        recipe.title ||
+                        ""
+                    )
+                    .toLowerCase();
+
+
+                const description =
+                    String(
+                        recipe.description ||
+                        ""
+                    )
+                    .toLowerCase();
+
+
+                const ingredients =
+                    getIngredientsText(
+                        recipe
+                    );
+
+
+                const category =
+                    Array.isArray(
+                        recipe.category
+                    )
+                        ? recipe.category
+                            .join(" ")
+                            .toLowerCase()
+                        : String(
+                            recipe.category ||
+                            ""
+                        ).toLowerCase();
+
+
+                return (
+
+                    title.includes(
+                        search
+                    )
+
+                    ||
+
+                    description.includes(
+                        search
+                    )
+
+                    ||
+
+                    ingredients.includes(
+                        search
+                    )
+
+                    ||
+
+                    category.includes(
+                        search
+                    )
+
+                );
+
+            });
+/* =============================
+   SCHNELLFILTER – MAX. 45 MINUTEN
+============================= */
+
+if (urlQuick) {
+
+    filtered = filtered.filter(
+        recipe =>
+            getTotalMinutes(recipe) <= 45
+    );
+
+}
+
+    /* =====================================
+       GRID LEEREN
+    ===================================== */
+
+    grid.innerHTML = "";
+
+
+    /* =====================================
+       REZEPTE AUSGEBEN
+    ===================================== */
+
+    filtered.forEach(recipe => {
+
+
+        /* =================================
+           PARAMETER FÜR REZEPTSEITE
+        ================================= */
+
+        const params =
+            new URLSearchParams();
+
+
+        /* ---------------------------------
+           KATEGORIEN
+        --------------------------------- */
+
+        const activeCategories =
+            selectedCategories.filter(
+                category =>
+                    category !== "all"
+            );
+
+
+        if (
+            activeCategories.length > 0
+        ) {
+
+            params.set(
+                "categories",
+                activeCategories
+                    .map(category =>
+                        encodeURIComponent(
+                            category
+                        )
+                    )
+                    .join(",")
+            );
+
+        }
+
+
+        /* ---------------------------------
+           SCHNELLFILTER
+        --------------------------------- */
+
+        if (urlQuick) {
+
+            params.set(
+                "quick",
+                "true"
+            );
+
+        }
+
+
+        /* ---------------------------------
+           SUCHE
+        --------------------------------- */
+
+        if (search) {
+
+            params.set(
+                "search",
+                search
+            );
+
+        }
+
+
+        /* =================================
+           REZEPT URL
+        ================================= */
+
+        let recipeUrl =
+            `recipes/${createSlug(
+                recipe.title
+            )}.html`;
+
+
+        const query =
+            params.toString();
+
+
+        if (query) {
+
+            recipeUrl +=
+                `?${query}`;
+
+        }
+
+
+/* =================================
+   REZEPTKARTE
+================================= */
+
+// Favoriten laden
+let favorites = [];
+
+try {
+
+    favorites = JSON.parse(
+        localStorage.getItem("kitchenBreezeFavorites") || "[]"
+    );
+
+    if (!Array.isArray(favorites)) {
+        favorites = [];
+    }
+
+    favorites = favorites.map(String);
+
+} catch (error) {
+
+    favorites = [];
+
+}
+
+
+// Rezeptkarte ausgeben
+grid.insertAdjacentHTML("beforeend", `
+
+    <div class="recipe-card">
+
+        <div class="recipe-card-image">
+
+            <a href="${recipeUrl}">
+
+                <img
+                    src="../${recipe.image}"
+                    alt="${recipe.title}"
+                    loading="lazy"
+                >
+
+            </a>
+
+            <button
+                class="favorite-button ${favorites.includes(String(recipe.id)) ? "is-favorite" : ""}"
+                data-favorite-id="${recipe.id}"
+                aria-label="${favorites.includes(String(recipe.id)) ? "Aus Favoriten entfernen" : "Als Favorit markieren"}"
+                aria-pressed="${favorites.includes(String(recipe.id))}"
+                type="button"
+            >
+                ${favorites.includes(String(recipe.id)) ? "♥" : "♡"}
+            </button>
+
+        </div>
+
+        <div class="recipe-card-content">
+
+            <a
+                href="${recipeUrl}"
+                class="recipe-card-title"
+            >
+
+                <h2>${recipe.title}</h2>
+
+            </a>
+
+        </div>
+
+    </div>
+
+`);
+
+    });
+    /* =====================================
+       KEINE ERGEBNISSE
+    ===================================== */
+
+    if (
+        !filtered.length
+    ) {
+
+
+        let message =
+            "Try another search or category.";
+
+
+        if (
+            urlQuick &&
+            !search
+        ) {
+
+            message =
+                "There are no recipes with a maximum total of 45 minutes.";
+
+        }
+
+
+        grid.innerHTML = `
+
+            <div
+                class="no-results"
+            >
+
+                <h2>
+                    No recipes found
+                </h2>
+
+                <p>
+                    ${message}
+                </p>
+
+            </div>
+
+        `;
+    
+    }
+    renderActiveFilters();
+}
+/* =========================================
+   FAVORITEN SPEICHERN UND UMSCHALTEN
+========================================= */
+
+if (grid) {
+
+    grid.addEventListener("click", function(event) {
+
+        const button = event.target.closest(".favorite-button");
+
+        // Nur reagieren, wenn ein Herz angeklickt wurde
+        if (!button) {
+            return;
+        }
+
+        // Verhindern, dass die Rezeptkarte geöffnet wird
+        event.preventDefault();
+        event.stopPropagation();
+
+        const recipeId = String(button.dataset.favoriteId);
+
+        // Gespeicherte Favoriten sicher laden
+        let favorites = [];
+
+        try {
+
+            favorites = JSON.parse(
+                localStorage.getItem("kitchenBreezeFavorites") || "[]"
+            );
+
+            if (!Array.isArray(favorites)) {
+                favorites = [];
+            }
+
+            favorites = favorites.map(String);
+
+        } catch (error) {
+
+            favorites = [];
+
+        }
+
+        // Favorit entfernen oder hinzufügen
+        if (favorites.includes(recipeId)) {
+
+            favorites = favorites.filter(
+                id => id !== recipeId
+            );
+
+        } else {
+
+            favorites.push(recipeId);
+
+        }
+
+        // Favoriten im Browser speichern
+        try {
+
+            localStorage.setItem(
+                "kitchenBreezeFavorites",
+                JSON.stringify(favorites)
+            );
+
+        } catch (error) {
+
+            console.error(
+                "Favorites couldn't be saved:",
+                error
+            );
+
+            return;
+
+        }
+
+        // Herz aktualisieren
+        const isFavorite = favorites.includes(recipeId);
+
+        button.classList.toggle(
+            "is-favorite",
+            isFavorite
+        );
+
+        button.textContent = isFavorite ? "♥" : "♡";
+
+        button.setAttribute(
+            "aria-pressed",
+            String(isFavorite)
+        );
+
+        button.setAttribute(
+            "aria-label",
+            isFavorite
+                ? "Aus Favoriten entfernen"
+                : "Als Favorit markieren"
+        );
+
+    });
+
+}
+
+/* =========================================
+   FILTER AUS URL AKTIVIEREN
+========================================= */
+
+updateFilterButtons();
+
+
+/* =========================================
+   START
+========================================= */
+
+render();
+
+
+</script>
+
+<script>
+/* =========================================
+   SCROLLPOSITION DER REZEPTSEITE MERKEN
+========================================= */
+
+const RECIPE_SCROLL_KEY =
+    "kitchenbreeze_recipe_scroll";
+
+
+/* =========================================
+   BROWSER-SCROLL-WIEDERHERSTELLUNG DEAKTIVIEREN
+========================================= */
+
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+
+/* =========================================
+   SCROLLPOSITION SPEICHERN
+========================================= */
+
+function saveRecipeScrollPosition() {
+
+    sessionStorage.setItem(
+        RECIPE_SCROLL_KEY,
+        String(window.scrollY)
+    );
+
+}
+
+
+/* =========================================
+   BEIM ÖFFNEN EINES REZEPTS SPEICHERN
+========================================= */
+
+document.addEventListener(
+    "click",
+    function(event) {
+
+    const recipeCard = event.target.closest(".recipe-card a");
+
+        if (!recipeCard) {
+            return;
+        }
+
+        saveRecipeScrollPosition();
+
+    }
+);
+
+
+/* =========================================
+   AUCH BEIM VERLASSEN SPEICHERN
+========================================= */
+
+window.addEventListener(
+    "pagehide",
+    saveRecipeScrollPosition
+);
+
+/* =========================================
+   POSITION BEIM ZURÜCKKEHREN HERSTELLEN
+========================================= */
+
+
+
+window.addEventListener("pageshow", function() {
+
+    const savedPosition =
+        sessionStorage.getItem(RECIPE_SCROLL_KEY);
+
+    if (savedPosition === null) {
+        return;
+    }
+
+    const position = Number(savedPosition);
+
+    let lastHeight = 0;
+    let unchangedChecks = 0;
+
+    function restoreScroll() {
+
+        const maxScroll =
+            document.documentElement.scrollHeight -
+            window.innerHeight;
+
+        if (maxScroll >= position) {
+            window.scrollTo(0, position);
+            return;
+        }
+
+        const currentHeight =
+            document.documentElement.scrollHeight;
+
+        if (currentHeight === lastHeight) {
+            unchangedChecks++;
+        } else {
+            unchangedChecks = 0;
+            lastHeight = currentHeight;
+        }
+
+        if (unchangedChecks >= 20) {
+            window.scrollTo(0, maxScroll);
+            return;
+        }
+
+        setTimeout(restoreScroll, 100);
+
+    }
+
+    restoreScroll();
+
+});
+
+
+
+</script>
+
+<script>
+
+/* =========================================
+   MENÜ
+========================================= */
+
+const menuBtn =
+    document.getElementById("menuBtn");
+
+const sideMenu =
+    document.getElementById("sideMenu");
+
+
+menuBtn.addEventListener(
+    "click",
+    (event) => {
+
+        event.stopPropagation();
+
+        sideMenu.classList.toggle("open");
+
+        const isOpen =
+            sideMenu.classList.contains("open");
+
+        menuBtn.setAttribute(
+            "aria-expanded",
+            isOpen
+        );
+
+    }
+);
+
+
+document.addEventListener(
+    "click",
+    (event) => {
+
+        if (
+            !sideMenu.contains(event.target) &&
+            !menuBtn.contains(event.target)
+        ) {
+
+            sideMenu.classList.remove("open");
+
+            menuBtn.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+
+<button
+    id="backToTop"
+    class="back-to-top"
+    aria-label="Up"
+>
+    ↑
+</button>
+
+<script>
+
+/* =========================================
+   ZURÜCK NACH OBEN
+========================================= */
+
+const backToTop =
+    document.getElementById("backToTop");
+
+
+window.addEventListener(
+    "scroll",
+    () => {
+
+        if (window.scrollY > 400) {
+
+            backToTop.style.display = "flex";
+
+        } else {
+
+            backToTop.style.display = "none";
+
+        }
+
+    }
+);
+
+
+backToTop.addEventListener(
+    "click",
+    () => {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    }
+);
+
+</script>
+
+
+<script>
+
+/* =========================================
+   KATEGORIE-MENÜ
+========================================= */
+
+const categoryButtons =
+    document.querySelectorAll(
+        "[data-category-toggle]"
+    );
+
+
+categoryButtons.forEach(
+    button => {
+
+        button.addEventListener(
+            "click",
+            () => {
+
+                const category =
+                    button.dataset.categoryToggle;
+
+                const subcategories =
+                    document.getElementById(
+                        "category-" + category
+                    );
+
+                if (subcategories) {
+
+                    subcategories.classList.toggle("open");
+
+                    button.classList.toggle("open");
+
+                }
+
+            }
+        );
+
+    }
+);
+
+</script>
+
+
+</body>
+
+</html>

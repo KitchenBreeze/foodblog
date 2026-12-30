@@ -16616,15 +16616,6 @@ const RECIPES = [
             "38"
         ],
         "portions": "12 Scheiben",
-        "portionScaling": {
-            "type": "stacked",
-            "piecesPerStack": 4,
-            "stacksPerPan": 3,
-            "baseWidthCm": 33,
-            "baseLengthCm": 36,
-            "scaleDimension": "length",
-            "cutSpacingCm": 9
-        },
         "difficulty": "Einfach",
         "rating": 4.6,
         "description": "Wattig-weicher Teig kombiniert mit einer würzigen Käse-Knoblauch-Füllung, umhüllt von einer goldbraunen, zart knusprigen Kruste. Ein himmlischer Genuss, egal ob warm oder kalt!",
@@ -18336,40 +18327,20 @@ function scaleStepText(text) {
         }
     );
 }
-
 function renderIngredientList(items) {
 
-    return `
-        <ul class="ingredient-list">
-
-            ${
-                items.map(ingredient => `
-
-                    <li>
-
-                        <label>
-
-                            <input type="checkbox">
-
-                            <span>
-                                ${replaceRecipeLinks(
-                                    scaleIngredient(ingredient)
-                                )}
-                            </span>
-
-                        </label>
-
-                    </li>
-
-                `).join("")
-            }
-
-        </ul>
-    `;
+    return (items || [])
+        .map(item => `
+            <li>
+                <label>
+                    <input type="checkbox">
+                    <span>${scaleIngredient(item)}</span>
+                </label>
+            </li>
+        `)
+        .join("");
 
 }
-
-
 function renderIngredients() {
 
     if (Array.isArray(recipe.ingredients)) {
@@ -18647,11 +18618,17 @@ else {
             >
 
 
-            <!-- TITEL -->
+           <!-- TITEL -->
 
-            <h1 class="title">
-                ${recipe.title}
-            </h1>
+<h1 class="title">
+    ${recipe.title}
+</h1>
+
+            <!-- REZEPTBESCHREIBUNG -->
+
+<p class="recipe-description">
+    ${recipe.description || ""}
+</p>
 
 
             <!-- =================================
@@ -18807,6 +18784,16 @@ else {
         ${recipe.difficulty || ""}
     </div>
 
+</div>
+
+<div class="buttons">
+    <button id="favoriteBtn" type="button">
+        ♡ Favorit
+    </button>
+
+    <button id="printBtn" type="button">
+        🖨 Drucken
+    </button>
 </div>
 <!-- =================================
      ZUTATEN
@@ -18974,7 +18961,7 @@ else {
             <div class="related-section">
 
                 <h2>
-                    ❤️ Das könnte dich auch interessieren
+                    Das könnte dich auch interessieren
                 </h2>
 
 
@@ -19099,7 +19086,13 @@ function replaceRecipeLinks(text) {
 
 }
 
+const printBtn = document.getElementById("printBtn");
 
+if (printBtn) {
+    printBtn.addEventListener("click", () => {
+        window.print();
+    });
+}
 /* =========================================
    FAVORITEN
 ========================================= */

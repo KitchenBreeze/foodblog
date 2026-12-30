@@ -536,7 +536,7 @@ button:hover {
         Home
     </a>
 
-    <a href="../rezepte.html">
+    <a href="../recipes.html">
         Recipes
     </a>
 
@@ -548,7 +548,7 @@ button:hover {
     Favorites
 </a>
 
-<a href="../../wochenplan.html">
+<a href="../../weekly-planner.html">
     Weekly Planner
 </a>
 
@@ -16868,7 +16868,7 @@ function getBackUrl() {
     const params = new URLSearchParams(window.location.search);
 
     // INGREDIENT FINDER
-    if (params.get("from") === "zutatenfinder") {
+    if (params.get("from") === "ingredient finder") {
         return "../ingredient-finder.html";
     }
 
@@ -16890,8 +16890,8 @@ function getBackUrl() {
     const query = backParams.toString();
 
     return query
-        ? "../rezepte.html?" + query
-        : "../rezepte.html";
+        ? "../recipes.html?" + query
+        : "../recipes.html";
 }
 
 

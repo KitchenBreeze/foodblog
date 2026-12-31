@@ -250,16 +250,7 @@ button:hover {
     height: 18px;
     accent-color: white;
 }
-.ingredient-list,
-.ingredient-list li {
-    list-style: none !important;
-    padding-left: 0 !important;
-    margin-left: 0 !important;
-}
 
-.ingredient-list li::marker {
-    content: "";
-}
 /* STEPS */
 
 .step {
@@ -326,7 +317,6 @@ button:hover {
         margin-bottom: 20px;
         page-break-after: avoid;
     }
-
     /* HAUPTBILD */
 
     .hero-img {
@@ -455,10 +445,8 @@ button:hover {
         margin-top: 60px;
     }
 
-
 }
 
-/* Kategorien auf der Rezeptseite */
 
 /* Kategorien auf der Rezeptseite */
 
@@ -489,6 +477,19 @@ button:hover {
     gap: 8px;
     margin: 8px auto 0;
 }
+
+.recipe-category-tag {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--kb-border);
+    border-radius: 20px;
+    background: var(--kb-card);
+    color: var(--kb-text);
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
 .recipe-category-tag:hover {
     background: #e9e2d8;
 }

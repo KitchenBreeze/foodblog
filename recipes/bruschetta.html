@@ -169,6 +169,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    line-height: 1;
 }
 
 .portion-control button:hover {
@@ -249,7 +250,16 @@ button:hover {
     height: 18px;
     accent-color: white;
 }
+.ingredient-list,
+.ingredient-list li {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
 
+.ingredient-list li::marker {
+    content: "";
+}
 /* STEPS */
 
 .step {
@@ -316,7 +326,27 @@ button:hover {
         margin-bottom: 20px;
         page-break-after: avoid;
     }
+.recipe-description {
+    text-align: center;
+    margin: 25px auto;
+    width: 100%;
+    max-width: 800px;
+    display: block;
+}
+.recipe-description p {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
 
+.recipe-category-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
     /* HAUPTBILD */
 
     .hero-img {
@@ -2978,13 +3008,13 @@ const RECIPES = [
                 "text": "Den Teig wieder abdecken, weitere 30 Minuten ruhen lassen, dann das Dehnen und Falten wiederholen, wieder abdecken und für ca. 14–18 Stunden in den Kühlschrank stellen."
             },
             {
-                "text": "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+                "text": "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben <i>(Wenn du mehr als eins machst, den Teig jetzt in Portionen à ca. 432g teilen und mit jeder Portion wie folgt weiterarbeiten)</i>, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
                 "images": [
                     "images/baguette-teig1.jpeg"
                 ]
             },
             {
-                "text": "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht gut zudrücken.",
+                "text": "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht rundherum gut zudrücken.",
                 "images": [
                     "images/baguette-teig2.jpeg",
                     "images/baguette-teig3.jpeg",
@@ -17280,7 +17310,7 @@ const RECIPES = [
                 "text": "Den Teig wieder abdecken, weitere 30 Minuten ruhen lassen, dann das Dehnen und Falten wiederholen, wieder abdecken und für ca. 14–18 Stunden in den Kühlschrank stellen."
             },
             {
-                "text": "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+                "text": "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben <i>(Wenn du mehr als eins machst, den Teig jetzt in Portionen à ca. 432g teilen und mit jeder Portion wie folgt weiterarbeiten)</i>, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
                 "images": [
                     "images/baguette-teig1.jpeg"
                 ]
@@ -18777,6 +18807,46 @@ else {
 
 </div>
 
+<div class="recipe-categories">
+    <div class="recipe-category-tags">
+        ${(Array.isArray(recipe.category) ? recipe.category : [])
+            .map(category => {
+                const cooking = [
+                    "Pasta", "Reis", "Suppen & Eintöpfe",
+                    "Salate", "Beilagen", "Aufstriche & Dips",
+                    "Snacks", "süße Hauptgerichte", "Desserts",
+                    "Pfannengerichte", "Hauptgerichte",
+                    "Ofengerichte", "Fleisch", "Fisch",
+                    "Vegetarisch", "Vegan", "Airfryer"
+                ];
+
+                const baking = [
+                    "Teilchen", "Kekse", "Hefe",
+                    "Brot & Brötchen", "Kuchen & Torten",
+                    "Muffins", "ohne Ei", "Belegte Backwaren",
+                    "Glutenfrei", "Übernachtgare"
+                ];
+
+                const celebrations = [
+                    "Weihnachten", "Ostern", "Halloween"
+                ];
+
+                let main = "";
+
+                if (cooking.includes(category)) main = "Kochen";
+                else if (baking.includes(category)) main = "Backen";
+                else if (celebrations.includes(category)) main = "Feste";
+                else if (["Kochen", "Backen", "Feste"].includes(category)) main = category;
+                else return "";
+
+                const url = `../rezepte.html?category=${encodeURIComponent(category)}&main=${encodeURIComponent(main)}`;
+
+                return `<a class="recipe-category-tag" href="${url}">${category}</a>`;
+            })
+            .join("")}
+    </div>
+</div>
+
 <div class="buttons">
     <button id="favoriteBtn" type="button">
         ♡ Favorit
@@ -18785,6 +18855,7 @@ else {
     <button id="printBtn" type="button">
         🖨 Drucken
     </button>
+</div>
 </div>
 <!-- =================================
      ZUTATEN

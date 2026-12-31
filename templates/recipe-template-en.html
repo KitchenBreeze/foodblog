@@ -169,6 +169,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    line-height: 1;
 }
 
 .portion-control button:hover {
@@ -316,7 +317,10 @@ button:hover {
         margin-bottom: 20px;
         page-break-after: avoid;
     }
-
+.recipe-description {
+    text-align: center;
+    margin: 25px auto;
+}
     /* HAUPTBILD */
 
     .hero-img {
@@ -863,9 +867,7 @@ function renderIngredientList(items) {
                             <input type="checkbox">
 
                             <span>
-                                ${replaceRecipeLinks(
-                                    scaleIngredient(ingredient)
-                                )}
+                                ${replaceRecipeLinks(ingredient)}
                             </span>
 
                         </label>
@@ -1230,8 +1232,46 @@ else {
    <div>
     Difficulty:
     ${recipe.difficulty || ""}
+   </div>
+
 </div>
 
+<div class="recipe-categories">
+    <div class="recipe-category-tags">
+        ${(Array.isArray(recipe.category) ? recipe.category : [])
+            .map(category => {
+                let main = "";
+
+                if (["Pasta", "Rice", "Soups & Stews", "Salads", "Side Dishes", "Spreads & Dips", "Snacks", "Sweet Main Courses", "Desserts", "Main Courses", "Oven Dishes", "Meat", "Fish", "Vegetarian", "Vegan", "Airfryer"].includes(category)) {
+                    main = "Cooking";
+                } else if (["Mini Cakes", "Biscuits", "Yeast", "Bread & Rolls", "Cakes", "Muffins", "Egg-Free", "Baked goods with toppings", "Gluten-Free", "Overnight Fermentation"].includes(category)) {
+                    main = "Baking";
+                } else if (["Christmas", "Easter", "Halloween"].includes(category)) {
+                    main = "Celebrations";
+                } else {
+                    return "";
+                }
+
+                const filterCategory = category === main
+                    ? main
+                    : `${main}|${category}`;
+
+                const url = `../recipes.html?category=${encodeURIComponent(category)}&main=${encodeURIComponent(main)}`;
+
+                return `<a class="recipe-category-tag" href="${url}">${category}</a>`;
+            })
+            .join("")}
+    </div>
+</div>
+
+<div class="buttons">
+    <button id="favoriteBtn" type="button">
+        ♡ Favorite
+    </button>
+
+    <button id="printBtn" type="button">
+        🖨 Print
+    </button>
 </div>
 <!-- =================================
      ZUTATEN
@@ -1524,7 +1564,13 @@ function replaceRecipeLinks(text) {
 
 }
 
+const printBtn = document.getElementById("printBtn");
 
+if (printBtn) {
+    printBtn.addEventListener("click", () => {
+        window.print();
+    });
+}
 /* =========================================
    FAVORITEN
 ========================================= */

@@ -20,7 +20,7 @@ const RECIPES_EN = [
         "best Spaghetti Aglio e Olio recipe"
     ],
 
-    category: ["Pasta", "Main Dishes", "Cooking", "Vegetarian", "Vegan"],
+    category: ["Pasta", "Main Courses", "Cooking", "Vegetarian", "Vegan"],
     image: "images/spaghetti-aglio-e-olio.jpeg",
     time: {
         preparation: "5 min",
@@ -81,7 +81,7 @@ const RECIPES_EN = [
         "savory pineapple salad",
         "salad with goat cheese and bacon"
     ],
-    category: ["Salads", "Main Dishes", "Cooking"],
+    category: ["Salads", "Main Courses", "Cooking"],
     image: "images/ananassalat.jpeg",
     time: {
         preparation: "45 min",
@@ -292,7 +292,7 @@ const RECIPES_EN = [
         "easy dinner",
         "easy vegetable recipes"
     ],
-    category: ["Vegetarian", "Vegan", "Rice", "Main Dishes", "Cooking"],
+    category: ["Vegetarian", "Vegan", "Rice", "Main Courses", "Cooking"],
     image: "images/Asianstyle-Pilz-Brokkoli-Pfanne.jpeg",
     time: {
         preparation: "22 min",
@@ -481,7 +481,7 @@ const RECIPES_EN = [
     tips: [
         "For a quicker version, bake the diced potatoes in the oven on the highest grill setting, on the top rack, for about 15 minutes. Turn them once after about 10 minutes."
     ],
-    category: ["Salads", "Vegetarian", "Main Dishes", "Cooking"],
+    category: ["Salads", "Vegetarian", "Main Courses", "Cooking"],
     image: "images/blauschimmelkäsesalat.jpg",
     time: {
         preparation: "45 min",
@@ -560,7 +560,7 @@ const RECIPES_EN = [
         "easy salad recipes",
         "filling salad"
     ],
-    category: ["Salads", "Main Dishes", "Cooking"],
+    category: ["Salads", "Main Courses", "Cooking"],
     image: "images/Crispy-Chicken-Salad.jpeg",
     time: {
         preparation: "40 min",
@@ -678,7 +678,7 @@ const RECIPES_EN = [
     tips: [
         "For an extra quick version, you can also bake the toasts in the oven on the highest grill setting, on the top rack, for about 2–5 minutes. <i>(Keep an eye on them – they can burn quickly!)</i>"
     ],
-    category: ["Oven Dishes", "Main Dishes", "Cooking", "Baking", "Baked goods with toppings"],
+    category: ["Oven Dishes", "Main Courses", "Cooking", "Baking", "Baked goods with toppings"],
     image: "images/Karlsbader-Schnitte.jpeg",
     time: {
         preparation: "5 min",
@@ -810,7 +810,7 @@ const RECIPES_EN = [
         "easy recipes",
         "quick recipes"
     ],
-    category: ["Vegetarian", "Main Dishes", "Cooking"],
+    category: ["Vegetarian", "Main Courses", "Cooking"],
     image: "images/bohneneintopf.jpg",
     time: {
         preparation: "5 min",
@@ -887,7 +887,7 @@ const RECIPES_EN = [
         "If the soup is too thick, simply add a little more vegetable stock after blending.",
         "For an extra creamy texture, stir in a splash of cream before serving."
     ],
-    category: ["Soups & Stews", "Vegetarian", "Main Dishes", "Cooking"],
+    category: ["Soups & Stews", "Vegetarian", "Main Courses", "Cooking"],
     image: "images/brokkolisuppe.jpeg",
     time: {
         preparation: "10 min",
@@ -7116,7 +7116,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "French toast tastes amazing with chocolate spread, maple syrup, ice cream, berries ... the possibilities are endless. Simply serve it with anything you enjoy.",
         "French toast also tastes great the next day. Simply cover it with cling film once cooled and store it in the fridge. It then tastes a little like cheesecake."
     ],
-    category: ["Pan-fried dishes", "Vegetarian", "Sweet main courses", "Main courses", "Cooking"],
+    category: ["Pan-fried dishes", "Vegetarian", "Sweet main courses", "Main Courses", "Cooking"],
     image: "images/french-toast.jpeg",
     time: {
         preparation: "15 min",
@@ -7198,7 +7198,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "35-minute recipes",
         "summer salad"
     ],
-    category: ["Salads", "Vegan", "Vegetarian", "Main courses", "Cooking"],
+    category: ["Salads", "Vegan", "Vegetarian", "Main Courses", "Cooking"],
     image: "images/mexikanischer-salat.jpeg",
     time: {
         preparation: "15 min",
@@ -7378,7 +7378,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "35-minute recipes",
         "pumpkin pasta dishes"
     ],
-    category: ["Pasta", "Main courses", "Cooking"],
+    category: ["Pasta", "Main Courses", "Cooking"],
     image: "images/cremige-kürbispasta.jpeg",
     time: {
         preparation: "15 min",
@@ -7620,7 +7620,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
     tips: [
         "After 10 min of cooking, you can cut any large pieces of cauliflower into smaller pieces if necessary."
     ],
-    category: ["Vegetarian", "Vegan", "Rice", "Main courses", "Cooking"],
+    category: ["Vegetarian", "Vegan", "Rice", "Main Courses", "Cooking"],
     image: "images/blumenkohl-curry.jpeg",
     time: {
         preparation: "5 min",
@@ -7784,7 +7784,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "tarte flambée alternative",
         "savoury baking recipes"
     ],
-    category: ["Oven dishes", "Cooking", "Baked goods with toppings", "Baking", "Main courses", "Gluten-free"],
+    category: ["Oven dishes", "Cooking", "Baked goods with toppings", "Baking", "Main Courses", "Gluten-free"],
     image: "images/lowcarb-flammkuchen.jpeg",
     time: {
         preparation: "10 min",
@@ -7948,7 +7948,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "potato soup for the whole family",
         "easy lunch"
     ],
-    category: ["Soups & Stews", "Cooking", "Main courses"],
+    category: ["Soups & Stews", "Cooking", "Main Courses"],
     image: "images/kartoffelsuppe-mit-würstchen.jpeg",
     time: {
         preparation: "15 min",
@@ -8031,7 +8031,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "You can make delicious [[cracker|crackers]] with any leftover pastry.",
         "You can also prepare the pastry the day before or even 2 days in advance and store it in the fridge, wrapped in cling film."
     ],
-    category: ["Baking", "Baked goods with toppings", "Oven dishes", "Cooking", "Main courses"],
+    category: ["Baking", "Baked goods with toppings", "Oven dishes", "Cooking", "Main Courses"],
     image: "images/quiche-lorraine.jpeg",
     time: {
         preparation: "20 min",
@@ -8139,7 +8139,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "chilli con carne for a crowd",
         "chilli con carne with rice"
     ],
-    category: ["Pan-fried dishes", "Cooking", "Meat", "Main courses"],
+    category: ["Pan-fried dishes", "Cooking", "Meat", "Main Courses"],
     image: "images/schnelles-chilli-con-carne.jpeg",
     time: {
         cooking: "30 min",
@@ -8305,7 +8305,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "easy pizza recipes",
         "vegetarian pizza without eggs"
     ],
-    category: ["Baked goods with toppings", "Baking", "Egg-free", "Cooking", "Yeast", "Oven dishes", "Main courses", "Celebrations", "Halloween"],
+    category: ["Baked goods with toppings", "Baking", "Egg-free", "Cooking", "Yeast", "Oven dishes", "Main Courses", "Celebrations", "Halloween"],
     image: "images/wednesdaypizza.jpeg",
     time: {
         preparation: "34 min",

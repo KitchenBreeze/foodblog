@@ -2386,7 +2386,7 @@ const RECIPES_EN = [
         },
 
         {
-            text: "The next day, carefully transfer the dough onto a lightly floured work surface using a dough scraper. Dust it very lightly with flour and gently shape it into a rectangle measuring about 20 cm x 15 cm. <i>(The exact size isn't that important here. Just don't make it too large, otherwise you'll push out too much air unnecessarily. If in doubt, make it a little smaller. Be careful not to press out too much air!)</i>",
+            text: "The next day, carefully transfer the dough onto a lightly floured work surface using a dough scraper <i>(If you're making more than one, divide the dough into portions of approx. 432g each now and continue as follows with each portion.)</i>. Dust it very lightly with flour and gently shape it into a rectangle measuring about 20 cm x 15 cm. <i>(The exact size isn't that important here. Just don't make it too large, otherwise you'll push out too much air unnecessarily. If in doubt, make it a little smaller. Be careful not to press out too much air!)</i>",
             images: ["images/baguette-teig1.jpeg"]
         },
 
@@ -17112,7 +17112,7 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         },
 
         {
-            text: "The next day, carefully transfer the dough onto a lightly floured work surface using a dough scraper, dust with a tiny amount of flour and gently shape it into a rectangle measuring approx. 20 cm x 15 cm. <i>(The exact size isn't that important here. Just don't make it too large, otherwise you'll push out more air than necessary. When in doubt, make it a little smaller. Be careful not to press out too much air!)</i>",
+            text: "The next day, carefully transfer the dough onto a lightly floured work surface using a dough scraper <i>(If you're making more than one, divide the dough into portions of approx. 432g each now and continue as follows with each portion.)</i>, dust with a tiny amount of flour and gently shape it into a rectangle measuring approx. 20 cm x 15 cm. <i>(The exact size isn't that important here. Just don't make it too large, otherwise you'll push out more air than necessary. When in doubt, make it a little smaller. Be careful not to press out too much air!)</i>",
             images: ["images/baguette-teig1.jpeg"]
         },
 

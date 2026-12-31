@@ -2453,12 +2453,12 @@ const RECIPES = [
         },
 
         {
-            text: "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+            text: "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben <i>(Wenn du mehr als eins machst, den Teig jetzt in Portionen à ca. 432g teilen und mit jeder Portion wie folgt weiterarbeiten)</i>, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
             images: ["images/baguette-teig1.jpeg"]
         },
 
         {
-            text: "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht gut zudrücken.",
+            text: "Dann das untere Drittel des Teigs zur Mitte falten, das obere Drittel darüberklappen und die entstandene Naht rundherum gut zudrücken.",
             images: [
                 "images/baguette-teig2.jpeg",
                 "images/baguette-teig3.jpeg",
@@ -17216,7 +17216,7 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         },
 
         {
-            text: "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
+            text: "Am nächsten Tag den Teig mit einer Teigkarte vorsichtig auf eine leicht bemehlte Arbeitsfläche geben <i>(Wenn du mehr als eins machst, den Teig jetzt in Portionen à ca. 432g teilen und mit jeder Portion wie folgt weiterarbeiten)</i>, minimal mit Mehl bestäuben und zu einem ca. 20 cm x 15 cm großen Rechteck vorsichtig zurechtziehen. <i>(Die Größe ist hier nicht so entscheidend. Du solltest es nur nicht zu groß machen, da du sonst unnötig viel Luft herausdrückst. Im Zweifelsfall also lieber etwas kleiner machen. Dabei nicht zu viel Luft herausdrücken!)</i>",
             images: ["images/baguette-teig1.jpeg"]
         },
 

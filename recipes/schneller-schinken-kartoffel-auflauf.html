@@ -18352,16 +18352,33 @@ function scaleStepText(text) {
 }
 function renderIngredientList(items) {
 
-    return (items || [])
-        .map(item => `
-            <li>
-                <label>
-                    <input type="checkbox">
-                    <span>${scaleIngredient(item)}</span>
-                </label>
-            </li>
-        `)
-        .join("");
+    return `
+        <ul class="ingredient-list">
+
+            ${
+                (items || []).map(item => `
+
+                    <li>
+
+                        <label>
+
+                            <input type="checkbox">
+
+                            <span>
+                                ${replaceRecipeLinks(
+                                    scaleIngredient(item)
+                                )}
+                            </span>
+
+                        </label>
+
+                    </li>
+
+                `).join("")
+            }
+
+        </ul>
+    `;
 
 }
 function renderIngredients() {

@@ -9124,7 +9124,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
     },
 
     related: ["103", "109", "8"],
-    portions: "9 Stück",
+    portions: "8 Stück",
     difficulty: "Einfach",
     rating: 4.6,
 
@@ -9153,7 +9153,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         ],
 
         "Topping":[
-            "9g Stück Butter",
+            "10g Stück Butter",
             "35 g Zucker",
         ]
 
@@ -9175,15 +9175,15 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         },
 
         {
-            text: "In den nächsten 2 min nach und nach die Butter in kleinen Stücken hinzufügen. Daraufhin den Teig 2 min auf höchster Stufe und anschließend ca. 4 min auf mittlerer Stufe zu einem elastischen Teig kneten, bis er sich vom Schüsselrand löst."
+            text: "In den nächsten 2 min nach und nach die Butter in kleinen Stücken hinzufügen. Daraufhin den Teig 2 min auf höchster Stufe und anschließend ca. 4 min auf mittlerer Stufe zu einem glatten, elastischen Teig kneten, bis er sich vom Schüsselrand löst."
         },
 
         {
-            text: "Den Teig mit einem Löffel aus der Schüssel holen, mit geölten Händen zu einer Kugel formen, in eine geölte Schüssel geben, abdecken und bei Raumtemperatur ca. 60min im Ofen bei 30°C ruhen lassen, bis sich sein Volumen verdoppelt hat."
+            text: "Den Teig aus der Schüssel holen, mit geölten Händen zu einer Kugel formen, in eine geölte Schüssel geben, abdecken und ca. 60min im Ofen bei 30°C ruhen lassen, bis sich sein Volumen ungefähr verdoppelt hat."
         },
 
         {
-            text: "Dann den Teig auf eine leicht geölte Arbeitsfläche geben, in 9 Teile à ca. 66 g teilen, jedes Teil zu einer Kugel rundschleifen und auf ein mit Backpapier belegtes Backblech legen. Die Kugeln etwas flach drücken und im Ofen bei 30 Grad ca. 30 min abgedeckt ruhen lassen.",
+            text: "Dann den Teig auf eine leicht geölte Arbeitsfläche geben, in 8 Teile à ca. 65 g teilen, jedes Teil zu einer Kugel rundschleifen und auf ein mit Backpapier belegtes Backblech legen. Die Kugeln mit leichz geölten Händen gut flach drücken und im Ofen bei 30 Grad ca. 30 min abgedeckt ruhen lassen.",
             images: [
                 "images/Teigkugeln.jpeg",
                 "images/Teigkugelnplatt.jpeg"
@@ -9203,7 +9203,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         },
 
         {
-            text: "Die fertigen Krapfen vorsichtig mit einem Pfannenwender vom Backblech nehmen. Jeden Krapfen zuerst an der Oberfläche mit dem Butterstück einreiben und anschließend den Zucker mit einem kleinen Löffel gleichmäßig darüber streuen und gegebenenfalls mit dem Löffelrücken verteilen."
+            text: "Die fertigen Krapfen vorsichtig mit einem Pfannenwender vom Backblech nehmen. Jeden Krapfen zuerst vollständig mit dem Butterstück einreiben und anschließend den Zucker mit einem kleinen Löffel gleichmäßig darüber streuen und gegebenenfalls mit dem Löffelrücken verteilen."
         },
 
         {
@@ -14590,7 +14590,7 @@ steps: [
 },
 
 {
-    id: "160",
+    id: "196",
     title: "zartes Schoko-Spritzgebäck",
     seoTitle: "Schoko-Spritzgebäck – zarte Schokoladenkekse einfach backen",
     metaDescription: "Zartes Schoko-Spritzgebäck mit Kakao und Schokolade: Dieses einfache Rezept ergibt mürbe Schokoladenkekse mit feiner Kuvertüre – perfekt für Weihnachten!",

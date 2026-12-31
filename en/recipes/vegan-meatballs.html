@@ -169,6 +169,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    line-height: 1;
 }
 
 .portion-control button:hover {
@@ -316,7 +317,10 @@ button:hover {
         margin-bottom: 20px;
         page-break-after: avoid;
     }
-
+.recipe-description {
+    text-align: center;
+    margin: 25px auto;
+}
     /* HAUPTBILD */
 
     .hero-img {
@@ -692,7 +696,7 @@ const RECIPES = [
         ],
         "category": [
             "Pasta",
-            "Main Dishes",
+            "Main Courses",
             "Cooking",
             "Vegetarian",
             "Vegan"
@@ -749,7 +753,7 @@ const RECIPES = [
         ],
         "category": [
             "Salads",
-            "Main Dishes",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/ananassalat.jpeg",
@@ -944,7 +948,7 @@ const RECIPES = [
             "Vegetarian",
             "Vegan",
             "Rice",
-            "Main Dishes",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/Asianstyle-Pilz-Brokkoli-Pfanne.jpeg",
@@ -1127,7 +1131,7 @@ const RECIPES = [
         "category": [
             "Salads",
             "Vegetarian",
-            "Main Dishes",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/blauschimmelkäsesalat.jpg",
@@ -1202,7 +1206,7 @@ const RECIPES = [
         ],
         "category": [
             "Salads",
-            "Main Dishes",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/Crispy-Chicken-Salad.jpeg",
@@ -1310,7 +1314,7 @@ const RECIPES = [
         ],
         "category": [
             "Oven Dishes",
-            "Main Dishes",
+            "Main Courses",
             "Cooking",
             "Baking",
             "Baked goods with toppings"
@@ -1438,7 +1442,7 @@ const RECIPES = [
         ],
         "category": [
             "Vegetarian",
-            "Main Dishes",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/bohneneintopf.jpg",
@@ -1512,7 +1516,7 @@ const RECIPES = [
         "category": [
             "Soups & Stews",
             "Vegetarian",
-            "Main Dishes",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/brokkolisuppe.jpeg",
@@ -7505,7 +7509,7 @@ const RECIPES = [
             "Pan-fried dishes",
             "Vegetarian",
             "Sweet main courses",
-            "Main courses",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/french-toast.jpeg",
@@ -7582,7 +7586,7 @@ const RECIPES = [
             "Salads",
             "Vegan",
             "Vegetarian",
-            "Main courses",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/mexikanischer-salat.jpeg",
@@ -7746,7 +7750,7 @@ const RECIPES = [
         ],
         "category": [
             "Pasta",
-            "Main courses",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/cremige-kürbispasta.jpeg",
@@ -7972,7 +7976,7 @@ const RECIPES = [
             "Vegetarian",
             "Vegan",
             "Rice",
-            "Main courses",
+            "Main Courses",
             "Cooking"
         ],
         "image": "images/blumenkohl-curry.jpeg",
@@ -8125,7 +8129,7 @@ const RECIPES = [
             "Cooking",
             "Baked goods with toppings",
             "Baking",
-            "Main courses",
+            "Main Courses",
             "Gluten-free"
         ],
         "image": "images/lowcarb-flammkuchen.jpeg",
@@ -8275,7 +8279,7 @@ const RECIPES = [
         "category": [
             "Soups & Stews",
             "Cooking",
-            "Main courses"
+            "Main Courses"
         ],
         "image": "images/kartoffelsuppe-mit-würstchen.jpeg",
         "time": {
@@ -8353,7 +8357,7 @@ const RECIPES = [
             "Baked goods with toppings",
             "Oven dishes",
             "Cooking",
-            "Main courses"
+            "Main Courses"
         ],
         "image": "images/quiche-lorraine.jpeg",
         "time": {
@@ -8460,7 +8464,7 @@ const RECIPES = [
             "Pan-fried dishes",
             "Cooking",
             "Meat",
-            "Main courses"
+            "Main Courses"
         ],
         "image": "images/schnelles-chilli-con-carne.jpeg",
         "time": {
@@ -8616,7 +8620,7 @@ const RECIPES = [
             "Cooking",
             "Yeast",
             "Oven dishes",
-            "Main courses",
+            "Main Courses",
             "Celebrations",
             "Halloween"
         ],
@@ -18358,9 +18362,7 @@ function renderIngredientList(items) {
                             <input type="checkbox">
 
                             <span>
-                                ${replaceRecipeLinks(
-                                    scaleIngredient(ingredient)
-                                )}
+                                ${replaceRecipeLinks(ingredient)}
                             </span>
 
                         </label>
@@ -18725,8 +18727,46 @@ else {
    <div>
     Difficulty:
     ${recipe.difficulty || ""}
+   </div>
+
 </div>
 
+<div class="recipe-categories">
+    <div class="recipe-category-tags">
+        ${(Array.isArray(recipe.category) ? recipe.category : [])
+            .map(category => {
+                let main = "";
+
+                if (["Pasta", "Rice", "Soups & Stews", "Salads", "Side Dishes", "Spreads & Dips", "Snacks", "Sweet Main Courses", "Desserts", "Main Courses", "Oven Dishes", "Meat", "Fish", "Vegetarian", "Vegan", "Airfryer"].includes(category)) {
+                    main = "Cooking";
+                } else if (["Mini Cakes", "Biscuits", "Yeast", "Bread & Rolls", "Cakes", "Muffins", "Egg-Free", "Baked goods with toppings", "Gluten-Free", "Overnight Fermentation"].includes(category)) {
+                    main = "Baking";
+                } else if (["Christmas", "Easter", "Halloween"].includes(category)) {
+                    main = "Celebrations";
+                } else {
+                    return "";
+                }
+
+                const filterCategory = category === main
+                    ? main
+                    : `${main}|${category}`;
+
+                const url = `../recipes.html?category=${encodeURIComponent(category)}&main=${encodeURIComponent(main)}`;
+
+                return `<a class="recipe-category-tag" href="${url}">${category}</a>`;
+            })
+            .join("")}
+    </div>
+</div>
+
+<div class="buttons">
+    <button id="favoriteBtn" type="button">
+        ♡ Favorite
+    </button>
+
+    <button id="printBtn" type="button">
+        🖨 Print
+    </button>
 </div>
 <!-- =================================
      ZUTATEN
@@ -19019,7 +19059,13 @@ function replaceRecipeLinks(text) {
 
 }
 
+const printBtn = document.getElementById("printBtn");
 
+if (printBtn) {
+    printBtn.addEventListener("click", () => {
+        window.print();
+    });
+}
 /* =========================================
    FAVORITEN
 ========================================= */

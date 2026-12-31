@@ -327,25 +327,32 @@ button:hover {
         page-break-after: avoid;
     }
 .recipe-description {
-    text-align: center;
-    margin: 25px auto;
+    text-align: center !important;
+    margin: 25px auto !important;
     width: 100%;
     max-width: 800px;
     display: block;
 }
-.recipe-description p {
-    text-align: center;
-    margin-left: auto;
-    margin-right: auto;
-}
 
+.recipe-description p {
+    text-align: center !important;
+    width: 100%;
+    margin: 0 auto;
+}
+.recipe-categories {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
 .recipe-category-tags {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: center !important;
     align-items: center;
     gap: 8px;
-    margin-top: 8px;
+    margin: 8px auto 0;
+    width: 100%;
 }
     /* HAUPTBILD */
 
@@ -18855,8 +18862,7 @@ else {
     <button id="printBtn" type="button">
         🖨 Drucken
     </button>
-</div>
-</div>
+
 <!-- =================================
      ZUTATEN
 ================================== -->

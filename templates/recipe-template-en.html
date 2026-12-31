@@ -320,6 +320,23 @@ button:hover {
 .recipe-description {
     text-align: center;
     margin: 25px auto;
+    width: 100%;
+    max-width: 800px;
+    display: block;
+}
+.recipe-description p {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.recipe-category-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
 }
     /* HAUPTBILD */
 
@@ -798,10 +815,12 @@ function scaleIngredient(ingredient) {
         ? match[3] + formatMainAmount(secondAmount)
         : "";
 
+    // Scale weight and liquid amounts in parentheses.
+    // Amounts directly after "à" remain unchanged.
     remainder = remainder.replace(/\(([^)]*)\)/g, (bracket, content) => {
 
         const updated = content.replace(
-            /(\b(?:approx\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
+            /(?<!à\s)(\b(?:approx\.?\s*)?)(\d+(?:[.,]\d+)?)(\s*)(kg|g|ml|l)\b/gi,
             (full, prefix, number, space, unit) => {
 
                 let value = parseAmount(number) * factor;
@@ -824,10 +843,6 @@ function scaleIngredient(ingredient) {
 
     return match[1] + first + second + match[5] + remainder;
 }
-
-
-
-
 
 function scaleStepText(text) {
 
@@ -867,7 +882,9 @@ function renderIngredientList(items) {
                             <input type="checkbox">
 
                             <span>
-                                ${replaceRecipeLinks(ingredient)}
+                                ${replaceRecipeLinks(
+    scaleIngredient(ingredient)
+)}
                             </span>
 
                         </label>
@@ -1273,6 +1290,8 @@ else {
         🖨 Print
     </button>
 </div>
+</div>
+
 <!-- =================================
      ZUTATEN
 ================================== -->

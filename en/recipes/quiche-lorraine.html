@@ -541,23 +541,22 @@ button:hover {
     id="sideMenu"
     aria-label="Hauptnavigation"
 >
+<div class="home-menu-logo">
+    <img
+        src="../../images/logo1.png"
+        alt="KitchenBreeze"
+    >
+</div>
 
-    <div class="home-menu-logo">
-        <img
-            src="../../images/logo1.png"
-            alt="KitchenBreeze"
-        >
-    </div>
+<a href="../index.html">
+    Home
+</a>
 
-    <a href="../index.html">
-        Home
-    </a>
+<a href="../recipes.html">
+    Recipes
+</a>
 
-    <a href="../recipes.html">
-        Recipes
-    </a>
-
-   <a href="../ingredient-finder.html";">
+<a href="../ingredient-finder.html">
     Ingredient Finder
 </a>
 
@@ -577,7 +576,6 @@ button:hover {
 ></div>
 
 <div id="content"></div>
-
 
 <script>
 
@@ -612,7 +610,7 @@ const RECIPE_DATA = {
         "quiche for guests"
     ],
     "tips": [
-        "You can make delicious <a href=\"../homemade-crackers.html\">crackers</a> with any leftover pastry.",
+        "You can make delicious <a href=\"../hommade-crackers.html\">crackers</a> with any leftover pastry.",
         "You can also prepare the pastry the day before or even 2 days in advance and store it in the fridge, wrapped in cling film."
     ],
     "category": [
@@ -1429,7 +1427,7 @@ const RECIPES = [
         "description": "Crispy pretzels meet savory ham, sweet pineapple and melted Gouda cheese. This hearty Hawaiian-style snack is quick to prepare and perfect for when you're feeling a little hungry or want an easy dinner.",
         "ingredients": {
             "": [
-                "3 lye pretzels, approx. 80 g each <a href=\"../best-german-pretzels.html\">pretzel dough pieces</a> <i>(or 3 partially thawed frozen pretzels)</i>",
+                "3 lye pretzels, approx. 80 g each <a href=\"../the-best-german-pretzels.html\">pretzel dough pieces</a> <i>(or 3 partially thawed frozen pretzels)</i>",
                 "30 g cooked ham",
                 "50 g canned pineapple",
                 "120 g grated Gouda cheese (e.g. medium-aged)"
@@ -4701,7 +4699,7 @@ const RECIPES = [
             "easy pasta recipe"
         ],
         "tips": [
-            "You can use the leftover quark to bake super fluffy <a href=\"../fluffy-lucky-pigs-cookies.html\">lucky pig cookies</a>."
+            "You can use the leftover quark to bake super fluffy <a href=\"../fluffy-lucky-pig-cookies.html\">lucky pig cookies</a>."
         ],
         "category": [
             "Pasta",
@@ -7296,7 +7294,7 @@ const RECIPES = [
                 "Pepper"
             ],
             "Also": [
-                "<a href=\"../roestzwiebeln-aus-dem-arfryer.html\">Fried onions</a>"
+                "<a href=\"../crispy-fried-onions-in-the-air-fryer.html\">Fried onions</a>"
             ]
         },
         "steps": [
@@ -7561,7 +7559,7 @@ const RECIPES = [
             ],
             "Also": [
                 "105 g butter",
-                "10 thick slices of <a href=\"../brioche-mit-uebernachtgare.html\">brioche</a> <i>(approx. 2.5 cm thick)</i>"
+                "10 thick slices of <a href=\"../fluffy-brioche-with-overnight-fermentation.html\">brioche</a> <i>(approx. 2.5 cm thick)</i>"
             ]
         },
         "steps": [
@@ -8370,7 +8368,7 @@ const RECIPES = [
             "quiche for guests"
         ],
         "tips": [
-            "You can make delicious <a href=\"../homemade-crackers.html\">crackers</a> with any leftover pastry.",
+            "You can make delicious <a href=\"../hommade-crackers.html\">crackers</a> with any leftover pastry.",
             "You can also prepare the pastry the day before or even 2 days in advance and store it in the fridge, wrapped in cling film."
         ],
         "category": [
@@ -19646,13 +19644,9 @@ function replaceRecipeLinks(text) {
         (match, slug, title) => {
 
             return `
-
-                <a href="${slug}.html">
-
+                <a href="../recipes/${slug.trim()}.html">
                     ${title}
-
                 </a>
-
             `;
 
         }

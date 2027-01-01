@@ -771,7 +771,7 @@ const RECIPES_EN = [
     /* 🍽️ INGREDIENTS */
     ingredients: {
         "": [
-            "3 lye pretzels, approx. 80 g each [[best-german-pretzels|pretzel dough pieces]] <i>(or 3 partially thawed frozen pretzels)</i>",
+            "3 lye pretzels, approx. 80 g each [[the-best-german-pretzels|pretzel dough pieces]] <i>(or 3 partially thawed frozen pretzels)</i>",
             "30 g cooked ham",
             "50 g canned pineapple",
             "120 g grated Gouda cheese (e.g. medium-aged)"
@@ -3922,7 +3922,7 @@ const RECIPES_EN = [
         "salad for barbecues"
     ],
     tips: [
-        "Greek mini lagana bread goes perfectly with this salad: [[griechische-mini-lagana|Greek Mini Lagana]]."
+        "Greek mini lagana bread goes perfectly with this salad: [[greek-mini-lagana-bread|Greek Mini Lagana]]."
     ],
     category: ["Salads", "Vegetarian", "Main Courses", "Cooking"],
     image: "images/griechischer-Salat.jpg",
@@ -4090,7 +4090,7 @@ const RECIPES_EN = [
         "easy pasta recipe"
     ],
     tips: [
-        "You can use the leftover quark to bake super fluffy [[fluffy-lucky-pigs-cookies|lucky pig cookies]]."
+        "You can use the leftover quark to bake super fluffy [[fluffy-lucky-pig-cookies|lucky pig cookies]]."
     ],
     category: ["Pasta", "Meat", "Main Courses", "Cooking"],
     image: "images/hackbällchen-nudelpfanne.jpeg",
@@ -6876,7 +6876,7 @@ const RECIPES_EN = [
         ],
 
         "Also": [
-            "[[roestzwiebeln-aus-dem-arfryer|Fried onions]]"
+            "[[crispy-fried-onions-in-the-air-fryer|Fried onions]]"
         ]
 
     },
@@ -7147,7 +7147,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
 
         "Also": [
             "105 g butter",
-            "10 thick slices of [[brioche-mit-uebernachtgare|brioche]] <i>(approx. 2.5 cm thick)</i>"
+            "10 thick slices of [[fluffy-brioche-with-overnight-fermentation|brioche]] <i>(approx. 2.5 cm thick)</i>"
         ]
 
     },
@@ -7653,7 +7653,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         ],
 
         "Side dish": [
-            "6 servings [[kurkumareis||turmeric rice]]"
+            "6 servings [[turmeric-rice||turmeric rice]]"
         ]
 
     },
@@ -8028,7 +8028,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         "quiche for guests"
     ],
     tips: [
-        "You can make delicious [[cracker|crackers]] with any leftover pastry.",
+        "You can make delicious [[hommade-crackers|crackers]] with any leftover pastry.",
         "You can also prepare the pastry the day before or even 2 days in advance and store it in the fridge, wrapped in cling film."
     ],
     category: ["Baking", "Baked goods with toppings", "Oven dishes", "Cooking", "Main Courses"],

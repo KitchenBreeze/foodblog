@@ -541,23 +541,22 @@ button:hover {
     id="sideMenu"
     aria-label="Hauptnavigation"
 >
+<div class="home-menu-logo">
+    <img
+        src="../../images/logo1.png"
+        alt="KitchenBreeze"
+    >
+</div>
 
-    <div class="home-menu-logo">
-        <img
-            src="../../images/logo1.png"
-            alt="KitchenBreeze"
-        >
-    </div>
+<a href="../index.html">
+    Home
+</a>
 
-    <a href="../index.html">
-        Home
-    </a>
+<a href="../recipes.html">
+    Recipes
+</a>
 
-    <a href="../recipes.html">
-        Recipes
-    </a>
-
-   <a href="../ingredient-finder.html";">
+<a href="../ingredient-finder.html">
     Ingredient Finder
 </a>
 
@@ -577,7 +576,6 @@ button:hover {
 ></div>
 
 <div id="content"></div>
-
 <!-- RECIPE_DATA -->
 
 <script>
@@ -1565,13 +1563,9 @@ function replaceRecipeLinks(text) {
         (match, slug, title) => {
 
             return `
-
-                <a href="${slug}.html">
-
+                <a href="../recipes/${slug.trim()}.html">
                     ${title}
-
                 </a>
-
             `;
 
         }

@@ -2400,7 +2400,7 @@ const RECIPES_EN = [
         },
 
         {
-            text: "Then, starting from the center, roll the dough evenly with your hands into a log about 35–40 cm long <i>(optionally with slightly tapered ends)</i>.",
+            text: "Then, starting from the center, roll the dough evenly with your hands into a log about 40 cm long <i>(optionally with slightly tapered ends)</i>.",
             images: ["images/baguette-teig5.jpeg"]
         },
 
@@ -9084,7 +9084,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         },
 
         {
-            text: "Then place the dough on a lightly greased work surface, divide it into 8 pieces of approx. 65 g each, shape each piece into a smooth ball and place on a baking tray lined with baking paper. Flatten the balls properly and leave to rest covered in the oven at 30 degrees for approx. 30 min.",
+            text: "Then place the dough on a lightly greased work surface, divide it into 8 pieces of approx. 65 g each, shape each piece into a smooth ball and place on a baking tray lined with baking paper. Flatten the balls a little and leave to rest covered in the oven at 30 degrees for approx. 30 min.",
             images: [
                 "images/Teigkugeln.jpeg",
                 "images/Teigkugelnplatt.jpeg"
@@ -17844,6 +17844,122 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
         "Then gradually stir a little pasta water into the sauce until it reaches the desired consistency <i>(approx. 20 tbsp)</i>.",
 
         "Mix the sauce with the pasta and serve."
+    ]
+},
+
+{
+    id: "197",
+    title: "Creamy Vegan Zucchini Pasta",
+    seoTitle: "Creamy Vegan Zucchini Pasta – Easy Dairy-Free Recipe",
+    metaDescription: "This creamy vegan zucchini pasta is made without any cream and features a flavorful, slowly simmered zucchini sauce. Simple, delicious, and perfect for an easy lunch or dinner.",
+    keywords: [
+        "vegan zucchini pasta",
+        "creamy zucchini pasta",
+        "zucchini pasta vegan",
+        "vegan pasta with zucchini",
+        "pasta with zucchini sauce",
+        "creamy vegan pasta",
+        "vegan pasta sauce",
+        "vegan sauce without cream",
+        "zucchini noodles with sauce",
+        "pasta with garlic and zucchini",
+        "zucchini sauce for pasta",
+        "easy vegan pasta",
+        "simple vegan pasta recipe",
+        "quick vegan pasta",
+        "homemade vegan pasta",
+        "fusilli with zucchini",
+        "creamy pasta without cream",
+        "pasta with zucchini and garlic",
+        "easy vegan pasta dish"
+    ],
+    category: ["Cooking", "Pasta", "Vegetarian", "Vegan"],
+    image: "images/cremige-vegane-zucchini-pasta.jpeg",
+    time: {
+        preparation: "15 min",
+        cooking: "1 hr 45 min",
+        total: "2 hr"
+    },
+    related: ["31", "183", "11"],
+    portions: "5 servings",
+    difficulty: "Easy",
+    rating: 4.6,
+    description: "This creamy vegan zucchini pasta features a flavorful zucchini sauce that is slowly simmered to perfection. The long cooking time makes the zucchini wonderfully soft, creating a rich and creamy sauce without any cream. An easy and delicious pasta dish that the whole family will love.",
+
+    /* 🍽️ INGREDIENTS */
+    ingredients: {
+        "Sauce": [
+            "1.2 kg zucchini",
+            "1 large white onion <i>(approx. 140 g)</i>",
+            "3 large garlic cloves",
+            "3 tbsp olive oil",
+            "1/2 tsp salt",
+            "Pepper"
+        ],
+        "For serving": [
+            "500 g fusilli",
+            "<i>vegan</i> Parmesan"
+        ]
+    },
+
+    /* 👨‍🍳 INSTRUCTIONS */
+    steps: [
+        {
+            text: "Trim the ends off the zucchini, quarter them lengthwise, and cut them into thin slices.",
+            images: ["images/cremige-vegane-zucchini-pasta-schneiden.jpeg"],
+        },
+
+        {
+            text: "Peel and finely chop the onion and garlic."
+        },
+
+        {
+            text: "Next, heat the olive oil in a pot. Add the onion and sauté over high heat for about 4 minutes, stirring occasionally, until golden brown."
+        },
+
+        {
+            text: "Add the garlic and sauté briefly until fragrant."
+        },
+
+        {
+            text: "Add the zucchini, season with salt and pepper, and sauté over high heat for about 4 minutes, stirring occasionally, until they start to brown slightly and release some of their liquid."
+        },
+
+        {
+            text: "Reduce the heat to low and let the zucchini simmer gently, covered, for 30 minutes."
+        },
+
+        {
+            text: "Then stir well, bring the mixture back to a boil, and let it simmer gently for another 30 minutes with the lid on."
+        },
+
+        {
+            text: "Stir well again, bring to a boil, and simmer gently for another 15 minutes with the lid on."
+        },
+
+        {
+            text: "Stir well once more and continue simmering gently with the lid on."
+        },
+
+        {
+            text: "Meanwhile, bring a pot of salted water to a boil."
+        },
+
+        {
+            text: "Once the water is boiling, remove the lid from the zucchini pot and increase the heat to medium-high."
+        },
+
+        {
+            text: "Add the pasta to the boiling salted water and cook according to the package instructions."
+        },
+
+        {
+            text: "While the pasta is cooking, continue simmering the sauce over high heat, stirring occasionally, until it thickens slightly."
+        },
+
+        {
+            text: "Once the pasta is cooked, drain it, stir it directly into the sauce, and remove the pot from the heat. Serve with <i>(vegan Parmesan)</i>, if desired."
+        },
     ]
 },
 ];

@@ -2467,7 +2467,7 @@ const RECIPES = [
         },
 
         {
-            text: "Dann den Teigstrang von der Mitte her gleichmäßig mit den Händen zu einem ca. 35–40 cm langen Strang <i>(optional mit leicht spitz zulaufenden Enden)</i> ausrollen.",
+            text: "Dann den Teigstrang von der Mitte her gleichmäßig mit den Händen zu einem ca. 40 cm langen Strang <i>(optional mit leicht spitz zulaufenden Enden)</i> ausrollen.",
             images: ["images/baguette-teig5.jpeg"]
         },
 
@@ -2486,7 +2486,6 @@ const RECIPES = [
 
         {
             text: "Dann das Baguette aus dem Ofen nehmen und noch mindestens 5 Minuten auf einem Gitterrost abkühlen lassen.",
-            images: ["images/baguette-fertig.jpeg"]
         }
     ]
 },
@@ -9085,7 +9084,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
 
 {
     id: "105",
-    title: "Krapfen mit Pflaumenmus",
+    title: "Ofenkrapfen mit Pflaumenmus",
      seoTitle: "Krapfen mit Pflaumenmus ohne Ei – fluffig und aus dem Ofen",
     metaDescription:"Fluffige Krapfen mit fruchtigem Pflaumenmus, ganz ohne Ei und Frittieren. Dank Tangzhong bleiben die süßen Krapfen besonders weich und saftig.",
     keywords: [
@@ -9183,7 +9182,7 @@ images: ["images/ovale-in-form-aufgegangen.jpeg"]
         },
 
         {
-            text: "Dann den Teig auf eine leicht geölte Arbeitsfläche geben, in 8 Teile à ca. 65 g teilen, jedes Teil zu einer Kugel rundschleifen und auf ein mit Backpapier belegtes Backblech legen. Die Kugeln mit leichz geölten Händen gut flach drücken und im Ofen bei 30 Grad ca. 30 min abgedeckt ruhen lassen.",
+            text: "Dann den Teig auf eine leicht geölte Arbeitsfläche geben, in 8 Teile à ca. 65 g teilen, jedes Teil zu einer Kugel rundschleifen und auf ein mit Backpapier belegtes Backblech legen. Die Kugeln mit leicht geölten Händen etwas flacher drücken und im Ofen bei 30 Grad ca. 30 min abgedeckt ruhen lassen.",
             images: [
                 "images/Teigkugeln.jpeg",
                 "images/Teigkugelnplatt.jpeg"
@@ -17951,5 +17950,122 @@ images: ["images/weihnachtliches-apfel-zimt-granola-blech.jpeg",]
     ]
 },
 
+{
+    id: "197",
+    title: "Cremige vegane Zucchini-Pasta",
+    seoTitle: "Cremige vegane Zucchini-Pasta – einfaches Rezept ohne Sahne",
+    metaDescription: "Diese cremige vegane Zucchini-Pasta kommt ganz ohne Sahne aus und überzeugt mit einer aromatischen, langsam gekochten Zucchinisoße. Einfach, köstlich und perfekt für ein unkompliziertes Mittag- oder Abendessen.",
+    keywords: [
+        "vegane Zucchini-Pasta",
+        "cremige Zucchini-Pasta",
+        "schlotzige zucchinipasta",
+        "bestes zucchinipasta rezept",
+        "Zucchini-Pasta vegan",
+        "vegane Pasta mit Zucchini",
+        "Pasta mit Zucchinisoße",
+        "cremige vegane Pasta",
+        "vegane Pastasoße",
+        "vegane Soße ohne Sahne",
+        "Zucchini-Nudeln mit Soße",
+        "Pasta mit Knoblauch und Zucchini",
+        "Zucchini-Soße für Nudeln",
+        "vegane Pasta einfach",
+        "einfache vegane Pasta",
+        "schnelle vegane Pasta",
+        "vegane Pasta selber machen",
+        "Fusilli mit Zucchini",
+        "cremige Pasta ohne Sahne",
+        "Pasta mit Zucchini und Knoblauch",
+        "einfaches veganes Nudelgericht"
+    ],
+    category: ["Kochen", "Pasta", "Vegetarisch", "Vegan"],
+    image: "images/cremige-vegane-zucchini-pasta.jpeg",
+    time: {
+        preparation: "15 min",
+        cooking: "1 Std 45 min",
+        total: "2 Std"
+    },
+    related: ["31", "183", "11"],
+    portions: "5 Portionen",
+    difficulty: "Einfach",
+    rating: 4.6,
+    description: "Diese cremige vegane Zucchini-Pasta überzeugt mit einer aromatischen, langsam gekochten Zucchinisoße. Durch das lange Köcheln werden die Zucchini wunderbar weich und bilden eine herrlich cremige Soße – ganz ohne Käse. Ein einfaches und köstliches Pastagericht für die ganze Familie.",
+
+    /* 🍽️ ZUTATEN */
+    ingredients: {
+        "Soße": [
+            "1,2kg Zucchini",
+            "1 große weiße Zwiebel <i>(ca. 140g)</i>",
+            "3 große Knoblauchzehen",
+            "3 EL Olivenöl",
+            "1/2 TL Salz",
+            "Pfeffer"
+        ],
+        "Außerdem": [
+            "500g Fusilli",
+            "<i>veganer</i> Parmesan"
+        ]
+    },
+
+    /* 👨‍🍳 ZUBEREITUNG */
+    steps: [
+        {
+            text: "Die Enden der Zucchini entfernen, die Zucchini vierteln und in dünne Scheiben schneiden.",
+            images: ["images/cremige-vegane-zucchini-pasta-schneiden.jpeg"],
+        },
+
+        {
+            text: "Die Zwiebel und den Knoblauch schälen und fein hacken."
+        },
+
+        {
+            text: "Dann das Olivenöl in einem Topf erhitzen und die Zwiebel darin ca. 4 Minuten unter gelegentlichem Rühren auf höchster Stufe goldbraun anbraten."
+        },
+
+        {
+            text: "Den Knoblauch dazugeben und kurz mitbraten, bis er duftet."
+        },
+
+        {
+            text: "Dann die Zucchini dazugeben, mit Salz und Pfeffer würzen und ca. 4 Minuten unter gelegentlichem Rühren kräftig anbraten, bis sie etwas Farbe bekommen und beginnen, Wasser abzugeben."
+        },
+
+        {
+            text: "Dann die Temperatur auf eine niedrige Stufe reduzieren und die Zucchini bei geschlossenem Deckel 30 Minuten sanft köcheln lassen."
+        },
+
+        {
+            text: "Anschließend einmal kräftig umrühren, erneut aufkochen und weitere 30 Minuten bei geschlossenem Deckel sanft köcheln lassen."
+        },
+
+        {
+            text: "Dann erneut kräftig umrühren, aufkochen und weitere 15 Minuten bei geschlossenem Deckel sanft köcheln lassen."
+        },
+
+        {
+            text: "Anschließend noch einmal kräftig umrühren und bei geschlossenem Deckel weiter sanft köcheln lassen."
+        },
+
+        {
+            text: "In der Zwischenzeit einen Topf mit Salzwasser zum Kochen bringen."
+        },
+
+        {
+            text: "Sobald das Wasser kocht, den Deckel vom Zucchini-Topf nehmen und die Temperatur auf mittlere bis hohe Stufe erhöhen."
+        },
+
+        {
+            text: "Die Nudeln in das kochende Salzwasser geben und nach Packungsbeilage garen."
+        },
+
+        {
+            text: "Während die Nudeln kochen, die Soße unter gelegentlichem Rühren auf höchster Stufe weiterköcheln lassen, sodass sie etwas eindickt."
+        },
+
+        {
+            text: "Sobald die Nudeln fertig sind, abgießen, direkt unter die Soße mischen und den Topf vom Herd nehmen. Nach Belieben mit <i>(veganem)</i> Parmesan servieren."
+        },
+    ]
+},
 ]
 module.exports = { RECIPES }; 

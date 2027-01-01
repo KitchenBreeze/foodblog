@@ -19662,8 +19662,11 @@ function replaceRecipeLinks(text) {
         (match, slug, title) => {
 
             return `
-                <a href="../recipes/${slug.trim()}.html">
+              
+                <a href="../en/recipes/${slug}.html">
+
                     ${title}
+
                 </a>
             `;
 
